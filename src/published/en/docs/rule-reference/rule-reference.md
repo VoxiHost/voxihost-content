@@ -24,12 +24,12 @@ Every inbound rule has the same parts:
 | Part | Required | Purpose |
 |---|---|---|
 | **Rule Name** | Yes | Human-readable label in the rules table |
-| **Description** | No | Why the rule exists; useful months later |
+| **Description** | No | Why the rule exists: useful months later |
 | **Match Expression** | Yes | Conditions that select traffic |
 | **Action** | Yes | **Allow** or **Drop** |
 
-Rules are evaluated in the order shown in the table; use the up and down controls to change
-priority. The first matching rule decides the outcome; traffic that matches nothing falls to
+Rules are evaluated in the order shown in the table. Use the up and down controls to change
+priority. The first matching rule decides the outcome. Traffic that matches nothing falls to
 the global default packet policy. You can enable or disable a rule without deleting it, which
 is safer than editing it during an incident.
 
@@ -54,12 +54,12 @@ A match expression joins up to **10 conditions** with **IF / AND / OR**.
 Guidance:
 
 - Prefer protocol + port + source. Broad "any source, any port" allows defeat the point.
-- Combine conditions with **AND** to narrow; **OR** works only between conditions on the same
+- Combine conditions with **AND** to narrow. **OR** works only between conditions on the same
   field. To combine different fields, create separate rules.
 - Deep packet inspection is not available: rules match addresses, protocols, ports, TCP flags
   and packet size, not payload contents. Payload, hex and regex matching are not offered.
 - A port range belongs to a rate limit's **Target Port**, not to an inbound port condition.
-- Keep rules small and named; ten conditions in one rule are hard to review.
+- Keep rules small and named. Ten conditions in one rule are hard to review.
 
 The rule builder validates values as you enter them. If a value is rejected, the form states
 the accepted format for that field.
@@ -89,7 +89,7 @@ Rate limits are defined per target port set:
 | **Banned now** | Read-only count of addresses currently banned by the limit |
 
 An address can hold at most **20 limits**, and a limit for the same port or range cannot be
-added twice. Limits cannot be edited after creation; enable, disable or delete them instead.
+added twice. Limits cannot be edited after creation. Enable, disable or delete them instead.
 Limits apply only to traffic permitted by **Allow** rules when the default inbound policy is
 **Drop**.
 
@@ -101,13 +101,13 @@ ban that catches real users shows up as blocked legitimate traffic in the analyz
 | Control | Effect |
 |---|---|
 | **SMTP Mail Block (Port 25)** | Blocks outbound port 25 until identity verification is approved |
-| **Restrict All Outgoing** | Blocks outbound traffic; custom outbound rules are inactive while this is off |
+| **Restrict All Outgoing** | Blocks outbound traffic. Custom outbound rules are inactive while this is off |
 | **Outbound Custom Rules** | Per-destination rules with **Allow** or **Drop** actions, managed with **Restrict All Outgoing** on |
 
 Outbound exceptions use a simpler form than inbound rules: an **Exception Name**, optional
 **Description**, **Protocol** (TCP, UDP, ICMP or ALL), **Target Port** (a single port from
 1 to 65535, disabled for ICMP and ALL) and an optional **Destination IP / CIDR** (leave empty
-or enter `any` to allow all destinations). **Add rule** creates **Allow** exceptions; each
+or enter `any` to allow all destinations). **Add rule** creates **Allow** exceptions. Each
 existing rule can be enabled, disabled or deleted, and the table shows its **Allow** or
 **Drop** action. They are not built with the inbound condition editor.
 
@@ -115,11 +115,11 @@ existing rule can be enabled, disabled or deleted, and the table shows its **All
 
 | Setting | Meaning | Default / safe starting point |
 |---|---|---|
-| **Default Packet Policy** | Outcome for traffic that matches no rule | Default **Accept**; set **Drop** for a hardened posture |
+| **Default Packet Policy** | Outcome for traffic that matches no rule | Default **Accept**. Set **Drop** for a hardened posture |
 | **GeoIP Country Filter** | Allow or block whole countries, up to 260 | Off until you have a reason |
-| **ASN Network Filter** | Allow or block networks by ASN, up to 500 | Off; use for known abusive hosting ranges |
-| **Threat Shield** | Reputation-based blocking of known bad sources | Off by default; enable only the categories you want |
-| **Packet Rate Limiting** | Per-source-IP packet-per-second ceiling | Off by default; above your normal peak, if you need it |
+| **ASN Network Filter** | Allow or block networks by ASN, up to 500 | Off. Use for known abusive hosting ranges |
+| **Threat Shield** | Reputation-based blocking of known bad sources | Off by default. Enable only the categories you want |
+| **Packet Rate Limiting** | Per-source-IP packet-per-second ceiling | Off by default. Set it above your normal peak if you need it |
 
 Threat Shield categories are **Tor & Open Proxies**, **High Abuse IPs**, **Anonymous VPNs**,
 **Risky IPs & IoT Nodes** and **Security Scanners**. Packet rate limiting presets are
@@ -132,9 +132,9 @@ change.
 
 ## Precedence and defaults
 
-1. Layer 1 edge protection runs first; its drops are shown under **Edge protection**, not in
+1. Layer 1 edge protection runs first. Its drops are shown under **Edge protection**, not in
    the **Blocked IPs** analyzer.
-2. Inbound rules are checked in table order; the first match wins.
+2. Inbound rules are checked in table order. The first match wins.
 3. If no rule matches, the **Default Packet Policy** decides.
 4. Rate limits apply to traffic permitted by **Allow** rules when the default inbound policy
    is **Drop**, and can ban an address even when a rule allows it.
@@ -150,7 +150,7 @@ Audit** panel:
 
 | Output | Meaning |
 |---|---|
-| **Connection rate limiter** | A rate limiter banned the address; shows the target port and expiry, with **Release now** to unban it |
+| **Connection rate limiter** | A rate limiter banned the address. It shows the target port and expiry, with **Release now** to unban it |
 | **GeoIP country filter** | The country is permitted or blocked under the active policy |
 | **ASN filter** | The network is permitted or blocked under the active policy |
 | **Threat Shield** | The address matches an enabled threat category, or has none |

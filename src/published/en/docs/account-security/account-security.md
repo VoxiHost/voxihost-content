@@ -24,7 +24,7 @@ and leave **Keep me signed in** off unless the device is yours.
 A signed-in session ends by itself after one hour without activity, even with **Keep me
 signed in** on. The next request returns you to the sign-in page with a notice, and the
 remembered device is revoked with it, so signing in again is required. **Keep me signed in**
-only spares you the password on a *new* session; it does not extend an idle one.
+only spares you the password on a *new* session. It does not extend an idle one.
 
 If the account has two-factor authentication enabled, the **2-Step Verification** prompt asks
 for the code after the password step. Enter the code for the method you enabled
@@ -33,7 +33,7 @@ email codes you can request a new code after the resend cooldown.
 
 ## Create an account
 
-1. Enter an email address and date of birth. You must be at least 16; the date of birth
+1. Enter an email address and date of birth. You must be at least 16. The date of birth
    cannot be changed later. Select **Continue**.
 2. Set a password and confirm it. With Google, GitHub, Discord or Fluxer sign-up, you set a
    password with **Set password** after the provider sign-in.
@@ -47,7 +47,7 @@ email codes you can request a new code after the resend cooldown.
    sign-in resumes onboarding.
 
 Some accounts must accept a required policy on first sign-in. The page explains it and offers
-the confirmation button (usually **Confirm and Continue**); if you do not accept, select
+the confirmation button (usually **Confirm and Continue**). If you do not accept, select
 **Log Out**.
 
 ## Reset your password
@@ -59,8 +59,8 @@ the confirmation button (usually **Confirm and Continue**); if you do not accept
 
 Reset links are single-use and expire after one hour. An invalid or expired link shows
 **Link expired or invalid** with a **Try again** action. Resetting the password signs out every
-other device and revokes remembered logins everywhere; sign back in with the new password.
-Reset changes only the password; OAuth logins and 2FA settings stay as they are.
+other device and revokes remembered logins everywhere. Sign back in with the new password.
+Reset changes only the password. OAuth logins and 2FA settings stay as they are.
 
 A new password must be at least 12 characters and mix upper case, lower case, a digit and a
 symbol. It is also checked against known data breaches and refused if it has appeared in one.
@@ -77,7 +77,7 @@ Enable 2FA in **Account → Security**:
 Once enabled, every new sign-in asks for a code. To turn a method off, open the card and select
 the active method again. If you lose access to the authenticator, first try the recovery
 options shown during setup. If none work, contact support with your account email and proof of
-ownership; recovery cannot be done from the panel.
+ownership. Recovery cannot be done from the panel.
 
 ## Active sessions
 
@@ -85,7 +85,7 @@ The Security tab lists **Sessions & activity**:
 
 - **Active sessions** opens a sheet listing devices signed in, with device and browser, IP
   address and last activity. The current session is marked **Current** and cannot be revoked
-  there; select revoke on any other session to end it immediately. The next request from that
+  there. Select revoke on any other session to end it immediately. The next request from that
   device requires a new sign-in.
 - **Sign-in history** opens a separate sheet of successful and failed sign-in attempts and 2FA
   code entries, with IP address, time and browser.
@@ -94,8 +94,8 @@ The Security tab lists **Sessions & activity**:
 ## Quick login (OAuth)
 
 The **Quick Login (OAuth)** row opens a dialog listing Google, GitHub, Discord and Fluxer in
-that order. Connect or disconnect each provider there. Disconnecting removes the login method;
-make sure another method or a password remains available before you do.
+that order. Connect or disconnect each provider there. Disconnecting removes the login method.
+Make sure another method or a password remains available before you do.
 
 ## If sign-in fails
 
@@ -110,5 +110,5 @@ make sure another method or a password remains available before you do.
 
 The unsubscribe link in promotional email stops marketing messages only. Account,
 security, billing and service messages are not affected. Notification categories are
-controlled in the profile preferences; turning **Promotions & Updates** on requires confirming
+controlled in the profile preferences. Turning **Promotions & Updates** on requires confirming
 the email link. See [Profile & preferences](/docs/account/settings/).

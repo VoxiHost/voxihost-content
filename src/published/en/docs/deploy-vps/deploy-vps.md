@@ -18,12 +18,12 @@ author:
 
 VoxiHost VPS instances are metered: you are billed per second, never above the monthly cap
 shown in the deploy form. Nothing is charged up front. The form reserves a **1-hour hold**
-from your Credit balance while the instance is created; if the balance is short, it shows
+from your Credit balance while the instance is created. If the balance is short, it shows
 **Short X Credits** and offers **Add Credits**. The order is refused if the balance cannot
 cover the hold.
 
-You need enough Credits for that hold, a password manager, and optionally an SSH client;
-the browser console works without one.
+You need enough Credits for that hold, a password manager, and optionally an SSH client.
+The browser console works without one.
 
 Stopping an instance does not stop all billing: the disk and public IPv4 address continue to
 be charged while it is stopped. Deleting the instance ends its billing.
@@ -39,7 +39,7 @@ Every shape has a CPU class and a RAM class:
 
 - **Opportunity** is the cheapest reclaimable capacity, taken back first when the host needs
   room.
-- **Shared** time-shares CPU and guarantees only part of the memory; it slows down under
+- **Shared** time-shares CPU and guarantees only part of the memory. It slows down under
   contention instead of being reclaimed.
 - **Guaranteed** reserves a core and its memory for the instance.
 
@@ -51,7 +51,7 @@ never shrink.
 ## Region and Zone
 
 Pick a **Region** first, then a **Zone** inside it. A zone is where the instance physically
-runs; the panel also uses it for capacity and for private networking.
+runs. The panel also uses it for capacity and for private networking.
 
 - Zones and locations without capacity are greyed out or locked with an explanation.
 - If the selected zone runs out of room for the chosen shape, the form reports that there
@@ -62,18 +62,18 @@ runs; the panel also uses it for capacity and for private networking.
 ## Operating system and access
 
 Choose an OS family and then a **Version** from the active templates. The template list is
-global and available in every zone; the panel is authoritative as versions are added and
+global and available in every zone. The panel is authoritative as versions are added and
 retired.
 
 The deploy form lets you set a root password or install existing SSH keys from your account.
-SSH keys are written to the default user's `authorized_keys` at first boot; the root
+SSH keys are written to the default user's `authorized_keys` at first boot. The root
 password remains the fallback credential. If you use SSH keys, select at least one before
 continuing.
 
 Windows templates have extra rules:
 
 - A Windows deployment starts with a **180-day evaluation**. VoxiHost does not sell or
-  include Windows licences; activate or extend the licence with Microsoft or your reseller.
+  include Windows licences. Activate or extend the licence with Microsoft or your reseller.
 - The shape must use the **Guaranteed** CPU and RAM classes, with at least **2 vCPU**,
   **8 GiB RAM** and **100 GB disk**.
 - SSH keys are disabled for Windows images. Set the root password and use the console or
@@ -84,15 +84,15 @@ licensing details.
 
 ## Hostname and password
 
-- **Hostname**: 3 to 63 characters using lowercase letters, numbers and hyphens; it must
+- **Hostname**: 3 to 63 characters using lowercase letters, numbers and hyphens. It must
   start and end with a letter or number. The name must be unique within your workspace. It
   becomes the instance name in the panel and the default system hostname. There is no random
-  generator; choose a name you will recognise. When deploying several instances, the
+  generator. Choose a name you will recognise. When deploying several instances, the
   hostname is used as a prefix and instances are numbered `-01`, `-02`, and so on, so keep it
   to 60 characters or fewer in that case.
 - **Root Password**: at least 12 characters with uppercase and lowercase letters, a number
   and a symbol, and it must not appear in known breach data. The form shows a strength
-  indicator and can generate a strong password. Copy it before deploying; the same
+  indicator and can generate a strong password. Copy it before deploying. The same
   credentials are stored in **Instance credentials** on the Console tab afterwards.
 
 Use a password manager. A weak root password is the most common way an unmanaged server gets
@@ -104,14 +104,14 @@ Add-ons are ordered at deployment and can be changed later on the instance.
 
 | Add-on | What you get | Billing |
 |---|---|---|
-| **Private network** | A private address on the zone's internal network; **1 Gbps** is included | Free to enable; **2.5 Gbps** and **10 Gbps** speed tiers are charged |
+| **Private network** | A private address on the zone's internal network. **1 Gbps** is included | Free to enable. **2.5 Gbps** and **10 Gbps** speed tiers are charged |
 | **Extra IPv4 addresses** | Up to 5 additional public IPv4 addresses beyond the included primary IPv4 | Charged per address |
-| **Extra IPv6 addresses** | At deploy, **0** adds no IPv6; choosing **1–5** adds the included first IPv6 plus that many extra addresses | First IPv6 included; extra addresses charged |
-| **Snapshots** | On-demand snapshot slots in bundles of 1, 3 or 5; each slot holds one snapshot for 7 days | 1% of the instance price per slot, billed per second |
+| **Extra IPv6 addresses** | At deploy, **0** adds no IPv6. Choosing **1–5** adds the included first IPv6 plus that many extra addresses | First IPv6 included. Extra addresses charged |
+| **Snapshots** | On-demand snapshot slots in bundles of 1, 3 or 5. Each slot holds one snapshot for 7 days | 1% of the instance price per slot, billed per second |
 | **Weekly backups** | Automatic weekly backup with **4**, **13** or **26-week** retention | 20%, 30% or 50% of the instance price |
 | **Virtual TPM 2.0** | Virtual TPM state for the guest | Included |
 
-All add-ons are metered and billed per second; the review shows the resulting monthly cap.
+All add-ons are metered and billed per second. The review shows the resulting monthly cap.
 Private networking, extra addresses, snapshot slots and weekly backups can all be managed
 after deployment from the instance's **Network** and **Backups** tabs. See
 [IP addresses](/docs/platform/networking/ip-addressing/),
@@ -123,22 +123,22 @@ after deployment from the instance's **Network** and **Backups** tabs. See
 The **Review** step lists the shape, image and access, placement, add-ons and the billing
 figures:
 
-- **Monthly cap** — the most a full month can cost.
-- **Per hour running** and **Per second running** — the actual metered rate.
-- **If stopped** — the continuing disk and IPv4 charge.
+- **Monthly cap**: the most a full month can cost.
+- **Per hour running** and **Per second running**: the actual metered rate.
+- **If stopped**: the continuing disk and IPv4 charge.
 
 The panel reminds you that billing is per second and never exceeds the monthly cap. The
-balance box shows the **1-hour hold**; resolve any shortfall with **Add Credits** before
+balance box shows the **1-hour hold**. Resolve any shortfall with **Add Credits** before
 continuing.
 
 Select **Deploy instance** and, in the **Before you deploy** dialog, accept the Terms of
-Service checkbox. Select **Accept and deploy** to submit; the button changes to
+Service checkbox. Select **Accept and deploy** to submit. The button changes to
 **Deploying...** while the request runs. There is no promo code field in the deploy wizard.
 
 ## After deployment
 
 Successful deployments return you to **VPS Instances**. The new instance starts as `queue`,
-moves to `installing`, and finally to `running`; the list refreshes automatically. You can
+moves to `installing`, and finally to `running`. The list refreshes automatically. You can
 open it immediately and watch its state.
 
 If the instance stays in `queue` or ends in `error`, open a support ticket with the instance

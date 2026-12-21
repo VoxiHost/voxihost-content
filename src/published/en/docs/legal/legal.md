@@ -45,19 +45,19 @@ panel asks you to accept it before you use the dashboard again:
    an **Action Required** badge, the document title, the text of the version and, for a
    workspace document, the workspace it applies to.
 3. Confirm with the document's confirmation button. The button normally reads
-   **Confirm and Continue**; a document may set its own label, such as **Accept and
+   **Confirm and Continue**. A document may set its own label, such as **Accept and
    Continue**. Below the button is the option **Do not wish to accept? Log Out**.
-4. The next pending document, if any, is shown; otherwise the dashboard opens and the
+4. The next pending document, if any, is shown. Otherwise the dashboard opens and the
    panel works as usual.
 
-A pending acceptance does not suspend a service and does not stop a renewal; it
+A pending acceptance does not suspend a service and does not stop a renewal. It
 holds the panel, nothing else. While a document is pending, every dashboard page
 redirects to the confirmation page, and tools connected through the API receive HTTP
 403 with `Pending acceptance required.` until the acceptance is recorded. Signing out
 is exempt, so you can decline by logging out.
 
-Acceptance is idempotent. Submitting the same confirmation again — a double click, a
-reload or an outdated page — records nothing twice and answers `Already accepted or
+Acceptance is idempotent. Submitting the same confirmation again (a double click, a
+reload or an outdated page) records nothing twice and answers `Already accepted or
 not required.`
 
 ## What your acceptance records

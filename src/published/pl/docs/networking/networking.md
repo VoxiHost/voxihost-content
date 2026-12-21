@@ -22,7 +22,7 @@ instancji i w zakładce **Network**. Zakładka podsumowuje **Public addresses**,
 do których instancja ma dostęp.
 
 - Wybierz adres, aby go skopiować.
-- Główny adres jest oznaczony **Primary**; jest zawarty w cenie usługi i nie można go zwolnić.
+- Główny adres jest oznaczony **Primary**. Jest zawarty w cenie usługi i nie można go zwolnić.
 - Dodatkowe adresy mają **Make primary** i akcję **Release address**.
 - Świeżo wdrożona instancja, której adres nie został jeszcze przypisany, może pokazywać
   `Pending`.
@@ -34,17 +34,17 @@ sprawdź konfigurację sieci w instancji.
 ## Dodawanie i zwalnianie publicznych adresów
 
 Dodatkowe adresy IPv4 i IPv6 są samoobsługowe. Przy wdrożeniu możesz poprosić o dodatkowe
-adresy; po wdrożeniu otwórz zakładkę **Network** instancji i użyj kafelka **Add an address**.
+adresy. Po wdrożeniu otwórz zakładkę **Network** instancji i użyj kafelka **Add an address**.
 
 1. Wybierz **Add an address** i wybierz **IPv4** albo **IPv6**.
 2. Sprawdź **New monthly total** oraz stawki za godzinę i za sekundę. Pierwszy adres IPv6 na
-   instancji, która go nie ma, jest w cenie; dodanie IPv4 i kolejnych adresów IPv6 jest
+   instancji, która go nie ma, jest w cenie. Dodanie IPv4 i kolejnych adresów IPv6 jest
    płatne. Z góry nic nie jest pobierane.
 3. Zaznacz zgodę i wybierz **Add IPv4 address** albo **Add IPv6 address**.
 
 Nowy adres jest przydzielony i dopisany do listy dozwolonych od razu. Cloud-init zapisuje
 jeden adres na interfejs, więc dodatkowe adresy skonfiguruj wewnątrz gościa. Jeśli instancja
-działa, zrestartuj ją, aby nowy adres się pojawił; w przeciwnym razie pojawi się przy
+działa, zrestartuj ją, aby nowy adres się pojawił. W przeciwnym razie pojawi się przy
 następnym uruchomieniu.
 
 Aby usunąć dodatkowy adres, wybierz **Release address** na jego kafelku, przejrzyj
@@ -55,16 +55,16 @@ ostrzeżenie i potwierdź **Release IPv4 address** albo **Release IPv6 address**
 - Działająca instancja utrzymuje adres na interfejsie do restartu.
 - Głównego adresu nie można zwolnić.
 
-Zmiany adresów mogą przeliczyć instancję według aktualnego cennika; okno pokazuje nową
+Zmiany adresów mogą przeliczyć instancję według aktualnego cennika. Okno pokazuje nową
 miesięczną sumę przed potwierdzeniem. Limity i opłaty za adresy znajdziesz w
 [Adresy IP](/docs/platform/networking/ip-addressing/).
 
 ## Sieć prywatna
 
 Sieć prywatna daje instancji adres w wewnętrznej sieci strefy, bez wystawiania go publicznie.
-Dostęp mają tylko Twoje instancje w tej samej strefie; ruch jest przełączany na hoście i
+Dostęp mają tylko Twoje instancje w tej samej strefie. Ruch jest przełączany na hoście i
 nigdy nie opuszcza centrum danych. Sam dodatek Private network jest bezpłatny, z **1 Gbps**
-w cenie; płatne są poziomy **2.5 Gbps** i **10 Gbps**.
+w cenie. Płatne są poziomy **2.5 Gbps** i **10 Gbps**.
 
 Jeśli sieć prywatna jest wyłączona (**Not enabled.**):
 
@@ -79,7 +79,7 @@ członków **On this network** oraz **Change address**, **Change speed** i **Dis
 network**:
 
 - **Change address** otwiera **Change private address**. Wybierz **Move private address**,
-  aby wybrać nową końcówkę adresu; sieć, VLAN i prędkość pozostają bez zmian, a zmiana
+  aby wybrać nową końcówkę adresu. Sieć, VLAN i prędkość pozostają bez zmian, a zmiana
   zadziała przy następnym starcie (wymagany restart).
 - **Change speed** otwiera **Change private network speed**, gdzie można przełączać się
   między **1 Gbps**, **2.5 Gbps** i **10 Gbps**. Okno pokazuje nową miesięczną sumę oraz
@@ -91,7 +91,7 @@ tylko publiczne adresy, więc ogranicz dostęp między prywatnymi instancjami we
 
 ## Lokalizacje i testy sieci
 
-Instancje działają w wybranym regionie i strefie; strefa to miejsce, gdzie stoi sprzęt i
+Instancje działają w wybranym regionie i strefie. Strefa to miejsce, gdzie stoi sprzęt i
 gdzie współdzielone są sieci prywatne. Aby przetestować opóźnienie ze swojej lokalizacji,
 użyj narzędzi Looking Glass na stronie. VoxiHost operuje AS211011, swoim numerem systemu
 autonomicznego, czyli tożsamością sieciową używaną przy diagnozowaniu routingu z ISP lub
@@ -108,6 +108,6 @@ usługą zdalną.
 - **Sieć prywatna niewidoczna**: sprawdź, czy obie instancje są w tej samej strefie i czy
   sieć prywatna jest włączona na obu. Zrestartuj po włączeniu, jeśli panel o to prosił.
 - **Ruch prywatny zablokowany**: pamiętaj, że zapora i threat shield nie obejmują adresów
-  prywatnych; sprawdź zaporę i usługi wewnątrz gościa.
+  prywatnych. Sprawdź zaporę i usługi wewnątrz gościa.
 - **Dziwności routingu**: dołącz adres źródłowy i docelowy, znaczniki czasu oraz wynik
   `traceroute` w zgłoszeniu do supportu.

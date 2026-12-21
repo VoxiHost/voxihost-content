@@ -28,15 +28,15 @@ Rozdzielenie ich ma znaczenie z trzech powodów:
 - **Dokumenty**: faktury i potwierdzenia płatności zawierają dane nabywcy tej przestrzeni, która
   zapłaciła, więc faktura firmowa nie trafi pod zakup prywatny.
 - **Reżim prawny**: przestrzeń firmowa przyjmuje Umowę powierzenia przetwarzania danych
-  (DPA); przestrzenie Personal i Education jej nie przyjmują.
+  (DPA). Przestrzenie Personal i Education jej nie przyjmują.
 
 Przestrzeń, w której pracujesz, jest widoczna na górnym pasku, a na szerokich
-ekranach na górze paska bocznego; na telefonie otwórz pasek boczny. Od niej zależy
+ekranach na górze paska bocznego. Na telefonie otwórz pasek boczny. Od niej zależy
 wszystko dalej: lista usług, portfel, faktury i członkowie.
 
 ## Przełączanie przestrzeni
 
-Wybierz nazwę przestrzeni na górnym pasku lub w pasku bocznym i wskaż inną z listy;
+Wybierz nazwę przestrzeni na górnym pasku lub w pasku bocznym i wskaż inną z listy.
 **Manage workspaces** otwiera pełną stronę przestrzeni. Na stronie **Workspaces** możesz
 też wybrać kartę innej przestrzeni, żeby się do niej przełączyć, albo otworzyć ikonę
 koła zębatego, żeby zarządzać przestrzenią bez zmiany aktywnej.
@@ -56,11 +56,11 @@ Przestrzeń **Business** i **Education** powstaje zablokowana: panel przenosi do
 weryfikacji, a przestrzeń pozostaje zablokowana do zatwierdzenia weryfikacji firmy lub
 studenta. W czasie blokady strona przestrzeni pokazuje **Workspace locked**, a karta
 ustawień mówi, które części pozostają zamknięte: dane firmy, rozliczenia i członkowie dla
-przestrzeni Business; członkowie i ustawienia przestrzeni dla przestrzeni Education.
+przestrzeni Business. Członkowie i ustawienia przestrzeni dla przestrzeni Education.
 Użyj **Continue verification**, gdy przestrzeń jest aktywna, albo **Switch and verify**,
 gdy nie jest.
 
-Przestrzeń edukacyjna zawsze nosi nazwę **Education** i nie można jej zmienić; instytucja
+Przestrzeń edukacyjna zawsze nosi nazwę **Education** i nie można jej zmienić. Instytucja
 jest częścią weryfikacji, nie nazwy.
 
 ## Członkowie i role
@@ -69,10 +69,10 @@ Przestrzenią, którą posiadasz jako **Business**, możesz się dzielić. Otwó
 **Members** i wybierz **Invite member**. Zaproszenie wymaga adresu, który ma już konto
 VoxiHost, a wiersz pojawia się od razu z etykietą **Invited** do momentu przyjęcia.
 Zaproszenie jest ważne siedem dni. Przestrzenie Personal są prywatne, a przestrzenie
-Education należą do jednego zweryfikowanego studenta; żadna z nich nie przyjmuje zaproszeń.
+Education należą do jednego zweryfikowanego studenta. Żadna z nich nie przyjmuje zaproszeń.
 
-Każdy członek ma rolę, a dodatkowo zestaw **uprawnień**. Rola to punkt wyjścia;
-właściciel decyduje, co dana osoba naprawdę może robić.
+Każdy członek ma rolę, a dodatkowo zestaw **uprawnień**. Rola to punkt wyjścia.
+Właściciel decyduje, co dana osoba naprawdę może robić.
 
 | Rola | Podstawa |
 |---|---|
@@ -108,12 +108,12 @@ dopóki te usługi nie zostaną skasowane.
 Członek, który nie jest właścicielem, może opuścić przestrzeń przez **Danger zone** →
 **Leave workspace**, ale tylko wtedy, gdy nie ma w niej już żadnych usług. Opuszczenie
 odbiera mu dostęp do usług, faktur i historii supportu tej przestrzeni. Właściciel nie może
-wyjść; przestrzeń trzeba wtedy usunąć.
+wyjść. Przestrzeń trzeba wtedy usunąć.
 
 ## Portfel przestrzeni
 
 Kredyty należą do przestrzeni, nie do osoby, która je dodała. Strona **Billing**
-pokazuje saldo aktywnej przestrzeni; tam trafiają doładowania, kredyty bonusowe i
+pokazuje saldo aktywnej przestrzeni. Tam trafiają doładowania, kredyty bonusowe i
 zwroty. Po przełączeniu przestrzeni saldo zmienia się razem z nią.
 
 Automatyczne odnowienia są pobierane z portfela przestrzeni, do której należy
@@ -122,17 +122,17 @@ usługa, więc usługa nigdy nie odnowi się ze środków innej przestrzeni.
 ## Dane firmy
 
 Przestrzeń firmowa ma zakładkę **Company** z danymi prawnymi, adresem do faktur i
-adresem e-mail do powiadomień. Nazwa prawna, NIP i adres są zapisywane zaszyfrowane;
-widzą je członkowie przestrzeni, którzy otworzą zakładkę, a nasz zespół tylko w
+adresem e-mail do powiadomień. Nazwa prawna, NIP i adres są zapisywane zaszyfrowane.
+Widzą je członkowie przestrzeni, którzy otworzą zakładkę, a nasz zespół tylko w
 zakresie potrzebnym do obsługi konta.
 
-Dane firmy są zablokowane do edycji w trakcie analizy weryfikacji i po jej zatwierdzeniu;
-po weryfikacji poproś support o ich zmianę. Utrzymuj je aktualne: prośba o fakturę kopiuje
+Dane firmy są zablokowane do edycji w trakcie analizy weryfikacji i po jej zatwierdzeniu.
+Po weryfikacji poproś support o ich zmianę. Utrzymuj je aktualne: prośba o fakturę kopiuje
 dane zapisane w tej chwili, a późniejsza poprawka nie przepisuje już wystawionego dokumentu.
 
 Adres powiadomień może być adresem konta albo osobnym adresem przestrzeni. Osobny adres
 zaczyna działać dopiero po wpisaniu 6-cyfrowego kodu wysłanego na niego (kod wygasa po 15
-minutach); do tego czasu używany jest adres konta.
+minutach). Do tego czasu używany jest adres konta.
 
 ## Nagrody
 
@@ -140,7 +140,7 @@ Przestrzeń edukacyjna ma zakładkę **Rewards** z saldem **Bonus balance**, naj
 wygaśnięciem, kwotą **Earned this year** i podstawą **Monthly base**. Zadania (questy)
 odblokowują się po zatwierdzeniu weryfikacji studenta, a zadanie może złożyć tylko
 administrator przestrzeni przyciskiem **Submit a quest**. Przestrzenie Business i Personal
-nie mają zakładki Rewards; ich kredyty bonusowe są widoczne w **Billing**.
+nie mają zakładki Rewards. Ich kredyty bonusowe są widoczne w **Billing**.
 
 Kredyty bonusowe są oddzielone od płatnych i mogą wygasać. Przy obciążeniu są
 zużywane przed płatnymi, więc bonus nie czeka niewykorzystany do wygaśnięcia.
@@ -150,7 +150,7 @@ zużywane przed płatnymi, więc bonus nie czeka niewykorzystany do wygaśnięci
 Zakładka **Danger zone** usuwa przestrzeń albo pozwala członkowi, który nie jest
 właścicielem, z niej wyjść. Akcja **Delete workspace** jest dostępna dla właściciela
 przestrzeni oraz dla członka, któremu przyznano uprawnienie **Delete workspace**
-(właściciel może przekazać je administratorowi); panel blokuje usunięcie, dopóki przestrzeń
+(właściciel może przekazać je administratorowi). Panel blokuje usunięcie, dopóki przestrzeń
 ma:
 
 - innego aktywnego lub zaproszonego członka,
@@ -173,7 +173,7 @@ usunąć.
 ## Limity
 
 Każde konto ma jedną przestrzeń Personal i do pięciu dodatkowych przestrzeni (Business lub
-Education) łącznie. Po osiągnięciu limitu **New workspace** nie jest już wyświetlane; próba
+Education) łącznie. Po osiągnięciu limitu **New workspace** nie jest już wyświetlane. Próba
 utworzenia kolejnej kończy się odmową `You have reached the limit of 5 additional
 workspaces.` Konto może mieć tylko jedną przestrzeń Education: opcja Education jest
 wyłączona w oknie tworzenia, a panel komunikuje `Your account already has an education

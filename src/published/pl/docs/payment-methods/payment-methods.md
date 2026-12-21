@@ -29,7 +29,7 @@ Dostępne metody zależą od waluty preferowanej pakietu:
 | **USD** | Karty, Link, PayPal |
 
 Przyciski portfeli, takie jak **Apple Pay** i **Google Pay**, mogą pojawić się w Stripe Checkout,
-gdy urządzenie, przeglądarka i karta je obsługują; **Link** działa podobnie dla zapisanych
+gdy urządzenie, przeglądarka i karta je obsługują. **Link** działa podobnie dla zapisanych
 danych płatności Stripe.
 
 1. W **Add Credits** wybierz pakiet.
@@ -40,11 +40,11 @@ danych płatności Stripe.
 5. Wróć do Billing: **Payment successful** oznacza doładowanie salda, które może pojawić się po
    chwili.
 
-Gdy bank nadal weryfikuje płatność kartą, po powrocie widnieje **Confirming your payment**;
-saldo zmienia się po rozliczeniu, a płatność, której nie można zweryfikować, nic nie pobiera.
+Gdy bank nadal weryfikuje płatność kartą, po powrocie widnieje **Confirming your payment**.
+Saldo zmienia się po rozliczeniu, a płatność, której nie można zweryfikować, nic nie pobiera.
 Anulowanie kasy pokazuje **Payment cancelled** i nie dodaje kredytów. Jeśli operator odrzuci
-płatność, wracasz bez kredytów; spróbuj ponownie lub wybierz inną metodę. Danymi karty zarządza
-Stripe; VoxiHost nie przechowuje numeru karty.
+płatność, wracasz bez kredytów. Spróbuj ponownie lub wybierz inną metodę. Danymi karty zarządza
+Stripe. VoxiHost nie przechowuje numeru karty.
 
 ## Płatności kryptowalutowe
 
@@ -67,7 +67,7 @@ wybrać i pokazuje **Value too low · min** z kwotą i walutą.
 3. Zapłać dokładną kwotę i zachowaj link do transakcji do czasu potwierdzenia.
 
 Po powrocie z faktury hostowanej widnieje **Confirming your payment**. Doładowanie jest
-zapisywane jako oczekujące, dopóki NOWPayments nie potwierdzi transakcji sieciowej; kredyty są
+zapisywane jako oczekujące, dopóki NOWPayments nie potwierdzi transakcji sieciowej. Kredyty są
 dodawane po jej rozliczeniu. Oczekujące doładowania kryptowalutowe pojawiają się na górze
 **Payments** przez 2 dni, przygaszone i z akcją **Continue**. Wybranie wiersza lub **Continue**
 otwiera stronę płatności w nowej karcie, żeby dokończyć płatność. Jeśli sieć potwierdzi
@@ -82,13 +82,13 @@ Przestrzeń doładowania decyduje o dokumencie wystawianym przy rozliczeniu:
 | Prywatna | **Payment confirmation** | Imię i nazwisko w profilu |
 | Firmowa | **Invoice request for this workspace** | Kompletne dane prawne B2B w Workspaces: nazwa prawna, NIP, adres, miasto, kod pocztowy i kraj |
 
-Doładowanie prywatne nie wymaga adresu rozliczeniowego do **Payment confirmation**; panel
+Doładowanie prywatne nie wymaga adresu rozliczeniowego do **Payment confirmation**. Panel
 opisuje dokument jako „Proves this payment was made. Not a VAT invoice.” Przestrzeń firmowa z
 niekompletnymi danymi prawnymi nie przyjmie doładowania i pokazuje **Add legal details in
 Workspaces first**. W rejestrze **Payments** kolumna **Document** pokazuje kropkę statusu i
-etykietę — **Requested**, **Rejected**, numer faktury lub **Confirmation** — a panel szczegółów
+etykietę (**Requested**, **Rejected**, numer faktury lub **Confirmation**), a panel szczegółów
 transakcji wymienia dokumenty z **Download PDF** i numerem KSeF po wystawieniu faktury.
-Faktury są wystawiane przez KSeF; dane prawne przestrzeni są zapisywane w dokumencie, więc
+Faktury są wystawiane przez KSeF. Dane prawne przestrzeni są zapisywane w dokumencie, więc
 utrzymuj je w aktualnym stanie przed płatnością. Zobacz
 [Płatności i portfel](/pl/docs/billing/payments/).
 
@@ -96,9 +96,9 @@ utrzymuj je w aktualnym stanie przed płatnością. Zobacz
 
 - Kredyty są denominowane w PLN: **1 kredyt = 1,00 PLN**.
 - Waluta preferowana (PLN, EUR lub USD) określa wyświetlane ceny, dostępne metody płatności
-  i walutę obciążenia przy doładowaniach; nie zmienia wartości kredytu w PLN.
+  i walutę obciążenia przy doładowaniach. Nie zmienia wartości kredytu w PLN.
 - Dokładna kwota do zapłaty jest zawsze widoczna przed potwierdzeniem. Karta jest obciążana w
-  walucie kasy pokazanej podczas płatności; bank może przeliczyć kwotę.
+  walucie kasy pokazanej podczas płatności. Bank może przeliczyć kwotę.
 
 ## Prawo odstąpienia i zwroty
 
@@ -113,10 +113,10 @@ reszta.
   historii i notą kredytową, gdy jest wymagana.
 - **Zwroty kryptowalutowe** są rejestrowane, gdy NOWPayments zgłosi płatność ze statusem
   `refunded`. NOWPayments nie obsługuje częściowych zwrotów przez API, więc zwrot
-  kryptowalutowy dotyczy całej płatności; przyznane kredyty są usuwane i zapisywany jest
+  kryptowalutowy dotyczy całej płatności. Przyznane kredyty są usuwane i zapisywany jest
   **Payment Refunded**. Support nie może wystawić zwrotu kryptowalutowego z panelu.
 - **Usługi przedpłacone** z niewykorzystanym opłaconym czasem można czasem zwrócić ze strony
-  usunięcia, która pokazuje kwotę; Twoja rola musi mieć uprawnienie do zwrotów. Produkty
+  usunięcia, która pokazuje kwotę. Twoja rola musi mieć uprawnienie do zwrotów. Produkty
   firmowe i zewnętrzne mogą podlegać innym zasadom zwrotów zgodnie z regulaminem.
 - Aby zakwestionować obciążenie lub poprosić o zwrot, otwórz zgłoszenie. Sprawy rozliczeniowe
   korzystają z kategorii **Billing & payments**, a formalna reklamacja z **Complaint

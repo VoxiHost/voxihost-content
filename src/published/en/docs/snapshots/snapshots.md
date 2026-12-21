@@ -28,7 +28,7 @@ features, plus a support-only emergency copy:
 
 A restore always stops the instance and overwrites its current disk with the snapshot.
 Backups cover the whole instance, not individual files, and do not replace application-level
-exports. Snapshots and weekly backups are available on metered instances; they do not
+exports. Snapshots and weekly backups are available on metered instances. They do not
 require a separate plan.
 
 ## Snapshot slots and charges
@@ -41,15 +41,15 @@ snapshot.
 When no slots are active, the **Snapshots** section says **Snapshot slots are off** and
 offers **Add snapshot slots**. With slots active, its footer shows **N snapshot slots**,
 how many are in use, and **Change slots**. You cannot reduce the slot count below the
-number of snapshots currently stored; delete snapshots first.
+number of snapshots currently stored. Delete snapshots first.
 
 Adding or changing slots uses a **Choose** / **Review** flow:
 
-- The dialog shows the new monthly total and **Charged now 0.00**; the fee is metered from
+- The dialog shows the new monthly total and **Charged now 0.00**. The fee is metered from
   that point, not charged up front.
 - Time already served is not credited or refunded when you change the slot count.
 - Setting slots to **Off** stops new snapshot billing from that point. Existing snapshots
-  stay until they expire; new ones cannot be taken.
+  stay until they expire. New ones cannot be taken.
 
 ## Create a snapshot
 
@@ -90,13 +90,13 @@ section.
 When the add-on is off, the section shows **Weekly backups are off** with **Enable weekly
 backups**. When it is active, you can select **Change retention** or turn it off. Turning it
 off stops future automatic backups, but backups already taken are kept until their retention
-period ends; snapshot slots are separate and are not affected.
+period ends. Snapshot slots are separate and are not affected.
 
 ## Emergency recovery
 
 VoxiHost also keeps a daily disaster-recovery copy for **2 days**, separate from snapshots
 and weekly backups. It cannot be enabled or browsed from the dashboard. Open a support
-ticket describing what happened; support can restore from it if the situation qualifies.
+ticket describing what happened. Support can restore from it if the situation qualifies.
 We reserve the right to decline requests that are not emergencies caused by factors outside
 your instance and your control.
 
@@ -104,9 +104,9 @@ your instance and your control.
 
 | Feature | What it is | Retention | How it is provided |
 |---|---|---|---|
-| **Snapshots** | On-demand snapshot on the instance's own storage | 7 days | Self-service; 1% of instance price per slot, billed per second |
-| **Weekly backups** | Weekly automatic backup archive on backup infrastructure | 4, 13 or 26 weeks | Self-service add-on; 20%, 30% or 50% of instance price |
-| **Emergency recovery** | Daily disaster-recovery copy | 2 days | Support only; cannot be enabled or browsed in the dashboard |
+| **Snapshots** | On-demand snapshot on the instance's own storage | 7 days | Self-service. 1% of instance price per slot, billed per second |
+| **Weekly backups** | Weekly automatic backup archive on backup infrastructure | 4, 13 or 26 weeks | Self-service add-on. 20%, 30% or 50% of instance price |
+| **Emergency recovery** | Daily disaster-recovery copy | 2 days | Support only. Cannot be enabled or browsed in the dashboard |
 
 Backups protect the instance disk. They do not protect your VoxiHost account, so keep 2FA
 enabled and keep separate copies of anything irreplaceable.

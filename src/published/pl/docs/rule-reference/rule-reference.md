@@ -24,12 +24,12 @@ Każda reguła przychodząca ma te same części:
 | Część | Wymagane | Cel |
 |---|---|---|
 | **Rule Name** | Tak | Czytelna nazwa w tabeli reguł |
-| **Description** | Nie | Dlaczego reguła istnieje; przydatne po miesiącach |
+| **Description** | Nie | Dlaczego reguła istnieje: przydatne po miesiącach |
 | **Match Expression** | Tak | Warunki wybierające ruch |
 | **Action** | Tak | **Allow** lub **Drop** |
 
-Reguły są oceniane w kolejności w tabeli; kontrolki w górę i w dół zmieniają priorytet.
-Pierwsza dopasowana reguła decyduje o wyniku; ruch bez dopasowania trafia do globalnej
+Reguły są oceniane w kolejności w tabeli. Kontrolki w górę i w dół zmieniają priorytet.
+Pierwsza dopasowana reguła decyduje o wyniku. Ruch bez dopasowania trafia do globalnej
 polityki domyślnej. Regułę możesz wyłączyć bez usuwania: to bezpieczniejsze niż edycja w
 trakcie incydentu.
 
@@ -54,13 +54,13 @@ Wyrażenie łączy do **10 warunków** operatorami **IF / AND / OR**.
 Wskazówki:
 
 - Preferuj protokół + port + źródło. Szerokie „dowolne źródło, dowolny port” niweczy sens.
-- **AND** zawęża; **OR** działa tylko między warunkami tego samego pola. Aby połączyć różne
+- **AND** zawęża. **OR** działa tylko między warunkami tego samego pola. Aby połączyć różne
   pola, utwórz osobne reguły.
 - Inspekcja zawartości pakietów nie jest dostępna: reguły dopasowują adresy, protokoły, porty,
   flagi TCP i rozmiar pakietu, a nie zawartość pakietu. Dopasowywanie ładunku, hexu i wyrażeń
   regularnych nie jest oferowane.
 - Zakres portów należy do **Target Port** limitu, a nie do warunku portu przychodzącego.
-- Trzymaj reguły małe i nazwane; dziesięć warunków w jednej regule trudno zweryfikować.
+- Trzymaj reguły małe i nazwane. Dziesięć warunków w jednej regule trudno zweryfikować.
 
 Kreator waliduje wartości na bieżąco. Jeśli wartość jest odrzucana, formularz podaje
 akceptowany format pola.
@@ -90,7 +90,7 @@ Limity definiuje się dla zestawu portów docelowych:
 | **Banned now** | Tylko do odczytu: liczba aktualnie zbanowanych adresów |
 
 Adres może mieć najwyżej **20 limitów**, a limitu dla tego samego portu lub zakresu nie da
-się dodać dwukrotnie. Limitów nie można edytować po utworzeniu; można je włączać, wyłączać
+się dodać dwukrotnie. Limitów nie można edytować po utworzeniu. Można je włączać, wyłączać
 i usuwać. Limity dotyczą tylko ruchu dopuszczonego regułami **Allow**, gdy domyślna polityka
 przychodząca to **Drop**.
 
@@ -102,13 +102,13 @@ prawdziwych użytkowników widać potem jako zablokowany legalny ruch w analizat
 | Ustawienie | Efekt |
 |---|---|
 | **SMTP Mail Block (Port 25)** | Blokuje wychodzący port 25 do czasu zatwierdzenia weryfikacji |
-| **Restrict All Outgoing** | Blokuje ruch wychodzący; własne reguły wychodzące są nieaktywne, dopóki opcja jest wyłączona |
+| **Restrict All Outgoing** | Blokuje ruch wychodzący. Własne reguły wychodzące są nieaktywne, dopóki opcja jest wyłączona |
 | **Outbound Custom Rules** | Reguły per cel z akcjami **Allow** lub **Drop**, zarządzane przy włączonym **Restrict All Outgoing** |
 
 Wyjątki wychodzące mają prostszy formularz niż reguły przychodzące: **Exception Name**,
 opcjonalny **Description**, **Protocol** (TCP, UDP, ICMP lub ALL), **Target Port** (jeden port
 od 1 do 65535, wyłączony dla ICMP i ALL) oraz opcjonalny **Destination IP / CIDR** (puste lub
-`any` oznacza wszystkie cele). **Add rule** tworzy wyjątki **Allow**; każdą istniejącą regułę
+`any` oznacza wszystkie cele). **Add rule** tworzy wyjątki **Allow**. Każdą istniejącą regułę
 można włączyć, wyłączyć lub usunąć, a tabela pokazuje jej akcję **Allow** albo **Drop**. Nie
 używa się do nich edytora warunków przychodzących.
 
@@ -116,11 +116,11 @@ używa się do nich edytora warunków przychodzących.
 
 | Ustawienie | Znaczenie | Domyślnie / bezpieczny start |
 |---|---|---|
-| **Default Packet Policy** | Wynik dla ruchu bez dopasowanej reguły | Domyślnie **Accept**; do utwardzonej konfiguracji ustaw **Drop** |
+| **Default Packet Policy** | Wynik dla ruchu bez dopasowanej reguły | Domyślnie **Accept**. Do utwardzonej konfiguracji ustaw **Drop** |
 | **GeoIP Country Filter** | Zezwalanie lub blokowanie całych krajów, do 260 | Wyłączone, dopóki nie ma powodu |
-| **ASN Network Filter** | Zezwalanie lub blokowanie sieci według ASN, do 500 | Wyłączone; dla znanych sieci nadużyć |
-| **Threat Shield** | Blokowanie źródeł o złej reputacji | Domyślnie wyłączone; włączaj tylko wybrane kategorie |
-| **Packet Rate Limiting** | Limit pakietów na sekundę per źródłowy adres IP | Domyślnie wyłączone; powyżej normalnego szczytu, jeśli potrzebny |
+| **ASN Network Filter** | Zezwalanie lub blokowanie sieci według ASN, do 500 | Wyłączone. Dla znanych sieci nadużyć |
+| **Threat Shield** | Blokowanie źródeł o złej reputacji | Domyślnie wyłączone. Włączaj tylko wybrane kategorie |
+| **Packet Rate Limiting** | Limit pakietów na sekundę per źródłowy adres IP | Domyślnie wyłączone. Ustaw go powyżej normalnego szczytu, jeśli potrzebny |
 
 Kategorie Threat Shield to **Tor & Open Proxies**, **High Abuse IPs**, **Anonymous VPNs**,
 **Risky IPs & IoT Nodes** i **Security Scanners**. Presety limitu pakietów to **Relaxed**
@@ -132,9 +132,9 @@ i partnerów. Po zmianie sprawdź wynik w analizatorze **Blocked IPs**.
 
 ## Kolejność i wartości domyślne
 
-1. Najpierw działa ochrona brzegowa warstwy 1; jej odrzucenia widać w **Edge protection**,
+1. Najpierw działa ochrona brzegowa warstwy 1. Jej odrzucenia widać w **Edge protection**,
    a nie w analizatorze **Blocked IPs**.
-2. Reguły przychodzące są sprawdzane w kolejności tabeli; pierwsze dopasowanie wygrywa.
+2. Reguły przychodzące są sprawdzane w kolejności tabeli. Pierwsze dopasowanie wygrywa.
 3. Jeśli nic nie pasuje, decyduje **Default Packet Policy**.
 4. Limity dotyczą ruchu dopuszczonego regułami **Allow**, gdy domyślna polityka przychodząca
    to **Drop**, i mogą zbanować adres nawet przy regule Allow.
@@ -150,7 +150,7 @@ Audit**:
 
 | Wynik | Znaczenie |
 |---|---|
-| **Connection rate limiter** | Limit zbanował adres; pokazuje port docelowy i wygaśnięcie oraz **Release now** do zdjęcia blokady |
+| **Connection rate limiter** | Limit zbanował adres. Pokazuje port docelowy i wygaśnięcie oraz **Release now** do zdjęcia blokady |
 | **GeoIP country filter** | Kraj jest dozwolony lub zablokowany w aktywnej polityce |
 | **ASN filter** | Sieć jest dozwolona lub zablokowana w aktywnej polityce |
 | **Threat Shield** | Adres pasuje do włączonej kategorii zagrożeń albo nie ma żadnej |

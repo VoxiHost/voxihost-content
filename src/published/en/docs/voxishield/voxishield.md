@@ -51,8 +51,8 @@ The **Edge protection** sub-tab shows Layer 1 for the selected address:
 - **Edge filters**: dedicated Layer 1 filters for known applications and custom ports on
   the address. PletX learns filters from traffic, and you can add your own with **Add
   rule**. Choose **Application** for a known profile or **Custom rule** for a generic TCP
-  or UDP port filter; enter one port per filter (1-65535), and add the same port separately
-  for TCP and UDP. Custom rules accept optional tuning limits; empty fields use the edge
+  or UDP port filter. Enter one port per filter (1-65535), and add the same port separately
+  for TCP and UDP. Custom rules accept optional tuning limits. Empty fields use the edge
   defaults.
 
 Removing an edge filter does not block the port. It only drops that filter's dedicated
@@ -90,7 +90,7 @@ Start from a default-deny posture and allow only the ports you actually serve. S
    from your own monitoring).
 3. Open a support ticket with those details and the instance name.
 4. Do not disable firewall rules in panic. Check **Edge protection** for traffic stopped at
-   Layer 1; traffic dropped by Layer 2 appears under **Blocked IPs**, where **Analyze IP
+   Layer 1. Traffic dropped by Layer 2 appears under **Blocked IPs**, where **Analyze IP
    State** explains the cause.
 
 ## False positives
@@ -104,6 +104,6 @@ If legitimate users are blocked:
   GeoIP, ASN or Threat Shield affected it, and lets you release a rate-limit ban with
   **Release now**.
 - Review GeoIP and ASN filters: a country or network filter can be too broad.
-- Review rate limits; a low threshold can ban normal bursts.
+- Review rate limits. A low threshold can ban normal bursts.
 - If the block originates at the edge rather than from your rules, open a ticket with the
   source address and the time window.

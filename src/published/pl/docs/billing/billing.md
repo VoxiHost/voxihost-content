@@ -17,12 +17,12 @@ author:
 
 ## Portfel i kredyty
 
-VoxiHost działa w modelu przedpłaconym. Portfel przechowuje **Credits**; **1 kredyt =
+VoxiHost działa w modelu przedpłaconym. Portfel przechowuje **Credits**. **1 kredyt =
 1,00 PLN**. Panel pokazuje też przybliżoną wartość w wybranej walucie, przeliczoną kursami NBP
 (kursy walutowe Narodowego Banku Polskiego).
 
 - Wdrożenie, działanie i zmiana usługi pobierają kredyty z salda.
-- Usługi są rozliczane za użycie i działają, dopóki saldo pokrywa ich zużycie; zobacz
+- Usługi są rozliczane za użycie i działają, dopóki saldo pokrywa ich zużycie. Zobacz
   [Zasady przedpłaty i zawieszenie](#zasady-przedplaty-i-zawieszenie).
 
 Portfel należy do **aktywnej przestrzeni**, a nie do całego konta, więc firma i przestrzeń
@@ -33,7 +33,7 @@ pobiera portfel tej przestrzeni, do której należy usługa. Opisuje to strona
 Otwórz **Billing**, aby zobaczyć saldo, akcję **Add Credits**, wydatki, dokumenty i auto-doładowanie.
 Strona dzieli się na zakładki: **Overview**, **Payments**, **Credit activity**, **Services** i
 **Auto top-up**. Billing mogą otworzyć właściciel przestrzeni, administratorzy i członkowie
-rozliczeniowi; dodanie kredytów wymaga dodatkowo uprawnienia do doładowania wybranej przestrzeni.
+rozliczeniowi. Dodanie kredytów wymaga dodatkowo uprawnienia do doładowania wybranej przestrzeni.
 
 ## Doładuj kredyty
 
@@ -44,10 +44,10 @@ rozliczeniowi; dodanie kredytów wymaga dodatkowo uprawnienia do doładowania wy
 4. Wybierz przestrzeń, do której należy doładowanie. Przestrzeń z niekompletnymi danymi prawnymi
    jest niedostępna i pokazuje **Add legal details in Workspaces first**. Przestrzeń prywatna
    pokazuje **Payment confirmation for this workspace**, a przestrzeń firmowa z kompletnymi
-   danymi prawnymi — **Invoice request for this workspace**.
-5. Sprawdź **Order Summary** — **You Receive**, **Credited to**, **Payment Provider** i
-   **Total to Pay** — i opcjonalnie wpisz **Promo code**. Pasujący kod dodaje kredyty do tego
-   doładowania; kod cashback otwiera okno nagrody dla przestrzeni.
+   danymi prawnymi pokazuje **Invoice request for this workspace**.
+5. Sprawdź **Order Summary** (**You Receive**, **Credited to**, **Payment Provider** i
+   **Total to Pay**) i opcjonalnie wpisz **Promo code**. Pasujący kod dodaje kredyty do tego
+   doładowania. Kod cashback otwiera okno nagrody dla przestrzeni.
 6. Zaakceptuj regulamin, a następnie zaznacz zgodę na natychmiastową aktywację kredytów i
    potwierdź informację o **14-dniowym prawie odstąpienia**. Kredyty działają od razu, żeby można
    było z nich korzystać. Ta zgoda nie odbiera prawa odstąpienia: przy odstąpieniu w ciągu 14 dni
@@ -57,14 +57,14 @@ rozliczeniowi; dodanie kredytów wymaga dodatkowo uprawnienia do doładowania wy
 
 Po powrocie od operatora baner informuje o wyniku:
 
-- **Payment successful** — saldo zostało doładowane; zmiana może pojawić się po chwili.
-- **Confirming your payment** — płatność kartą jest weryfikowana przez bank albo płatność
-  kryptowalutowa wróciła z faktury hostowanej. Saldo zmienia się po potwierdzeniu; płatność
+- **Payment successful**: saldo zostało doładowane. Zmiana może pojawić się po chwili.
+- **Confirming your payment**: płatność kartą jest weryfikowana przez bank albo płatność
+  kryptowalutowa wróciła z faktury hostowanej. Saldo zmienia się po potwierdzeniu. Płatność
   kartą, której nie da się zweryfikować, nic nie pobiera.
-- **Payment cancelled** — nie pobrano środków ani nie dodano kredytów.
+- **Payment cancelled**: nie pobrano środków ani nie dodano kredytów.
 
 Doładowania kryptowalutowe pozostają oczekujące do potwierdzenia transakcji sieciowej przez
-NOWPayments; wtedy kredyty są dodawane.
+NOWPayments. Wtedy kredyty są dodawane.
 
 ## Transakcje
 
@@ -73,7 +73,7 @@ wymienia doładowania i zwroty środków, z sumami **Top-ups**, **Paid back** i 
 **Credit activity** wymienia rozliczane zużycie i inne obciążenia kredytami, z sumami
 **Credits spent** i **Credits added**.
 
-- Otwórz **Filters** i wybierz **30 days**, **90 days** albo **All time**; kontrolka pokazuje
+- Otwórz **Filters** i wybierz **30 days**, **90 days** albo **All time**. Kontrolka pokazuje
   **Last 30 days**, **Last 90 days** lub **All time**.
 - Kolumny to **Transaction**, **Date**, **Method**, **Amount** oraz w **Payments** **Document**.
   Kliknij nagłówek kolumny, aby sortować, i użyj **Load older**, aby wczytać wcześniejsze wiersze
@@ -103,10 +103,10 @@ W sekcji **Documents** płatności:
   etykietę **Requested**.
 - Odrzucone żądanie pokazuje **Rejected**.
 - Gdy żądania nie ma, **Request invoice** jest dostępne dla doładowania prywatnego w ciągu
-  3 miesięcy od końca miesiąca płatności; termin widnieje obok akcji. Płatność z kompletnym
+  3 miesięcy od końca miesiąca płatności. Termin widnieje obok akcji. Płatność z kompletnym
   profilem firmowym tworzy żądanie przy rozliczeniu. Płatność niekwalifikująca się jest tak
   opisana.
-- Wystawiona faktura pokazuje numer KSeF i oferuje **Download PDF**; obok faktury widnieje
+- Wystawiona faktura pokazuje numer KSeF i oferuje **Download PDF**. Obok faktury widnieje
   możliwość pobrania z KSeF.
 - Wiersze **Credit note** pojawiają się, gdy wystawiono notę kredytową.
 
@@ -121,15 +121,15 @@ Zakładka **Overview** pokazuje saldo, jego zapas (np. **About 12 days of runway
 year of runway**), ewentualne kredyty bonusowe (wydawane przed kredytami opłaconymi, z datą
 wygaśnięcia, jeśli jest ustawiona) oraz wskaźniki:
 
-- **Monthly total** — bieżące miesięczne tempo kosztu przy obecnym zużyciu, z **At current
+- **Monthly total**: bieżące miesięczne tempo kosztu przy obecnym zużyciu, z **At current
   usage** i odpowiednikami **Credits/h · Credits/s**.
-- **Added** — kredyty dodane **This month**.
-- **Spent** — kredyty wydane **This month**.
+- **Added**: kredyty dodane **This month**.
+- **Spent**: kredyty wydane **This month**.
 
 Wykres **Spending** pokazuje kredyty wydane w pełnych miesiącach, bieżącym miesiącu i prognozę na
 kolejne miesiące według ostatniej średniej lub bieżącego tempa.
 
-Walutę preferowaną (PLN, EUR lub USD) ustawia się w preferencjach profilu; określa ona wyświetlane
+Walutę preferowaną (PLN, EUR lub USD) ustawia się w preferencjach profilu. Określa ona wyświetlane
 ceny, dostępne metody płatności i walutę obciążenia przy doładowaniach. Kredyty pozostają
 denominowane w PLN.
 
@@ -144,44 +144,44 @@ a funkcję można w każdej chwili wyłączyć. Kartę zapisuje Stripe, nigdy Vo
 
 1. Otwórz zakładkę **Auto top-up** i wybierz **Set up auto top-up**.
 2. Wybierz wyzwalacz: **Low balance**, **Below a value** albo **On a schedule**.
-3. Wybierz **What to buy** — pakiet, za który płaci karta — i ustaw maksymalną liczbę pakietów
+3. Wybierz **What to buy** (pakiet, za który płaci karta) i ustaw maksymalną liczbę pakietów
    w miesiącu kalendarzowym. Karta nigdy nie zostanie obciążona ponad ten miesięczny limit.
 4. Potwierdź zgodę na obciążanie zapisanej karty i wybierz **Continue to card**. Dokończ stronę
    karty w Stripe.
 
-Po powrocie **Card received** potwierdza zapisanie karty; **No card saved** oznacza, że
+Po powrocie **Card received** potwierdza zapisanie karty. **No card saved** oznacza, że
 konfiguracja się nie zakończyła. Aktywna reguła pokazuje **Change rule**, zapisaną kartę (lub
 **No card saved**), wyzwalacz, pakiet i limit oraz akcję **Turn off**. Gdy wyzwalacz zadziała,
 zapisana karta jest obciążana ceną pakietu bez dodatkowego potwierdzenia. Dwie nieudane płatności
-z rzędu wstrzymują regułę i wysyłają e-mail; strona Billing pokazuje wtedy **Auto top-up is
+z rzędu wstrzymują regułę i wysyłają e-mail. Strona Billing pokazuje wtedy **Auto top-up is
 paused**, a szczegóły nieudanej płatności mówią **The charge did not go through**. Wyłączenie
-auto-doładowania zatrzymuje automatyczne uzupełnianie i zapomina zapisaną kartę; usługi działają
+auto-doładowania zatrzymuje automatyczne uzupełnianie i zapomina zapisaną kartę. Usługi działają
 dalej.
 
 Karta jest obciążana w walucie pokazanej podczas konfiguracji, która może się różnić od waluty
-preferowanej do wyświetlania; bank może przeliczyć kwotę.
+preferowanej do wyświetlania. Bank może przeliczyć kwotę.
 
 ## Zasady przedpłaty i zawieszenie
 
 - Nie ma auto-renew, **Extend Instance**, **Next Renewal** ani **Billing Scheme**. Usługi
   rozliczane za użycie są opłacane za sekundę działania, a **Monthly cap** jest górnym limitem, nie
   opłatą. Usunięcie usługi kończy jej licznik.
-- Zatrzymanie instancji rozliczanej za użycie zatrzymuje opłaty za CPU i pamięć; dysk i ewentualne
+- Zatrzymanie instancji rozliczanej za użycie zatrzymuje opłaty za CPU i pamięć. Dysk i ewentualne
   płatne publiczne adresy pozostają płatne. Pierwszy adres IPv4 i pierwszy adres IPv6 są wliczone.
 - E-maile o niskim saldzie są wysyłane, gdy przewidywany zapas spadnie do **3 dni**, a potem
   ponownie do **1 dnia**. Próg jest zapamiętywany na portfelu przestrzeni, więc częściowe
   doładowanie nie powtarza już wysłanego ostrzeżenia.
 - Gdy saldo nie pokrywa segmentu rozliczeniowego, pierwszy niedobór daje **48-godziny okresu
-  łaski**: instancja działa dalej, żeby zdążyć doładować. Łaska przysługuje raz na usługę;
-  kolejny niedobór zawiesza instancję. Zawieszona instancja przestaje obsługiwać ruch.
+  łaski**: instancja działa dalej, żeby zdążyć doładować. Łaska przysługuje raz na usługę.
+  Kolejny niedobór zawiesza instancję. Zawieszona instancja przestaje obsługiwać ruch.
 - Instancja pozostawiona w zawieszeniu zostaje usunięta wraz z danymi po **7 dniach**. Doładuj
-  przestrzeń, do której należy usługa, i przywróć ją z zakładki Overview instancji; jeśli nadal
+  przestrzeń, do której należy usługa, i przywróć ją z zakładki Overview instancji. Jeśli nadal
   jest zawieszona, otwórz zgłoszenie. Zobacz [Rozliczenie za użycie](/pl/docs/billing/hourly/).
 
 ## Gdy coś wygląda źle
 
 - **Doładowanie opłacone, ale brak kredytów**: sprawdź **Payments**. Kryptowaluty pozostają
-  oczekujące do potwierdzenia w sieci; użyj **Continue**, aby otworzyć fakturę. Jeśli wiersz jest
+  oczekujące do potwierdzenia w sieci. Użyj **Continue**, aby otworzyć fakturę. Jeśli wiersz jest
   zakończony, a saldo się nie zmieniło, otwórz zgłoszenie z datą transakcji, kwotą, referencją
   i numerem dokumentu.
 - **Instancja zawieszona po doładowaniu**: sprawdź, czy doładowanie trafiło do przestrzeni, do
@@ -211,13 +211,13 @@ Stripe dla kart i metod lokalnych oraz NOWPayments dla kryptowalut, jeśli są o
 [Doładowywanie kredytów](/pl/docs/billing/payments/payment-methods/).
 
 **Czy mogę otrzymać zwrot?**
-Zachowujesz 14-dniowe prawo odstąpienia opisane przy kasie; odstąpienie oznacza płatność tylko za
+Zachowujesz 14-dniowe prawo odstąpienia opisane przy kasie. Odstąpienie oznacza płatność tylko za
 faktycznie wykorzystane usługi i zwrot reszty. Support może zwrócić doładowanie kartą przez Stripe,
 a zwrot kryptowalutowy jest rejestrowany, gdy zgłosi go NOWPayments (zwrot całej płatności).
 Kredyty przyznane za zwróconą kwotę są usuwane. Niewykorzystany opłacony czas kwalifikującej się
-usługi przedpłaconej można odzyskać z jej strony usunięcia; pokazuje ona kwotę, a Twoja rola musi
-mieć uprawnienie do zwrotów — w przeciwnym razie poproś najpierw członka rozliczeniowego. Reklamacje
-rozliczeniowe składasz przez support (kategoria **Complaint (reklamacja)**); uznana reklamacja może
+usługi przedpłaconej można odzyskać z jej strony usunięcia. Pokazuje ona kwotę, a Twoja rola musi
+mieć uprawnienie do zwrotów. W przeciwnym razie poproś najpierw członka rozliczeniowego. Reklamacje
+rozliczeniowe składasz przez support (kategoria **Complaint (reklamacja)**). Uznana reklamacja może
 skutkować zwrotem kredytów, przedłużeniem usługi lub innym uzgodnionym rozwiązaniem. Niewykorzystane
 kredyty nie są wypłacane w gotówce: przy zakończeniu konta mogą zostać wydane jako bezterminowy kod
 promocyjny zgodnie z regulaminem.

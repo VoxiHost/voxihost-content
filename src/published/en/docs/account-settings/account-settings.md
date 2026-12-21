@@ -25,7 +25,7 @@ The **Profile** tab contains:
   date of birth.
 - **Billing Address**: address search, street, city, postal code and country.
 
-Date of birth is set once at registration and is read-only; contact support if it is wrong.
+Date of birth is set once at registration and is read-only. Contact support if it is wrong.
 First and last name are locked after identity verification. If they need correcting, contact
 support rather than creating duplicate details.
 
@@ -36,7 +36,7 @@ The billing address feeds payment confirmations and invoices, so keep it current
 Company details are not edited on the profile page. A **Business** workspace keeps its legal
 identity on its **Company** tab: legal name, tax ID (NIP, the Polish tax number), invoicing
 address and notification e-mail. Open **Workspaces**, select the business workspace and edit
-**Company** there; see [Workspaces](/docs/account/workspaces/).
+**Company** there. See [Workspaces](/docs/account/workspaces/).
 
 When you add Credits, choose that business workspace in the top-up dialog to request an
 invoice instead of a payment confirmation. Keep the details accurate: invoices must match the
@@ -54,7 +54,7 @@ The **Preferences** tab controls:
 - **Billing Currency**: preferred currency (PLN, EUR or USD), set through
   **Preferred Currency**.
 
-Preferred currency changes the prices shown and the currency charged for top-ups; packages are
+Preferred currency changes the prices shown and the currency charged for top-ups. Packages are
 priced in PLN, EUR and USD. A Credit is still worth 1.00 PLN. Security and billing messages
 cannot be switched off entirely.
 
@@ -62,18 +62,18 @@ cannot be switched off entirely.
 
 The **Danger** tab contains **Export Account Data** with an **Export** button. The export
 requires your password and a security code. The panel downloads a PIN-protected ZIP and emails
-you the PIN; use it to open the archive.
+you the PIN. Use it to open the archive.
 
-Use the export when you need a copy of your account data; it is not a backup of your
+Use the export when you need a copy of your account data. It is not a backup of your
 servers. Instance data belongs in your own backups.
 
 ## Delete account
 
-Open the **Danger** tab in **Account** and find **Delete Account**; select **Delete**. Fresh
+Open the **Danger** tab in **Account** and find **Delete Account**. Select **Delete**. Fresh
 accounts with no activity (under 48 hours old and without services, payments, transactions or
 tickets) are deleted immediately. Older accounts verify your identity (password and 2FA code
-if enabled) and receive a single-use confirmation link by email that expires after 24 hours;
-open it to schedule deletion.
+if enabled) and receive a single-use confirmation link by email that expires after 24 hours.
+Open it to schedule deletion.
 
 Before deleting:
 
@@ -83,9 +83,9 @@ Before deleting:
 - Wait for any open `Data return (B2B)` support request to finish.
 - Download invoices and payment confirmations you need and export your account data if you want a copy.
 
-Account data is removed within **30 days** of deletion; invoices and transaction records are
+Account data is removed within **30 days** of deletion. Invoices and transaction records are
 retained as required by law. Unused Credits are service-only and are not paid out.
 
 Accounts not logged in for **36 months** with no active services, no open refund or
 withdrawal request and no open data-return request are warned **60 days** in advance in the
-panel and by email and then deleted under the Terms; unused Credits are not paid out.
+panel and by email and then deleted under the Terms. Unused Credits are not paid out.

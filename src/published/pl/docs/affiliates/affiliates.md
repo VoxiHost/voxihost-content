@@ -22,7 +22,7 @@ partnerski. Prowizja nalicza się od **każdego rozliczonego doładowania**, nie
 pierwszego.
 
 - Doładowanie musi mieć wartość co najmniej **20 kredytów**.
-- Stawka to procent ustawiony na Twoim koncie partnerskim; domyślnie **10%**. Karta
+- Stawka to procent ustawiony na Twoim koncie partnerskim. Domyślnie **10%**. Karta
   **Promotion** pokazuje stawkę, którą obecnie zarabiasz.
 - Prowizja trafia do salda partnerskiego i pojawia się w **Affiliate History**.
 
@@ -37,15 +37,15 @@ z przyciskiem kopiowania. Udostępniaj właśnie ten link: zwykły adres strony 
 przypisany do Twojego konta.
 
 Kliknięcie linku rejestruje kliknięcie i zapisuje kod w sesyjnym pliku cookie oraz sesji
-serwera. Atrybucja trwa tylko przez tę sesję przeglądarki — zamknięcie przeglądarki ją czyści —
+serwera. Atrybucja trwa tylko przez tę sesję przeglądarki (zamknięcie przeglądarki ją czyści),
 więc polecona osoba powinna założyć konto i zakwalifikować się bez wcześniejszego zamykania
-przeglądarki. Kliknięcia mają limit **5 na godzinę na adres IP i kod partnerski**; kliknięcia
+przeglądarki. Kliknięcia mają limit **5 na godzinę na adres IP i kod partnerski**. Kliknięcia
 ponad limit nie są zapisywane i nie ustawiają atrybucji.
 
 ## Zarobki i historia
 
 Każde kwalifikujące się doładowanie dodaje prowizję do salda partnerskiego. **Affiliate
-History** wyświetla prowizje z paginacją (5 na stronę); każdy wpis pokazuje poleconego
+History** wyświetla prowizje z paginacją (5 na stronę). Każdy wpis pokazuje poleconego
 użytkownika lub **Referral Commission**, datę, dodaną kwotę i status **Completed**. Gdy nie ma
 jeszcze wpisów, tabela pokazuje **Nothing to show** oraz „Your referral history is currently
 empty.”
@@ -68,7 +68,7 @@ salda.
 Po sukcesie saldo partnerskie wynosi zero, kredyty trafiają jako paid Credits do głównego salda
 przestrzeni Personal, a komunikat potwierdza **Successfully withdrawn X Credits to your main
 balance.** Jeśli wypłata się nie powiedzie, sprawdź, czy saldo wynosi co najmniej 10 kredytów,
-i spróbuj ponownie; jeśli błąd się powtarza, otwórz zgłoszenie.
+i spróbuj ponownie. Jeśli błąd się powtarza, otwórz zgłoszenie.
 
 ## Zasady
 
@@ -76,9 +76,9 @@ i spróbuj ponownie; jeśli błąd się powtarza, otwórz zgłoszenie.
   urządzenia, adres IP albo wcześniejszą historię IP jest odrzucane: panel zapisuje zdarzenie
   kontroli nadużyć i nie przyznaje prowizji. Odrzucone polecenie nie zabiera istniejącego salda
   partnerskiego.
-- Tylko kwalifikujące się doładowania od 20 kredytów zarabiają prowizję; stawka to ta pokazana
+- Tylko kwalifikujące się doładowania od 20 kredytów zarabiają prowizję. Stawka to ta pokazana
   na koncie.
-- Warunki programu, w tym stawka, kwalifikacja i zasady wypłat, mogą się zmieniać; wiążący jest
+- Warunki programu, w tym stawka, kwalifikacja i zasady wypłat, mogą się zmieniać. Wiążący jest
   panel i regulamin.
 - W sprawie spornego polecenia lub brakującej prowizji otwórz zgłoszenie z adresem e-mail
   poleconego konta i datą doładowania.

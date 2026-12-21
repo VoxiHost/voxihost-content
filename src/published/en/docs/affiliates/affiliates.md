@@ -20,7 +20,7 @@ You earn commission when people you refer create an account and top up Credits t
 referral link. Commission is calculated on **every settled deposit**, not only the first one.
 
 - The deposit must be worth at least **20 Credits** to qualify.
-- The rate is the commission rate set on your affiliate account; the default is **10%**. The
+- The rate is the commission rate set on your affiliate account. The default is **10%**. The
   **Promotion** card shows the rate you are currently earning.
 - Commission is credited to your affiliate balance and appears in **Affiliate History**.
 
@@ -35,15 +35,15 @@ code>`) with a copy button. Share that link: a visit to the plain website URL is
 to you.
 
 Clicking your link records a click and stores the code in a session-only cookie and server
-session. Attribution lasts only for that browser session — closing the browser clears it — so
+session. Attribution lasts only for that browser session (closing the browser clears it), so
 the referred person should create an account and qualify without closing the browser first.
-Clicks are rate-limited to **5 per hour per IP address and referral code**; clicks above the
+Clicks are rate-limited to **5 per hour per IP address and referral code**. Clicks above the
 limit are not recorded and do not set attribution.
 
 ## Earnings and history
 
 Each qualifying deposit adds commission to your affiliate balance. **Affiliate History** lists
-referral commissions with pagination (5 per page); each entry shows the referred user or
+referral commissions with pagination (5 per page). Each entry shows the referred user or
 **Referral Commission**, its date, the amount added and the **Completed** status. When there is
 nothing yet, the table shows **Nothing to show** and “Your referral history is currently
 empty.”
@@ -66,7 +66,7 @@ partial amount.
 On success the affiliate balance becomes zero, the Credits are credited as paid Credits to your
 Personal workspace main balance, and the toast reads **Successfully withdrawn X Credits to your
 main balance.** If the withdrawal fails, confirm the balance is at least 10 Credits and try
-again; if it keeps failing, open a support ticket.
+again. If it keeps failing, open a support ticket.
 
 ## Rules
 
@@ -74,9 +74,9 @@ again; if it keeps failing, open a support ticket.
   fingerprint, IP address or earlier IP history, is rejected: the panel logs the fraud check
   and awards no commission. A rejected referral does not confiscate an existing affiliate
   balance.
-- Only qualifying deposits of at least 20 Credits earn commission; the rate is the one shown on
+- Only qualifying deposits of at least 20 Credits earn commission. The rate is the one shown on
   your account.
-- Program terms, including the rate, eligibility and payout rules, can change; the panel and the
+- Program terms, including the rate, eligibility and payout rules, can change. The panel and the
   Terms of Service are authoritative.
 - For a disputed referral or missing commission, open a support ticket with the referral account
   email and the deposit date.

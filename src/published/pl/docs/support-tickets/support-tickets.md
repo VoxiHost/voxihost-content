@@ -18,7 +18,7 @@ author:
 ## Godziny supportu
 
 Zespół jest dostępny **12:00-20:00 CET**, a wsparcie best-effort działa 24/7. Zgłoszenia są
-obsługiwanym kanałem dla spraw konta, płatności i techniki; dołącz wystarczająco dużo
+obsługiwanym kanałem dla spraw konta, płatności i techniki. Dołącz wystarczająco dużo
 szczegółów, aby uniknąć dodatkowej rundy.
 
 Dostęp kontrolują role przestrzeni roboczej: wyświetlenie strony Support wymaga
@@ -40,7 +40,7 @@ Dostęp kontrolują role przestrzeni roboczej: wyświetlenie strony Support wyma
 7. Podaj **Subject** (5-255 znaków) i **Message** (10-20,000 znaków).
 8. Wybierz **Submit Ticket**.
 
-Zgłoszenie dostaje numer w formacie `VX-XXXXXX` i pojawia się w zakładce **Active**; otwórz je
+Zgłoszenie dostaje numer w formacie `VX-XXXXXX` i pojawia się w zakładce **Active**. Otwórz je
 z listy. Możesz otworzyć dwa zgłoszenia na pięć minut. Formularz tworzenia nie ma pola
 załączników: pliki dołącz przy odpowiedzi na stronie zgłoszenia.
 
@@ -55,11 +55,11 @@ załączników: pliki dołącz przy odpowiedzi na stronie zgłoszenia.
 
 Zamknięte zgłoszenie jest tylko do odczytu dla klienta, ale obsługa nadal może na nie
 odpowiedzieć, co otwiera je ponownie jako **Answered**. Plakietka w menu bocznym liczy
-zgłoszenia wymagające Twojej uwagi; zamknięte zgłoszenia można też ocenić.
+zgłoszenia wymagające Twojej uwagi. Zamknięte zgłoszenia można też ocenić.
 
 ## Odpowiedź i załączniki
 
-Otwórz zgłoszenie, aby zobaczyć wątek rozmowy. Wpisz odpowiedź i wyślij ją; **Enter** wysyła
+Otwórz zgłoszenie, aby zobaczyć wątek rozmowy. Wpisz odpowiedź i wyślij ją. **Enter** wysyła
 wiadomość, a **Shift+Enter** przechodzi do nowej linii. Między odpowiedziami obowiązuje
 3-sekundowa przerwa. Spinacz pozwala dołączyć zrzuty ekranu lub logi.
 
@@ -72,7 +72,7 @@ Załączniki są przyjmowane tylko na stronie odpowiedzi, nie w formularzu tworz
 - Pliki wykonywalne, skrypty, HTML i SVG są odrzucane.
 
 Załączniki powinny być istotne i wolne od sekretów. Nigdy nie dołączaj dokumentów tożsamości,
-haseł, kluczy API ani pełnych numerów kart; support poprosi o nie bezpiecznym kanałem.
+haseł, kluczy API ani pełnych numerów kart. Support poprosi o nie bezpiecznym kanałem.
 
 ## Terminy odpowiedzi i ocena
 

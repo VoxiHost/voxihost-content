@@ -18,38 +18,38 @@ author:
 
 Metered instances are prepaid: you configure processors, memory, storage, classes, bandwidth
 and add-ons, and pay for the time the instance runs. The deploy form shows a
-**Monthly cap** — the ceiling for the configuration — with **Credits per hour**, **Per hour
+**Monthly cap** (the ceiling for the configuration) with **Credits per hour**, **Per hour
 running**, **Per second running** and **If stopped** estimates. The footer shows **Monthly
 total**, and the summary notes **Billed per second, never above the monthly cap.** Billing
 starts when the instance boots.
 
 Metered billing suits short-lived workloads, testing and projects that stay idle for long
-periods and can be stopped. Stopping releases CPU and memory; the disk and any public addresses
+periods and can be stopped. Stopping releases CPU and memory. The disk and any public addresses
 remain billable.
 
 ## How charges accrue
 
-- The rate is based on the resources and add-ons you chose; charges are drawn from the Credit
+- The rate is based on the resources and add-ons you chose. Charges are drawn from the Credit
   balance of the workspace that owns the instance.
 - Usage is charged per second while the instance runs. The **Monthly cap** is a ceiling on the
   charge for that configuration for the month, not a prepayment or a fixed charge.
 - Each running instance has its own meter. Deleting an instance ends its meter once the
-  deletion completes; there is no dormant metered instance left behind.
+  deletion completes. There is no dormant metered instance left behind.
 - The **If stopped** estimate shows what remains billable while the instance is off: its disk
   and billable public addresses. CPU and memory are not charged while it is stopped.
 - The primary IPv4 address and the first IPv6 address are included. Additional public
   addresses are billed per second, capped monthly at the rates shown in the panel.
 
-Resources can be changed after deployment without redeploying; see
+Resources can be changed after deployment without redeploying. See
 [Resizing and add-ons](#resizing-and-add-ons). Disk can only grow, never shrink.
 
 ## Resizing and add-ons
 
 A metered instance can be reshaped after deployment from **Overview** → **Shape configuration**
-→ **Resize**. The instance must be stopped before the new shape is applied; a resize cannot run
+→ **Resize**. The instance must be stopped before the new shape is applied. A resize cannot run
 on a live or suspended VM. You can change CPU, memory, CPU and memory classes, disk growth,
 disk performance and public bandwidth. Disk can only grow. Changed resources are priced at the
-current rate card when the new shape is applied and the monthly cap is recalculated; unchanged
+current rate card when the new shape is applied and the monthly cap is recalculated. Unchanged
 resources keep their locked rate. The page shows the old and new shape before you apply it.
 
 Metered instances support self-service add-ons from the instance tabs:
@@ -59,11 +59,11 @@ Metered instances support self-service add-ons from the instance tabs:
   backups** are a separate weekly archive with 4, 13 or 26 weeks of retention and do not use a
   snapshot slot.
 - **Network**: **Enable private network** adds a private interface with the included base
-  speed; higher private speeds are available through **Change speed**, are prorated when
+  speed. Higher private speeds are available through **Change speed**, are prorated when
   enabled or changed and are billed per second, capped monthly. Private traffic stays inside the
   zone and is not billed as egress.
 - **Public addresses**: **Add address** buys extra IPv4 or IPv6 addresses per family, billed
-  per second and capped monthly; **Change address** re-points an address and **Release address**
+  per second and capped monthly. **Change address** re-points an address and **Release address**
   returns it. The primary IPv4 and first IPv6 are included as described above.
 
 ## Balance, suspension and deletion
@@ -79,12 +79,12 @@ workspace balance covers its usage, up to the monthly cap.
   **48-hour grace** period once per service, during which it keeps running while you top up.
 - If a shortfall occurs after that grace has been used, the instance is suspended. A suspended
   instance stops serving traffic. Top up the workspace that owns it and start it again from the
-  instance **Overview**; if it stays suspended, open a support ticket.
+  instance **Overview**. If it stays suspended, open a support ticket.
 - A suspended instance is kept for **7 days** and then deleted together with its data.
 
 To stop paying for a metered instance, delete it from **Danger Zone** with **Delete** (or
 **Delete instance** on the delete page). Deleting requires the instance to be stopped and not
-reinstalling; you confirm by typing the instance name and selecting **Delete instance**. The
+reinstalling. You confirm by typing the instance name and selecting **Delete instance**. The
 disk, addresses and instance slot are released when the deletion completes, and the metered
 copy notes that billing stops then, with no unused paid period to credit. Deletion is permanent:
 take any backup, snapshot or export you need elsewhere first.

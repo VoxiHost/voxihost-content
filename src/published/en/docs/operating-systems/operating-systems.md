@@ -31,10 +31,10 @@ period, activate or extend the licence with Microsoft or your reseller.
 
 Windows images also require a reserved shape: **Guaranteed** CPU and RAM classes, at least
 **2 vCPU**, **8 GiB RAM** and **100 GB disk**. SSH keys cannot be installed on Windows
-images; use the root password, console or RDP instead.
+images. Use the root password, console or RDP instead.
 
 If you plan to run Windows long-term, budget for the licence separately. VoxiHost is an
-infrastructure provider and does not verify customer licences; if a rights holder reports a
+infrastructure provider and does not verify customer licences. If a rights holder reports a
 violation, the service may be suspended until the licence status is clarified.
 
 ## Reinstall the operating system
@@ -50,10 +50,10 @@ is a destructive recovery action, not a repair:
 5. Confirm the data-loss warning and select **Wipe and reinstall**.
 
 The instance moves to `reinstalling` while its disk is replaced. Every file, database and
-configuration on the existing system is deleted; the public address and billing stay as
+configuration on the existing system is deleted. The public address and billing stay as
 they are. The new root password and selected SSH keys are applied, and you can connect again
 when provisioning finishes. Reinstall is the right tool when you want a clean system or a
-different distribution; it is not a way to recover files. If you need the current data, take
+different distribution. It is not a way to recover files. If you need the current data, take
 a snapshot first: see
 [Backups & snapshots](/docs/platform/client-panel/snapshots/).
 
@@ -75,11 +75,11 @@ tasks, for example
 
 ## Template compatibility
 
-- Ubuntu and Debian have the widest guide coverage on this site; AlmaLinux, Rocky Linux and
+- Ubuntu and Debian have the widest guide coverage on this site. AlmaLinux, Rocky Linux and
   CentOS-compatible images provide Red Hat-compatible (RHEL-style) workflows.
 - Long-term-support (LTS) and stable releases are offered alongside older versions for
   compatibility.
-- Zones and shapes without future capacity are disabled in the deploy form; the OS template
+- Zones and shapes without future capacity are disabled in the deploy form. The OS template
   list itself is global. Images that need a larger or Guaranteed shape are unavailable on
   shapes that cannot run them.
 

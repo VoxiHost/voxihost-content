@@ -34,16 +34,16 @@ The table below lists what is included and how each address is charged.
 | Extra IPv4 | Up to 5 extras per instance (6 IPv4 total including the primary) | Per address, billed per second |
 | First IPv6 | 1 per instance | Included in the service price when IPv6 is present |
 | Extra IPv6 | Up to 5 extras beyond the included first address (6 IPv6 total) | Per address, billed per second |
-| Private network address | 1 per instance | Included at 1 Gbps; faster speed tiers are charged |
+| Private network address | 1 per instance | Included at 1 Gbps. Faster speed tiers are charged |
 
 At deployment, the **Extra IPv4 addresses** selector offers 0–5 extras beyond the included
-primary. The **Extra IPv6 addresses** selector at **0** adds no IPv6; choosing **1–5** adds
+primary. The **Extra IPv6 addresses** selector at **0** adds no IPv6. Choosing **1–5** adds
 the included first IPv6 address plus that many extra addresses, and only the extras are
 charged.
 
 Workspace limits also cap extra IPv4 addresses: by default, **Business** allows 5 extras per
 instance and 10 across the workspace, while **Education** allows 5 per instance and 5 across
-the workspace. Other workspace types may have different limits; the panel enforces the
+the workspace. Other workspace types may have different limits. The panel enforces the
 limits that apply to the current workspace.
 
 ## Adding addresses
@@ -53,14 +53,14 @@ Additional addresses can be added at deployment or after deployment:
 1. Open the instance and select **Network**.
 2. Select **Add an address** and choose **IPv4** or **IPv6**.
 3. Review the **New monthly total**, per-hour and per-second rates. The first IPv6 address
-   is included when the instance has none; nothing is charged up front and billing for the
+   is included when the instance has none. Nothing is charged up front and billing for the
    address is per second up to the monthly cap.
 4. Confirm the consent checkbox if the addition is paid, then select **Add IPv4 address**
    or **Add IPv6 address**.
 
 The address is allocated and whitelisted immediately. Cloud-init writes one address per
 interface, so additional addresses must be configured inside the operating system. Reboot a
-running instance to bring a new address up; otherwise it comes up on the next start.
+running instance to bring a new address up. Otherwise it comes up on the next start.
 
 ## Releasing addresses
 
@@ -74,7 +74,7 @@ address** on its tile and confirm **Release IPv4 address** or **Release IPv6 add
 ## Making an address primary
 
 The **Network** tab marks the primary address with a **Primary** marker. On an additional
-address of the same family, select **Make primary** to promote it; the old primary becomes
+address of the same family, select **Make primary** to promote it. The old primary becomes
 an additional address.
 
 The primary address is the default source address for outbound traffic. Change it with care:
@@ -86,7 +86,7 @@ The primary address is the default source address for outbound traffic. Change i
 
 ## Assigning addresses inside the OS
 
-The panel assigns addresses to the instance; the operating system must still be configured
+The panel assigns addresses to the instance. The operating system must still be configured
 to use extra addresses. That usually means adding them to the network interface or to the
 service configuration, then rebooting so the interface is rebuilt. If you are unsure, follow
 your distribution's networking documentation and keep the console open in case a change cuts
