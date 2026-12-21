@@ -3,7 +3,7 @@ image: /assets/images/docs/en/rule-reference/og-image.png
 title: Firewall rule reference
 description: "Every firewall field explained: match conditions, actions, rate limits, global policies, GeoIP/ASN filters and analyzer results."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: rule-reference
 locale: en
 status: published
@@ -28,10 +28,16 @@ Every inbound rule has the same parts:
 | **Match Expression** | Yes | Conditions that select traffic |
 | **Action** | Yes | **Allow** or **Drop** |
 
-Rules are evaluated in the order shown in the table. The first matching rule decides the
-outcome; traffic that matches nothing falls to the global default packet policy. You can
-enable or disable a rule without deleting it, which is safer than editing it during an
-incident.
+Rules are evaluated in the order shown in the table; use the up and down controls to change
+priority. The first matching rule decides the outcome; traffic that matches nothing falls to
+the global default packet policy. You can enable or disable a rule without deleting it, which
+is safer than editing it during an incident.
+
+Keep rule names and descriptions short. Limits on one IP address:
+
+- At most **50 inbound rules** and **50 outbound rules**.
+- At most **10 conditions** per rule.
+- Duplicate rules (same conditions and action) are rejected.
 
 ## Match conditions
 
@@ -39,22 +45,24 @@ A match expression joins up to **10 conditions** with **IF / AND / OR**.
 
 | Field | What it matches | Typical use |
 |---|---|---|
-| **Source IP** | The remote address or network | Allow only your office or VPN range |
-| **Protocol** | Transport protocol, such as TCP or UDP | Allow TCP for a web server, UDP for a game |
-| **TCP/UDP Port** | A port or port range | Open 443, 22, or a game's port range |
-| **TCP Flags** | TCP flag combinations | Advanced filtering (for example, SYN handling) |
-| **Packet Size** | Packet length in bytes | Drop abnormally large or small packets |
+| **Source IP** | An IPv4 address or CIDR network (mask 0-32) | Allow only your office or VPN range |
+| **Protocol** | `tcp`, `udp` or `icmp` | Allow TCP for a web server, UDP for a game |
+| **TCP/UDP Port** | A single port from 1 to 65535 | Open 443 or 22 |
+| **TCP Flags** | TCP flag combination (SYN, ACK, SYN,ACK, RST, FIN, PSH) | Advanced filtering (for example, SYN handling) |
+| **Packet Size** | Packet length from 20 to 65535 bytes | Drop abnormally large or small packets |
 
 Guidance:
 
 - Prefer protocol + port + source. Broad "any source, any port" allows defeat the point.
-- Combine conditions with **AND** to narrow; **OR** widens and is easy to get wrong.
+- Combine conditions with **AND** to narrow; **OR** works only between conditions on the same
+  field. To combine different fields, create separate rules.
 - Deep packet inspection is not available: rules match addresses, protocols, ports, TCP flags
-  and packet size, not payload contents.
+  and packet size, not payload contents. Payload, hex and regex matching are not offered.
+- A port range belongs to a rate limit's **Target Port**, not to an inbound port condition.
 - Keep rules small and named; ten conditions in one rule are hard to review.
 
-The rule builder validates values as you enter them. If a value is rejected, the form
-states the accepted format for that field.
+The rule builder validates values as you enter them. If a value is rejected, the form states
+the accepted format for that field.
 
 ## Inbound actions
 
@@ -63,8 +71,8 @@ states the accepted format for that field.
 | **Allow** | Accept the matching traffic |
 | **Drop** | Silently discard it |
 
-Prefer **Drop** over an explicit deny banner: the sender learns nothing, which is the
-correct default for exposed services.
+Prefer **Drop**: the sender learns nothing, which is the correct default for exposed
+services.
 
 ## Rate limiting fields
 
@@ -72,10 +80,18 @@ Rate limits are defined per target port set:
 
 | Field | Meaning |
 |---|---|
-| **Target ports** | Ports the limit applies to |
-| **Threshold** | Requests or packets per interval that trigger the limit |
-| **Ban duration** | How long an offending address stays banned |
+| **Limiter Name** | Label shown in the limits list |
+| **Description** | Optional internal note explaining the limit |
+| **Target Port** | A single port, comma-separated list or range, each 1-65535 |
+| **Max Packets** | Packets per window that trigger the limit (1-100,000) |
+| **Time Window** | Window length in seconds (1-86,400) |
+| **Ban Duration** | How long an offending address stays banned (1-604,800 seconds) |
 | **Banned now** | Read-only count of addresses currently banned by the limit |
+
+An address can hold at most **20 limits**, and a limit for the same port or range cannot be
+added twice. Limits cannot be edited after creation; enable, disable or delete them instead.
+Limits apply only to traffic permitted by **Allow** rules when the default inbound policy is
+**Drop**.
 
 Set the threshold above normal bursts, including legitimate retries and health checks. A
 ban that catches real users shows up as blocked legitimate traffic in the analyzer.
@@ -85,51 +101,67 @@ ban that catches real users shows up as blocked legitimate traffic in the analyz
 | Control | Effect |
 |---|---|
 | **SMTP Mail Block (Port 25)** | Blocks outbound port 25 until identity verification is approved |
-| **Restrict All Outgoing** | Blocks outbound traffic; custom rules then re-allow specific traffic |
-| **Outbound Custom Rules** | Per-destination allow rules, available when all outgoing is restricted |
+| **Restrict All Outgoing** | Blocks outbound traffic; custom outbound rules are inactive while this is off |
+| **Outbound Custom Rules** | Per-destination rules with **Allow** or **Drop** actions, managed with **Restrict All Outgoing** on |
 
-Outbound exceptions use a simpler form: choose the protocol (TCP, UDP, ICMP or all), the
-target port and an optional destination. They are not built with the inbound condition editor.
+Outbound exceptions use a simpler form than inbound rules: an **Exception Name**, optional
+**Description**, **Protocol** (TCP, UDP, ICMP or ALL), **Target Port** (a single port from
+1 to 65535, disabled for ICMP and ALL) and an optional **Destination IP / CIDR** (leave empty
+or enter `any` to allow all destinations). **Add rule** creates **Allow** exceptions; each
+existing rule can be enabled, disabled or deleted, and the table shows its **Allow** or
+**Drop** action. They are not built with the inbound condition editor.
 
 ## Global inbound fields
 
-| Setting | Meaning | Safe starting point |
+| Setting | Meaning | Default / safe starting point |
 |---|---|---|
-| **Default Packet Policy** | Outcome for traffic that matches no rule | **Default Drop** |
-| **GeoIP Country Filter** | Allow or block whole countries | Off until you have a reason |
-| **ASN Network Filter** | Allow or block networks by ASN | Off; use for known abusive hosting ranges |
-| **Threat Shield** | Reputation-based blocking of known bad sources | On |
-| **Packet Rate Limiting** | Blanket packet-per-second ceiling for the address | Above your normal peak, if you need it |
+| **Default Packet Policy** | Outcome for traffic that matches no rule | Default **Accept**; set **Drop** for a hardened posture |
+| **GeoIP Country Filter** | Allow or block whole countries, up to 260 | Off until you have a reason |
+| **ASN Network Filter** | Allow or block networks by ASN, up to 500 | Off; use for known abusive hosting ranges |
+| **Threat Shield** | Reputation-based blocking of known bad sources | Off by default; enable only the categories you want |
+| **Packet Rate Limiting** | Per-source-IP packet-per-second ceiling | Off by default; above your normal peak, if you need it |
+
+Threat Shield categories are **Tor & Open Proxies**, **High Abuse IPs**, **Anonymous VPNs**,
+**Risky IPs & IoT Nodes** and **Security Scanners**. Packet rate limiting presets are
+**Relaxed** (2000 PPS), **Standard** (1000 PPS), **Strict** (300 PPS), **Paranoid** (50 PPS)
+and **Custom** (1-10,000 PPS), enforced per source IP.
 
 Enabling a country or ASN block affects every visitor from that network, including your
-own monitoring or partners. Review the Blocked IPs list after any change.
+own monitoring or partners. Check the result in the **Blocked IPs** analyzer after any
+change.
 
 ## Precedence and defaults
 
-1. Inbound rules are checked in table order; the first match wins.
-2. If no rule matches, the **Default Packet Policy** decides.
-3. Rate limits are evaluated independently and can ban an address even when a rule allows it.
-4. Outbound control is separate from inbound rules.
-5. GeoIP, ASN, Threat Shield and packet rate limiting are applied by the platform around
+1. Layer 1 edge protection runs first; its drops are shown under **Edge protection**, not in
+   the **Blocked IPs** analyzer.
+2. Inbound rules are checked in table order; the first match wins.
+3. If no rule matches, the **Default Packet Policy** decides.
+4. Rate limits apply to traffic permitted by **Allow** rules when the default inbound policy
+   is **Drop**, and can ban an address even when a rule allows it.
+5. Outbound control is separate from inbound rules.
+6. GeoIP, ASN, Threat Shield and packet rate limiting are applied by the platform around
    your rules, so a packet can be dropped before reaching an allow rule.
 
 ## Firewall Block Analyzer
 
-Enter an IPv4 address and select **Analyze IP State**. The analyzer reports which filter layer
-affected the address:
+Enter an IPv4 address and select **Analyze IP State**. The analyzer accepts IPv4 addresses
+only and checks the four Layer 2 filter layers. Its results appear in the **Security Policy
+Audit** panel:
 
 | Output | Meaning |
 |---|---|
-| Rate limit name | A rate limiter banned the address |
-| GeoIP | A country filter affected it |
-| ASN | A network filter affected it |
-| Threat Shield | Reputation filtering affected it |
+| **Connection rate limiter** | A rate limiter banned the address; shows the target port and expiry, with **Release now** to unban it |
+| **GeoIP country filter** | The country is permitted or blocked under the active policy |
+| **ASN filter** | The network is permitted or blocked under the active policy |
+| **Threat Shield** | The address matches an enabled threat category, or has none |
 
-Use it before opening a ticket. If none of these explains the block, open a ticket with the
-address and the time you tested.
+Use it before opening a ticket. If none of these explains the block, check **Edge protection**
+for a Layer 1 drop and open a ticket with the address and the time you tested.
 
 ## Security Policy Audit
 
-The audit is a per-IP breakdown: for one address it shows which of the four filter layers
-(rate limiter, GeoIP, ASN, Threat Shield) blocked or permitted it. Use it to confirm why a
-specific visitor is affected, not as a configuration scan.
+**Security policy audit** is the results panel of the same **Analyze IP State** action, not a
+separate tool. For one address it shows an overall **BLOCKED** or **ALLOWED** verdict with the
+address origin and ASN, then the per-layer breakdown for the connection rate limiter, GeoIP,
+Threat Shield and ASN. Use it to confirm why a specific visitor is affected, not as a
+configuration scan.

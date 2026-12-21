@@ -3,7 +3,7 @@ image: /assets/images/docs/pl/console-access/og-image.png
 title: "Konsola, SSH i RDP"
 description: "Połącz się z VPS przez konsolę VNC, SSH lub Remote Desktop i znajdź dane dostępowe ustawione przy wdrożeniu."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: console-access
 locale: pl
 status: published
@@ -14,72 +14,94 @@ author:
   link: https://voxihost.pl/
 ---
 
-
 ## Przed połączeniem
 
-- Instancja musi mieć status `running`.
-- Potrzebujesz hasła roota ustawionego przy wdrożeniu albo klucza SSH, który sam zainstalujesz.
-- Do SSH potrzebujesz terminala: Terminal w macOS/Linux, PuTTY lub Windows Terminal
-  w Windows. **SSH** to tekstowy sposób sterowania serwerem z Twojego komputera.
+- Instancja musi być `running`; panel wyłącza połączenie z konsolą, gdy jest zatrzymana
+  albo gdy trwa akcja zasilania.
+- Potrzebujesz danych dostępowych ustawionych przy wdrożeniu: domyślnego użytkownika
+  szablonu i hasła roota albo klucza SSH zainstalowanego przy pierwszym uruchomieniu.
+- Do SSH potrzebujesz terminala: Terminal na macOS/Linux, PuTTY lub Windows Terminal w
+  Windows. **SSH** to tekstowy sposób sterowania serwerem z Twojego komputera.
 
 ## Konsola VNC
 
-VNC to zdalny ekran w przeglądarce: pokazuje pulpit serwera i przekazuje Twoje klawisze, jak
-zdalne sterowanie monitorem.
+VNC to zdalny ekran w przeglądarce: pokazuje wyświetlacz serwera i wysyła Twoje wejście z
+klawiatury, jak zdalne sterowanie jego monitorem.
 
-Zakładka **Console** daje ekran i klawiaturę nawet wtedy, gdy sieć lub SSH nie działają.
+Zakładka **Console** daje ekran i klawiaturę nawet wtedy, gdy sieć lub SSH jest niedostępne.
 
 1. Otwórz instancję i wybierz **Console**.
-2. Wybierz **Connect to Console**. Przycisk pokazuje **Connecting...** podczas łączenia.
-3. Pracuj w sesji VNC; użyj trybu pełnoekranowego dla większego widoku i wklejania tekstu,
-   np. długiego hasła roota.
+2. W **Instance console** wybierz **Connect to console**. Podczas startu sesji panel pokazuje
+   **Connecting...** i **Requesting console access ticket.**
+3. Pracuj w **VNC session** (oznaczonej jako **Connected**). Użyj przycisku pełnego ekranu,
+   aby powiększyć widok, oraz menu **Controls** dla **Paste to console**, **Ctrl + Alt +
+   Del**, **Windows key**, **Quality** (**High**, **Medium**, **Low**), **Local cursor** i
+   **Virtual keyboard** na urządzeniach dotykowych.
+4. Wybierz **Disconnect**, gdy skończysz.
 
-Konsola łączy się tylko wtedy, gdy instancja ma status `running`. Jeśli jest zatrzymana,
-najpierw ją uruchom. Konsola to droga ratunkowa przy błędnej regule firewalla lub zepsutej
-konfiguracji SSH: nie zależy od osiągalności sieci wewnątrz systemu.
+Konsola łączy się tylko wtedy, gdy instancja jest `running`. Jeśli jest zatrzymana, najpierw
+ją uruchom. Konsola to ścieżka odtworzenia przy błędnej regule zapory lub nieudanej
+konfiguracji SSH: nie wymaga, by stos sieciowy serwera był osiągalny.
 
 ## Dane dostępowe instancji
 
-Zakładka Console pokazuje też **Instance Credentials**: domyślnego użytkownika i hasło
-ustawione przy wdrożeniu. Użyj opcji podejrzenia i kopiowania, aby uniknąć błędów przepisywania.
+Zakładka Console pokazuje też **Instance credentials**: **Default user** oraz hasło ustawione
+przy wdrożeniu. Domyślny użytkownik pochodzi z szablonu systemu i nie zawsze to `root`.
 
-Jeśli zmienisz hasło roota w systemie, kopia w panelu będzie nieaktualna. Przechowuj własne
-dane dostępowe w menedżerze haseł.
+- Wiersz hasła jest zwykle opisany **Default password**.
+- Jeśli przy pierwszym uruchomieniu zainstalowano klucze SSH, wiersz ma etykietę **Fallback
+  password**, bo klucze są głównym sposobem logowania, a hasło pozostaje zapasowym.
+- Użyj kontrolek pokazywania i kopiowania, aby uniknąć błędów przepisywania.
+
+Jeśli zmieniłeś hasło w systemie operacyjnym, kopia w panelu jest nieaktualna. Przechowuj
+własne dane dostępowe w menedżerze haseł.
 
 ## Dostęp SSH
 
-Szablony linuksowe są dostępne przez SSH z publicznym adresem IPv4:
+Panel **Access methods** w zakładce Console pokazuje dokładne polecenie dla domyślnego
+użytkownika szablonu i publicznego adresu IPv4 z przyciskiem kopiowania:
 
 ```bash
-ssh root@<public-ip>
+ssh <defaultUser>@<public-ipv4>
 ```
 
-Panel **Access Methods** w zakładce Console pokazuje dokładne polecenie i przycisk kopiowania
-go. Uwierzytelniaj się hasłem roota z wdrożenia albo kluczem, który sam zainstalujesz.
+Jeśli wybrany obraz nie obsługuje SSH, wiersz mówi **Not available**. Uwierzytelnij się
+hasłem z wdrożenia albo kluczem zainstalowanym przy pierwszym uruchomieniu.
+
+Wiersz **SSH keys** pokazuje **None — password only**, gdy nie ma kluczy, albo liczbę
+zainstalowanych kluczy. Wybierz go, aby otworzyć **Assigned SSH keys**. Klucze są zapisywane
+w `authorized_keys` domyślnego użytkownika przy pierwszym uruchomieniu; usunięcie klucza z
+konta nie usuwa go z działającej instancji.
 
 Zalecane praktyki:
 
-- Utwórz użytkownika sudo innego niż root i wyłącz logowanie hasłem, gdy klucze zadziałają.
-- Do potwierdzenia dostępu kluczem pozostaw logowanie roota przez konsolę.
-- Otwórz port 22 tylko dla używanych adresów; zobacz
-  [Reguły firewalla](/pl/docs/security/firewall-rules/).
-- Skorzystaj z [Jak zabezpieczyć SSH na Ubuntu i Debian](/pl/guides/jak-zabezpieczyc-ssh-ubuntu-debian/)
-  lub [Jak zabezpieczyć SSH na CentOS i RHEL](/pl/guides/jak-zabezpieczyc-ssh-centos-rhel/).
+- Utwórz nie-rootowego użytkownika z sudo i wyłącz logowanie hasłem, gdy klucze działają.
+- Trzymaj konsolę pod ręką do potwierdzenia dostępu kluczem.
+- Zezwól na port 22 tylko z adresów, których używasz; zobacz
+  [Reguły zapory](/docs/security/firewall-rules/).
+- Konfigurację kluczy omawiają
+  [Jak zabezpieczyć SSH na Ubuntu i Debianie](/guides/secure-ssh-ubuntu-debian/) oraz
+  [Jak zabezpieczyć SSH na CentOS i RHEL](/guides/secure-ssh-centos-rhel/).
 
 ## Dostęp RDP
 
-Szablony Windows są dostępne przez Remote Desktop z danymi administratora z wdrożenia.
-Upewnij się, że firewall Windows dopuszcza RDP, i ogranicz źródła w firewallu instancji.
+Instancje Windows obsługujące Remote Desktop pokazują publiczny adres IPv4 w wierszu **RDP**
+w **Access methods** z przyciskiem kopiowania; w przeciwnym razie wiersz mówi **Not
+available**. Zaloguj się domyślnym użytkownikiem i danymi dostępowymi z **Instance
+credentials**. Sprawdź, czy zapora Windows przepuszcza RDP, i ogranicz adresy źródłowe w
+zaporze instancji.
 
 ## Rozwiązywanie problemów z dostępem
 
 | Objaw | Co sprawdzić |
 |---|---|
-| Konsola utyka na **Connecting...** | Upewnij się, że instancja ma status `running`; zamknij i otwórz kartę ponownie; spróbuj innej przeglądarki; jeśli problem trwa, użyj SSH lub otwórz zgłoszenie |
-| SSH odrzuca połączenie | Instancja działa, publiczny adres IP jest przypisany, port 22 dopuszczony w firewallu |
-| SSH: błąd uwierzytelniania | Użyj hasła roota z wdrożenia lub sprawdź, czy klucz SSH jest zainstalowany |
-| Konsola łączy, ale system nie startuje | Reinstaluj system w Danger Zone albo przywróć kopię |
-| Brak dostępu po zmianie firewalla | Użyj konsoli albo popraw regułę w zakładce Firewall |
+| Przycisk konsoli jest wyłączony | Potwierdź, że instancja jest `running` i nie trwa akcja zasilania |
+| Konsola wisi na **Connecting...** | Potwierdź, że instancja jest `running`; zamknij i otwórz kartę; spróbuj innej przeglądarki; jeśli trwa, użyj SSH lub otwórz zgłoszenie |
+| SSH odrzuca połączenie | Instancja działa, publiczny adres IP jest przypisany, port 22 jest dozwolony w zaporze |
+| Uwierzytelnianie SSH nie działa | Użyj danych z wdrożenia albo sprawdź, czy klucz SSH został zainstalowany przy pierwszym uruchomieniu |
+| RDP pokazuje **Not available** | Obraz nie obsługuje RDP; użyj konsoli lub SSH, jeśli są dostępne |
+| Konsola się łączy, ale system się nie uruchamia | Zainstaluj system ponownie z Danger zone albo przywróć snapshot |
+| Brak dostępu po zmianie zapory | Użyj konsoli albo popraw regułę w zakładce Firewall |
 
-Jeśli żadna z tych czynności nie przywróci dostępu, otwórz zgłoszenie z nazwą instancji,
-publicznym IP, dokładnym błędem i czasem wystąpienia.
+Jeśli żadne z tych rozwiązań nie przywróci dostępu, otwórz zgłoszenie do supportu z nazwą
+instancji, publicznym adresem IP, dokładnym błędem i czasem jego wystąpienia.

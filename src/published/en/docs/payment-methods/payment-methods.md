@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/en/payment-methods/og-image.png
 title: Adding credits
-description: "Pay with Stripe or crypto, see which methods and coins are available, choose a receipt or invoice, and understand refund rules."
+description: "Pay with Stripe or crypto, see which methods and coins are available, see your payment confirmation or invoice, and understand refund rules."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: payment-methods
 locale: en
 status: published
@@ -16,10 +16,10 @@ author:
 
 ## Stripe payments
 
-Stripe is the default provider for cards and local payment methods. The checkout labels it
-**Cards, BLIK & Local**.
+Stripe is the default provider for cards and local payment methods. In **Add Credits** the
+provider card reads **Stripe** with **Cards, BLIK & Local** beneath it.
 
-Which methods appear depends on the currency of the package:
+Which methods appear depends on the preferred currency of the package:
 
 | Currency | Methods offered |
 |---|---|
@@ -27,23 +27,28 @@ Which methods appear depends on the currency of the package:
 | **EUR** | Cards, Klarna, Link, Revolut Pay, EPS, Bancontact, MobilePay, MB WAY, TWINT, Przelewy24, PayPal, iDEAL, Bizum |
 | **USD** | Cards, Link, PayPal |
 
-Card wallets **Apple Pay** and **Google Pay** are available through Stripe Checkout. When
-your device, browser and card support them, they appear as wallet buttons alongside the card
-form; the same applies to **Link** for saved Stripe payment details.
+Wallet buttons such as **Apple Pay** and **Google Pay** may appear in Stripe Checkout when your
+device, browser and card support them; **Link** works the same way for saved Stripe payment
+details.
 
 1. In **Add Credits**, choose a package.
-2. Select the Stripe provider.
-3. Choose the billing entity and accept the terms.
+2. Select the **Stripe** provider and continue.
+3. Choose the workspace, review the order and accept the terms and the withdrawal consent.
 4. Select **Pay** and complete the payment in Stripe's checkout.
-5. Return to Billing: the banner shows **Payment Successful** when the payment settles.
+5. Return to Billing: **Payment successful** means the balance has been topped up and may take a
+   few moments to reflect.
 
-Cancelling the checkout shows **Payment Cancelled** and adds no Credits. If the provider
-declines the payment, you return without Credits; retry or choose another method. Stripe
-handles card data; VoxiHost never stores your card number.
+If the bank is still verifying a card payment, return shows **Confirming your payment**; the
+balance updates when it clears, and a payment that cannot be verified charges nothing. If you
+cancel the checkout, the banner reads **Payment cancelled** and adds no Credits. If the provider
+declines the payment, you return without Credits; retry or choose another method. Stripe handles
+card data; VoxiHost never stores your card number.
 
 ## Crypto payments
 
-Crypto is handled by **NOWPayments** and has a minimum amount:
+Crypto is handled by **NOWPayments**. In **Add Credits** the provider card reads **Crypto
+Currency**, with “Choose your coin on checkout”. A package below the minimum cannot select it
+and shows **Value too low · min** with the amount and currency.
 
 | Preferred currency | Minimum |
 |---|---|
@@ -51,7 +56,7 @@ Crypto is handled by **NOWPayments** and has a minimum amount:
 | EUR | 10.00 |
 | USD | 11.00 |
 
-1. Choose the crypto provider and confirm the amount.
+1. Choose the **Crypto Currency** provider and confirm the amount.
 2. On the NOWPayments invoice, choose the coin and network you want to pay with. The
    currencies shown are the ones enabled on the provider's account: commonly Bitcoin (BTC),
    Ethereum (ETH), Litecoin (LTC), TRON (TRX), Tether (USDT), TrueUSD on TRON (TUSD),
@@ -60,38 +65,58 @@ Crypto is handled by **NOWPayments** and has a minimum amount:
    Solana and opBNB.
 3. Pay the exact amount shown and keep the transaction link while it confirms.
 
-The transaction stays pending in the transactions table until the network confirms it. Use
-**Continue** to reopen the payment. The provider returns you with the success banner once it
-accepts the payment; Credits are added when the network confirms it.
+Returning from the hosted invoice shows **Confirming your payment**. The top-up is recorded as
+pending until NOWPayments confirms the network transaction; Credits are added when it clears.
+Pending crypto top-ups appear at the top of **Payments** for 2 days, dimmed and marked with
+**Continue**. Selecting the row or **Continue** reopens the hosted payment page in a new tab so
+you can finish paying. If the network confirms a payment, it settles even if the row was not
+opened again.
 
-## Personal receipts vs company invoices
+## Personal confirmation vs company invoice
 
-The billing entity decides which document you receive:
+The workspace you top up determines which document is issued at settlement:
 
-| Entity | Document | Requirements |
+| Workspace | Document | Requirements |
 |---|---|---|
-| Personal profile | Receipt | Name and billing address in the profile |
-| Company profile | Invoice | Activated B2B profile with company name, tax ID (NIP) and address |
+| Personal | **Payment confirmation** | Name and surname in your profile |
+| Business | **Invoice request for this workspace** | Complete B2B legal details in Workspaces: legal name, tax ID (NIP), address, city, postal code and country |
 
-Choose the company entity at checkout only after the company profile is active. Documents
-are available from the transactions table and can be downloaded as PDF. See
-[Billing & wallet](/docs/billing/payments/).
+A personal top-up does not need a billing address for its **Payment confirmation**; the panel
+describes it as “Proves this payment was made. Not a VAT invoice.” A business workspace with
+incomplete legal details cannot be topped up and shows **Add legal details in Workspaces
+first**. In the **Payments** ledger, the **Document** column shows a status dot and label —
+**Requested**, **Rejected**, an invoice number or **Confirmation** — and the transaction detail
+sheet lists documents with **Download PDF** and the KSeF number once an invoice is issued.
+Invoices are issued through KSeF; the legal details of the workspace are snapshotted for the
+document, so keep them current before paying. See [Billing & wallet](/docs/billing/payments/).
 
 ## Currency and conversion
 
 - Credits are denominated in PLN: **1 Credit = 1.00 PLN**.
 - The preferred currency (PLN, EUR or USD) determines the prices shown, the available payment
   methods and the currency charged for top-ups; it does not change the PLN value of a Credit.
-- The exact amount due is always shown before you confirm the payment.
+- The exact amount due is always shown before you confirm the payment. The card is charged in
+  the checkout currency shown during payment; your bank may convert it.
 
-## Withdrawal waiver and refunds
+## Right of withdrawal and refunds
 
-Before paying, the checkout requires accepting the terms and a waiver of the right to
-withdraw, because Credits are delivered immediately and the 14-day cooling-off period is
-excluded.
+Before paying, the checkout requires accepting the terms and a consent to immediate activation
+of your Credits together with acknowledgement of the information about your **14-day right of
+withdrawal**. This consent does not waive that right: Credits are activated instantly so you
+can use them right away, and if you withdraw within 14 days you pay only for the services you
+actually used and the rest is returned.
 
-Credits are **non-refundable** once the top-up is delivered, and confirmed crypto payments are
-irreversible. If a payment succeeded but the service was not delivered, or you believe a
-charge is wrong, file a complaint through support with the transaction date, amount and
-document number. A recognized complaint can result in returned Credits, an extended service
-or another agreed remedy: Credits are not paid out in cash.
+- **Card refunds** are issued by support staff through Stripe to the original card. Credits
+  awarded by the refunded amount are removed from the workspace balance, with a **Payment
+  Refunded** entry in the history and a credit note where applicable.
+- **Crypto refunds** are recorded when NOWPayments reports a `refunded` payment. NOWPayments
+  does not support partial refunds through its API, so a crypto refund returns the whole
+  payment; the awarded Credits are removed and **Payment Refunded** is recorded. Support cannot
+  issue a crypto refund from the panel.
+- **Prepaid services** with unused paid time can sometimes be refunded from the delete page,
+  which shows the amount; your role needs refund permission. Business and third-party products
+  may follow different refund policies under the Terms.
+- To dispute a charge or request a refund, open a support ticket. Billing issues use the
+  **Billing & payments** category; a formal complaint uses **Complaint (reklamacja)**. A
+  recognized complaint may return Credits, extend the service or apply another agreed remedy.
+  Unused Credits are not paid out in cash and are handled under the Terms.

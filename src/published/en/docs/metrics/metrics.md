@@ -3,7 +3,7 @@ image: /assets/images/docs/en/metrics/og-image.png
 title: "Metrics & monitoring"
 description: "Read CPU, memory, disk, network and uptime charts for an instance across every time range the panel offers."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: metrics
 locale: en
 status: published
@@ -16,47 +16,67 @@ author:
 
 ## Time ranges
 
-The **Metrics** tab shows the same data across five ranges:
+The **Metrics** tab has a **Range** control with five buttons: **1H**, **24H**, **48H**, **7D**
+and **30D**. The selected range is shown as **Live (1H)**, **24 hours**, **48 hours**, **7 days**
+or **30 days**.
 
-| Range | Use it for |
-|---|---|
-| **Live (1H)** | Watching the effect of a change right now |
-| **24 Hours** | Daily patterns and recent incidents |
-| **48 Hours** | Comparing today with yesterday |
-| **7 Days** | Weekly load patterns |
-| **30 Days** | Capacity planning and long-term trends |
+| Button | Selected label | Use it for |
+|---|---|---|
+| **1H** | **Live (1H)** | Watching the effect of a change right now |
+| **24H** | **24 hours** | Daily patterns and recent incidents |
+| **48H** | **48 hours** | Comparing today with yesterday |
+| **7D** | **7 days** | Weekly load patterns |
+| **30D** | **30 days** | Capacity planning and long-term trends |
 
-Live is near-real-time and refreshes as it runs. Longer ranges are aggregated, so short
-spikes can be flattened: use the live view when you need the highest resolution (refreshed
-every 10 seconds).
+The live view carries the note **Live samples, refreshed every 10 seconds.** and refreshes as it
+runs. Longer ranges carry **Stored samples for the last …** and are drawn from history. Stored
+history is kept for at most **30 days** and the panel has no export.
 
-## Metric groups
+## Summary cards and metric groups
 
-- **Uptime**: whether the instance was reachable, and gaps in collection.
-- **CPU Usage**: processor load over time; sustained high values mean the plan is too
-  small for the workload.
-- **Memory usage**: RAM used by your server; watch for steady growth that never drops,
-  which usually means a leak.
-- **Disk space**: used capacity; plan for headroom before it reaches 100%.
-- **Disk I/O**: read and write activity; large values alongside slow applications point
-  at the disk rather than the CPU.
-- **Network (public and private)**: throughput on each interface.
-- **Network packets (public and private)**: packet rates, useful for spotting floods or
-  unusual traffic patterns.
+The tab shows two KPI cards:
 
-## Limits of panel metrics
+- **Uptime** — total uptime over the selected range, with **% up over this range** showing the
+  availability percentage (the share of the range the instance was running; 0 while it is fully
+  stopped).
+- **Disk space** — an estimate such as **~12 days left** or **over 10 years**, based on the last
+  7 days of disk usage growth. It shows a dash when the estimate is unavailable.
 
-- VoxiHost collects metrics at the platform level; nothing needs to be installed inside your
-  instance.
-- A stopped instance keeps its history (availability shows 0), but live charts stop updating.
-  An instance that is still being created has no data yet.
-- The panel measures the instance, not your application. It cannot show per-process usage,
-  request latency, query times or business metrics.
-- There is no alerting. If you need notifications, run a monitoring service on the instance
-  or outside it; [/guides/](/guides/) covers options such as Netdata and Uptime Kuma.
-- History is kept for **30 days**; save anything older yourself. The panel has no metrics
-  export.
+Below the cards:
 
-For firewall and network-level events, use the Firewall tab and the
-[Firewall rules](/docs/security/firewall-rules/) documentation. For host-level incidents,
-open a support ticket with the time window and the chart range you were looking at.
+- **Resources**: **CPU usage**, **Memory usage**, **Disk space** (used and total capacity) and
+  **Disk I/O** (read and write).
+- **Network**: **Public network** (traffic in and out), **Public packets** (packet rates),
+  **Private network** and **Private packets**. The two private charts appear only when the
+  instance has a private address; they measure traffic between your own instances inside the
+  zone, which stays there and is not billed.
+
+Live values and legends appear for the live range; longer ranges draw the stored series. Charts
+draw through gaps between samples instead of marking them separately, so use the **Uptime**
+availability percentage to judge downtime rather than the line alone.
+
+## Data sources and qemu-guest-agent
+
+Most metrics — CPU, memory, network, disk I/O and uptime/availability — are collected by
+VoxiHost at the Proxmox host level and need nothing installed inside the instance. **Disk
+space** usage and total are different: they are read from **qemu-guest-agent** inside the
+instance (including filesystem mounts). Keep `qemu-guest-agent` installed and running in the
+instance for disk space readings; without it, the disk space series and estimate are not
+reported. Disk I/O counters still come from the host.
+
+The panel measures the instance, not your application. It cannot show per-process usage,
+request latency, query times or business metrics. When an instance is stopped or suspended, live
+updates pause and the tab shows **Live metrics are paused while the instance is stopped or
+suspended.**; stored history remains available. An instance still being provisioned shows
+**Metrics begin after provisioning finishes.** Other messages include **No samples yet for this
+range.**, **Metrics are temporarily unavailable.**, **Some metrics are temporarily unavailable.**,
+**Could not load live metrics.** and **Could not load metrics history.**
+
+## Limits and next steps
+
+- There is no alerting in the panel. If you need notifications, run a monitoring service on the
+  instance or outside it; [/guides/](/guides/) covers options such as Netdata and Uptime Kuma.
+- There is no metrics export; history is kept for **30 days**, so save anything older yourself.
+- For firewall and network-level events, use the Firewall tab and the
+  [Firewall rules](/docs/security/firewall-rules/) documentation. For host-level incidents,
+  open a support ticket with the time window and the chart range you were looking at.

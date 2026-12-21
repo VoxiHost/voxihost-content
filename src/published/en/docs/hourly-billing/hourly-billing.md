@@ -3,7 +3,7 @@ image: /assets/images/docs/en/hourly-billing/og-image.png
 title: Hourly billing
 description: "How prepaid hourly VPS instances accrue charges, renew, suspend and get destroyed, and what hourly instances cannot do."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: hourly-billing
 locale: en
 status: published
@@ -16,69 +16,81 @@ author:
 
 ## What hourly billing is
 
-Hourly instances are prepaid but metered: instead of choosing a fixed plan and cycle, you
-configure processors, memory and storage and pay for the time the instance runs. The deploy
-form shows an **Hourly Rate** and an approximate monthly value, plus a **Monthly Cap** in
-the order summary.
+Hourly instances are prepaid and metered: you configure processors, memory, storage, classes,
+bandwidth and add-ons, and pay for the time the instance runs. The deploy form shows a
+**Monthly cap** — the ceiling for the configuration — with **Credits per hour**, **Per hour
+running**, **Per second running** and **If stopped** estimates. The footer shows **Monthly
+total**, and the summary notes **Billed per second, never above the monthly cap.** Billing
+starts when the instance boots.
 
-Hourly billing is useful for short-lived workloads, testing and projects that are idle for
-long periods and can be stopped.
+Hourly billing suits short-lived workloads, testing and projects that stay idle for long
+periods and can be stopped. Stopping releases CPU and memory; the disk and any public addresses
+remain billable.
 
 ## How charges accrue
 
-- The rate is based on the resources you selected at deploy time.
-- Charges are drawn from your Credit balance for the time the instance runs.
-- Deleting an instance ends it; there is no dormant hourly instance left behind.
-- The **Monthly Cap** in the order summary shows the ceiling for an hourly configuration.
+- The rate is based on the resources and add-ons you chose; charges are drawn from the Credit
+  balance of the workspace that owns the instance.
+- Usage is charged per second while the instance runs. The **Monthly cap** is a ceiling on the
+  charge for that configuration for the month, not a prepayment or a fixed charge.
+- Each running instance has its own meter. Deleting an instance ends its meter once the
+  deletion completes; there is no dormant hourly instance left behind.
+- The **If stopped** estimate shows what remains billable while the instance is off: its disk
+  and billable public addresses. CPU and memory are not charged while it is stopped.
+- The primary IPv4 address and the first IPv6 address are included. Additional public
+  addresses are billed per second, capped monthly at the rates shown in the panel.
 
-Resources cannot be resized on an hourly instance after deployment. To change processors,
-memory or storage, deploy a new instance with the desired configuration.
+Resources can be changed after deployment without redeploying; see
+[Resizing and add-ons](#resizing-and-add-ons). Disk can only grow, never shrink.
 
-## Renewal and extending
+## Resizing and add-ons
 
-The instance **Overview** tab shows **Next Renewal** with an **Extend Instance** action and
-the **Auto-Renew** toggle.
+A metered instance can be reshaped after deployment from **Overview** → **Shape configuration**
+→ **Resize**. The instance must be stopped before the new shape is applied; a resize cannot run
+on a live or suspended VM. You can change CPU, memory, CPU and memory classes, disk growth,
+disk performance and public bandwidth. Disk can only grow. Changed resources are priced at the
+current rate card when the new shape is applied and the monthly cap is recalculated; unchanged
+resources keep their locked rate. The page shows the old and new shape before you apply it.
 
-- Keep **Auto-Renew** enabled if the instance must keep running; the panel then charges the
-  next period from your balance.
-- Use **Extend Instance** to pay for additional time. On an hourly instance it becomes
-  available once the instance is suspended; it buys **one more hour** at the current hourly
-  rate and brings the instance back.
-- If the balance cannot cover a renewal and auto-renew is on, the instance is suspended.
+Hourly instances support self-service add-ons from the instance tabs:
 
-## Zero balance, suspension and deletion
+- **Backups**: snapshots on demand with **Take snapshot** and bought snapshot slots, kept for
+  the slot retention (7 days by default) and billed per second up to a monthly cap. **Weekly
+  backups** are a separate weekly archive with 4, 13 or 26 weeks of retention and do not use a
+  snapshot slot.
+- **Network**: **Enable private network** adds a private interface with the included base
+  speed; higher private speeds are available through **Change speed**, are prorated when
+  enabled or changed and are billed per second, capped monthly. Private traffic stays inside the
+  zone and is not billed as egress.
+- **Public addresses**: **Add address** buys extra IPv4 or IPv6 addresses per family, billed
+  per second and capped monthly; **Change address** re-points an address and **Release address**
+  returns it. The primary IPv4 and first IPv6 are included as described above.
 
-- When the balance cannot cover the next hour, the instance expires and is suspended. A
-  warning email is sent about **30 minutes** before an hourly expiry, unless the instance will
-  auto-renew from the balance.
-- A suspended instance does not serve traffic. Top up and restore it, or destroy it if you
-  no longer need it.
-- If it is not renewed, the instance is **permanently deleted with its data after 7 days**
-  from expiry.
-- **Destroy Instance** is in **Danger Zone** and requires typing the instance name. It is
-  permanent.
+## Balance, suspension and deletion
 
-Destroying an hourly instance is the normal way to stop paying for it. Take a backup or
-export your data first: hourly instances cannot use the backup add-on, so the data is gone
-with the instance.
+There is no **Auto-Renew**, **Next Renewal**, **Extend Instance** or **Billing Scheme** on an
+hourly instance. It has no fixed renewal date or prepaid expiry: it keeps running while the
+workspace balance covers its usage, up to the monthly cap.
 
-## Limits of hourly instances
+- Low-balance emails are sent when the projected balance falls to **3 days** of runway, then
+  again at **1 day**. The threshold is remembered per workspace wallet, so a partial top-up does
+  not repeat an email already sent.
+- If the balance cannot cover a charging segment, the first shortfall gives the instance a
+  **48-hour grace** period once per service, during which it keeps running while you top up.
+- If a shortfall occurs after that grace has been used, the instance is suspended. A suspended
+  instance stops serving traffic. Top up the workspace that owns it and start it again from the
+  instance **Overview**; if it stays suspended, open a support ticket.
+- A suspended instance is kept for **7 days** and then deleted together with its data.
 
-| Feature | Hourly |
-|---|---|
-| Add-ons (backups, extra IPs, private network) | Not available |
-| Private networking | Not available |
-| Automatic Backups | Not available |
-| Promo codes | Not available |
-| Resizing resources | Not possible after deploy |
-| Self-service destroy | Available, with typed confirmation |
+To stop paying for an hourly instance, delete it from **Danger Zone** with **Delete** (or
+**Delete instance** on the delete page). Deleting requires the instance to be stopped and not
+reinstalling; you confirm by typing the instance name and selecting **Delete instance**. The
+disk, addresses and instance slot are released when the deletion completes, and the metered
+copy notes that billing stops then, with no unused paid period to credit. Deletion is permanent:
+take any backup, snapshot or export you need elsewhere first.
 
-Deploy a monthly instance when you need private networking, backups or add-ons. Monthly plans
-are paid per cycle and support discounts; hourly plans are metered per hour.
+## Switching billing models
 
-## Switching between Monthly and Hourly
-
-On a **monthly** instance the **Overview** tab has a **Billing Scheme** action. It changes the
-prepaid billing cycle (longer periods at a discount), is free, and takes effect at the next
-renewal. Billing Scheme is not available on hourly instances; to change billing model, contact
-support.
+A metered (hourly) instance uses the metered billing model only. It has no **Billing Scheme**
+action and no prepaid cycle to change: use **Resize** and the add-ons above to change resources,
+or deploy a separate instance with the configuration you need.
