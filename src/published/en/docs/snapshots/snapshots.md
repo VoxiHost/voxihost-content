@@ -29,7 +29,7 @@ features, plus a support-only emergency copy:
 A restore always stops the instance and overwrites its current disk with the snapshot.
 Backups cover the whole instance, not individual files, and do not replace application-level
 exports. Snapshots and weekly backups are available on metered instances; they do not
-depend on a separate hourly or monthly plan.
+require a separate plan.
 
 ## Snapshot slots and charges
 

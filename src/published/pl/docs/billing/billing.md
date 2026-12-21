@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/billing/og-image.png
 title: "Płatności i portfel"
-description: "Kredyty, doładowania, historia transakcji, dokumenty, auto-doładowanie i to, jak rozliczenie za czas utrzymuje usługi w działaniu."
+description: "Kredyty, doładowania, historia transakcji, dokumenty, auto-doładowanie i to, jak rozliczenie za użycie utrzymuje usługi w działaniu."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: billing
@@ -22,7 +22,7 @@ VoxiHost działa w modelu przedpłaconym. Portfel przechowuje **Credits**; **1 k
 (kursy walutowe Narodowego Banku Polskiego).
 
 - Wdrożenie, działanie i zmiana usługi pobierają kredyty z salda.
-- Usługi są rozliczane za czas i działają, dopóki saldo pokrywa ich zużycie; zobacz
+- Usługi są rozliczane za użycie i działają, dopóki saldo pokrywa ich zużycie; zobacz
   [Zasady przedpłaty i zawieszenie](#zasady-przedplaty-i-zawieszenie).
 
 Portfel należy do **aktywnej przestrzeni**, a nie do całego konta, więc firma i przestrzeń
@@ -164,9 +164,9 @@ preferowanej do wyświetlania; bank może przeliczyć kwotę.
 ## Zasady przedpłaty i zawieszenie
 
 - Nie ma auto-renew, **Extend Instance**, **Next Renewal** ani **Billing Scheme**. Usługi
-  rozliczane za czas są opłacane za sekundę działania, a **Monthly cap** jest górnym limitem, nie
+  rozliczane za użycie są opłacane za sekundę działania, a **Monthly cap** jest górnym limitem, nie
   opłatą. Usunięcie usługi kończy jej licznik.
-- Zatrzymanie instancji rozliczanej za czas zatrzymuje opłaty za CPU i pamięć; dysk i ewentualne
+- Zatrzymanie instancji rozliczanej za użycie zatrzymuje opłaty za CPU i pamięć; dysk i ewentualne
   płatne publiczne adresy pozostają płatne. Pierwszy adres IPv4 i pierwszy adres IPv6 są wliczone.
 - E-maile o niskim saldzie są wysyłane, gdy przewidywany zapas spadnie do **3 dni**, a potem
   ponownie do **1 dnia**. Próg jest zapamiętywany na portfelu przestrzeni, więc częściowe
@@ -176,7 +176,7 @@ preferowanej do wyświetlania; bank może przeliczyć kwotę.
   kolejny niedobór zawiesza instancję. Zawieszona instancja przestaje obsługiwać ruch.
 - Instancja pozostawiona w zawieszeniu zostaje usunięta wraz z danymi po **7 dniach**. Doładuj
   przestrzeń, do której należy usługa, i przywróć ją z zakładki Overview instancji; jeśli nadal
-  jest zawieszona, otwórz zgłoszenie. Zobacz [Rozliczenie godzinowe](/pl/docs/billing/hourly/).
+  jest zawieszona, otwórz zgłoszenie. Zobacz [Rozliczenie za użycie](/pl/docs/billing/hourly/).
 
 ## Gdy coś wygląda źle
 

@@ -29,7 +29,7 @@ samoobsługowe oraz kopia awaryjna dostępna tylko przez support:
 Przywracanie zawsze zatrzymuje instancję i zastępuje jej bieżący dysk snapshotem. Kopie
 obejmują całą instancję, a nie pojedyncze pliki, i nie zastępują eksportów na poziomie
 aplikacji. Snapshoty i cotygodniowe kopie są dostępne na instancjach rozliczanych za
-sekundę; nie zależą od osobnego planu godzinowego ani miesięcznego.
+użycie; nie wymagają osobnego planu.
 
 ## Miejsca na snapshoty i opłaty
 

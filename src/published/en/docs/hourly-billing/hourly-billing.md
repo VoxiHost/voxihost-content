@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/hourly-billing/og-image.png
-title: Hourly billing
-description: "How metered (hourly) VPS instances are billed per second against a monthly cap, what happens when Credits run out, and which add-ons hourly instances support."
+title: Metered billing
+description: "How metered VPS instances are billed per second against a monthly cap, what happens when Credits run out, and which add-ons they support."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: hourly-billing
@@ -14,16 +14,16 @@ author:
   link: https://voxihost.pl/
 ---
 
-## What hourly billing is
+## What metered billing is
 
-Hourly instances are prepaid and metered: you configure processors, memory, storage, classes,
-bandwidth and add-ons, and pay for the time the instance runs. The deploy form shows a
+Metered instances are prepaid: you configure processors, memory, storage, classes, bandwidth
+and add-ons, and pay for the time the instance runs. The deploy form shows a
 **Monthly cap** — the ceiling for the configuration — with **Credits per hour**, **Per hour
 running**, **Per second running** and **If stopped** estimates. The footer shows **Monthly
 total**, and the summary notes **Billed per second, never above the monthly cap.** Billing
 starts when the instance boots.
 
-Hourly billing suits short-lived workloads, testing and projects that stay idle for long
+Metered billing suits short-lived workloads, testing and projects that stay idle for long
 periods and can be stopped. Stopping releases CPU and memory; the disk and any public addresses
 remain billable.
 
@@ -34,7 +34,7 @@ remain billable.
 - Usage is charged per second while the instance runs. The **Monthly cap** is a ceiling on the
   charge for that configuration for the month, not a prepayment or a fixed charge.
 - Each running instance has its own meter. Deleting an instance ends its meter once the
-  deletion completes; there is no dormant hourly instance left behind.
+  deletion completes; there is no dormant metered instance left behind.
 - The **If stopped** estimate shows what remains billable while the instance is off: its disk
   and billable public addresses. CPU and memory are not charged while it is stopped.
 - The primary IPv4 address and the first IPv6 address are included. Additional public
@@ -52,7 +52,7 @@ disk performance and public bandwidth. Disk can only grow. Changed resources are
 current rate card when the new shape is applied and the monthly cap is recalculated; unchanged
 resources keep their locked rate. The page shows the old and new shape before you apply it.
 
-Hourly instances support self-service add-ons from the instance tabs:
+Metered instances support self-service add-ons from the instance tabs:
 
 - **Backups**: snapshots on demand with **Take snapshot** and bought snapshot slots, kept for
   the slot retention (7 days by default) and billed per second up to a monthly cap. **Weekly
@@ -68,8 +68,8 @@ Hourly instances support self-service add-ons from the instance tabs:
 
 ## Balance, suspension and deletion
 
-There is no **Auto-Renew**, **Next Renewal**, **Extend Instance** or **Billing Scheme** on an
-hourly instance. It has no fixed renewal date or prepaid expiry: it keeps running while the
+There is no **Auto-Renew**, **Next Renewal**, **Extend Instance** or **Billing Scheme** on a
+metered instance. It has no fixed renewal date or prepaid expiry: it keeps running while the
 workspace balance covers its usage, up to the monthly cap.
 
 - Low-balance emails are sent when the projected balance falls to **3 days** of runway, then
@@ -82,7 +82,7 @@ workspace balance covers its usage, up to the monthly cap.
   instance **Overview**; if it stays suspended, open a support ticket.
 - A suspended instance is kept for **7 days** and then deleted together with its data.
 
-To stop paying for an hourly instance, delete it from **Danger Zone** with **Delete** (or
+To stop paying for a metered instance, delete it from **Danger Zone** with **Delete** (or
 **Delete instance** on the delete page). Deleting requires the instance to be stopped and not
 reinstalling; you confirm by typing the instance name and selecting **Delete instance**. The
 disk, addresses and instance slot are released when the deletion completes, and the metered
@@ -91,6 +91,6 @@ take any backup, snapshot or export you need elsewhere first.
 
 ## Switching billing models
 
-A metered (hourly) instance uses the metered billing model only. It has no **Billing Scheme**
+A metered instance uses the metered billing model only. It has no **Billing Scheme**
 action and no prepaid cycle to change: use **Resize** and the add-ons above to change resources,
 or deploy a separate instance with the configuration you need.

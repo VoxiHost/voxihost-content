@@ -19,8 +19,8 @@ author:
 
 Strona Overview to strona główna panelu. Odpowiada na trzy pytania:
 
-- **Monthly total**: miesięczny odpowiednik kosztu wszystkich usług, w tym instancji
-  godzinowych przeliczonych na pełny miesiąc.
+- **Monthly total**: łączny miesięczny limit wszystkich usług, a pod spodem równowartość
+  **Credits/h** i **Credits/s, billed per second**.
 - **Running**: ile instancji działa spośród wszystkich.
 - **Next renewal**: najbliższa data i kwota odnowienia, `Nothing due` albo odnowienie
   oznaczone jako `Expired`.
@@ -44,7 +44,7 @@ dopóki jej nie zaakceptujesz. Opisuje to strona
 ## Lista VPS
 
 Otwórz **VPS Instances** w menu bocznym. Jedna lista z nagłówkiem **Your VPS Instances**
-pokazuje razem instancje miesięczne i godzinowe. Każda karta pokazuje status, nazwę instancji,
+pokazuje wszystkie Twoje instancje VPS. Każda karta pokazuje status, nazwę instancji,
 zużycie CPU/RAM/dysku, publiczny IPv4 (lub `Pending`, gdy adres jest przydzielany),
 parametry planu oraz przyciski zasilania **Start Instance**, **Restart Instance**
 i **Stop Instance**. Kliknij kartę lub nazwę, aby otworzyć instancję. Lista odświeża się
@@ -84,8 +84,8 @@ opłacone, otwórz zgłoszenie z nazwą instancji i czasem zatrzymania.
   wyłączenie zasilania i może utracić niezapisane dane. Obie wymagają potwierdzenia.
 
 Akcje zasilania są niedostępne, gdy trwa operacja, np. `installing` lub `restoring`.
-Zatrzymanie instancji nie wstrzymuje rozliczenia planów miesięcznych; instancje godzinowe
-rozliczają się zgodnie z zasadami opisanymi w [Rozliczeniu godzinowym](/pl/docs/billing/hourly/).
+Zatrzymanie instancji wstrzymuje opłaty za CPU i pamięć; dysk i płatne adresy są nadal
+naliczane zgodnie z zasadami opisanymi w [Rozliczeniu za użycie](/pl/docs/billing/hourly/).
 
 ## Przegląd instancji
 

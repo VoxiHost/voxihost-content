@@ -18,8 +18,8 @@ author:
 
 The Overview page is the panel home. It answers three questions at a glance:
 
-- **Monthly total**: the monthly-equivalent cost of all your services, including hourly
-  instances projected to a full month.
+- **Monthly total**: the combined monthly cap of all your services, with the equivalent
+  **Credits/h** and **Credits/s, billed per second** shown underneath.
 - **Running**: how many instances are running out of your total.
 - **Next renewal**: the next date and amount due, `Nothing due`, or an `Expired`
   renewal.
@@ -43,8 +43,8 @@ page instead of this one until you accept it. See
 
 ## Your VPS list
 
-Open **VPS Instances** in the sidebar. One list, headed **Your VPS Instances**, shows both
-monthly and hourly instances together. Each card shows the status, the instance name,
+Open **VPS Instances** in the sidebar. One list, headed **Your VPS Instances**, shows all
+your VPS instances. Each card shows the status, the instance name,
 CPU/RAM/disk utilisation, public IPv4 (or `Pending` while it is being assigned), the
 plan specifications and the power buttons **Start Instance**, **Restart Instance** and
 **Stop Instance**. Select a card or its name to open the instance. The list refreshes
@@ -83,8 +83,8 @@ Start, restart and stop are available on the instance header and on the list car
   power off and may lose unsaved data. Both require confirmation.
 
 Power actions are unavailable while an operation such as `installing` or `restoring` is
-in progress. Stopping an instance does not stop billing for monthly plans; hourly billing
-follows the rules in [Hourly billing](/docs/billing/hourly/).
+in progress. Stopping an instance stops the CPU and memory charges; its disk and billable
+addresses stay charged as described in [Metered billing](/docs/billing/hourly/).
 
 ## Instance overview
 

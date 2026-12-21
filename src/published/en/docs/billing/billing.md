@@ -171,7 +171,7 @@ display currency; your bank may convert it.
   shortfall suspends the instance. A suspended instance stops serving traffic.
 - An instance kept suspended is deleted with its data after **7 days**. Top up the workspace that
   owns the service and restore it from the instance Overview; if it stays suspended, open a
-  support ticket. See [Hourly billing](/docs/billing/hourly/).
+  support ticket. See [Metered billing](/docs/billing/hourly/).
 
 ## If something looks wrong
 
