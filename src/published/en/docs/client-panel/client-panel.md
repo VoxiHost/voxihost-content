@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/en/client-panel/og-image.png
-title: Managing your VPS
-description: "Find your instances, read their statuses, use power controls and work with the Overview, Settings and Danger Zone tabs."
+title: Managing your VPS instances
+description: "Find your VPS instances, read their statuses, use power controls and work with the Overview, Settings and Danger Zone tabs."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: client-panel
 locale: en
 status: published
@@ -18,11 +18,11 @@ author:
 
 The Overview page is the panel home. It answers three questions at a glance:
 
-- **Monthly cost**: the monthly-equivalent cost of all your services, including hourly
-  instances projected to a full month.
+- **Monthly total**: the combined monthly cap of all your services, with the equivalent
+  **Credits/h** and **Credits/s, billed per second** shown underneath.
 - **Running**: how many instances are running out of your total.
-- **Next renewal**: the next date and amount due, or `Nothing due`, `Expired` or
-  `auto-renew off` when a renewal is not scheduled.
+- **Next renewal**: the next date and amount due, `Nothing due`, or an `Expired`
+  renewal.
 
 The KPIs and the services list belong to the **active workspace**, whose name sits in the top
 bar, and at the top of the sidebar on wide screens. A personal account starts with one Personal
@@ -43,15 +43,12 @@ page instead of this one until you accept it. See
 
 ## Your VPS list
 
-Open **VPS Instances** in the sidebar. Two tabs separate the billing models:
-
-- **Recurring Plans**: monthly instances.
-- **Hourly Billing**: hourly instances.
-
-Each card shows the status, the instance name, CPU/RAM/disk utilisation, public IPv4 (or
-`Pending IP...` while it is being assigned) and the plan specifications. Select a card or
-its name to open the instance. The list refreshes automatically, so status changes appear
-without reloading.
+Open **VPS Instances** in the sidebar. One list, headed **Your VPS Instances**, shows all
+your VPS instances. Each card shows the status, the instance name,
+CPU/RAM/disk utilisation, public IPv4 (or `Pending` while it is being assigned), the
+plan specifications and the power buttons **Start Instance**, **Restart Instance** and
+**Stop Instance**. Select a card or its name to open the instance. The list refreshes
+automatically, so status changes appear without reloading.
 
 The empty tile **Deploy a VPS Instance** opens the deploy form described in
 [Deploying a VPS](/docs/platform/deploy-vps/).
@@ -81,21 +78,27 @@ Start, restart and stop are available on the instance header and on the list car
 
 - **Start** powers on a stopped instance.
 - **Restart** reboots it. A confirmation is required because the instance loses uptime.
-- **Stop** powers it off. A confirmation is required; running services stop immediately.
+- **Stop** opens two options on the instance header: **Soft stop** asks the guest operating
+  system to shut down safely, and billing continues until it stops; **Hard stop** forces the
+  power off and may lose unsaved data. Both require confirmation.
 
 Power actions are unavailable while an operation such as `installing` or `restoring` is
-in progress. Stopping an instance does not stop billing for monthly plans; hourly billing
-follows the rules in [Hourly billing](/docs/billing/hourly/).
+in progress. Stopping an instance stops the CPU and memory charges; its disk and billable
+addresses stay charged as described in [Metered billing](/docs/billing/hourly/).
 
-## Extend, auto-renew or change the billing cycle
+## Instance overview
 
-The Overview tab is the instance home:
+The **Overview** tab is the instance home:
 
-- **Resource Usage**: live CPU, RAM and disk rings.
-- **Instance Details**: location, zone, specifications, network and creation date.
-- **Billing & Subscription**: the current **Billing Scheme** (select it to change the
-  billing cycle; free and applied at the next renewal), **Next Renewal** with an
-  **Extend Instance** action, the renewal cost or hourly rate, and the **Auto-Renew** toggle.
+- **Run rate** for metered instances: the hourly rate, the **Credits/s, billed per second**
+  figure and the monthly cap. A prepaid term shows **Billing**, **Prepaid** and the date the
+  term is paid through.
+- **CPU**, **RAM** and **Disk**: current usage against the instance's allocation.
+- **General information**: status, region, availability zone, launch time, operating system
+  and instance ID.
+- **Protection**: backup and snapshot status, firewall posture and virtual TPM (vTPM).
+- **Shape configuration**: vCPU, memory, availability, uptime and volume, with a **Resize**
+  link for metered instances when your role allows creating services.
 
 Other tabs are covered separately: [Console, SSH & RDP](/docs/platform/console-access/),
 [Metrics](/docs/platform/metrics/), [Networking](/docs/platform/networking/),
@@ -104,20 +107,22 @@ Other tabs are covered separately: [Console, SSH & RDP](/docs/platform/console-a
 
 ## Settings
 
-The **Settings** tab contains one setting: **Instance Name**, which also updates the
-hostname shown in the panel. Select **Save** to apply it. Operating system changes are in
-the Danger Zone, not here.
+The **Settings** tab contains the **Hostname** card with one field, **Instance name**.
+Select **Save** to apply it; it also updates the hostname shown in the panel. Operating
+system changes are in the Danger Zone, not here.
 
 ## Danger Zone
 
-The Danger Zone contains irreversible actions:
+The **Danger Zone** contains irreversible actions:
 
-- **Reinstall Operating System**: choose a new OS family and version and set a new root
-  password. All data on the instance is erased. See
+- **Reinstall Operating System**: select **Reinstall**, choose a new OS family and version
+  and set a new root password. All data on the instance is erased. See
   [Operating systems](/docs/platform/operating-systems/).
-- **Destroy Instance**: available for hourly instances. You must type the instance name
-  to confirm. Destroys are permanent; take a backup first if you might need the data.
+- **Delete instance**: select **Delete**. The instance must be stopped first, and you must
+  type the instance name to confirm. Deleting stops the meter and releases the disk,
+  addresses and instance slot. If your role has billing access and the unused paid period is
+  eligible, that time is credited back to the workspace; otherwise the remaining paid time
+  is forfeited.
 
-For monthly instances there is no self-service destroy. Turn off **Auto-Renew** on the
-Overview tab and let the instance expire; an expired instance is suspended and permanently
-deleted with its data after the 7-day grace period.
+Deletion is permanent; take a backup first if you might need the data. If your role lacks
+permission to delete services, the action is locked.

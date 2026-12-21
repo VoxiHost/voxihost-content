@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/pl/client-panel/og-image.png
-title: Zarządzanie VPS
-description: "Znajdź swoje instancje, odczytaj statusy, używaj sterowania zasilaniem i pracuj z zakładkami Overview, Settings i Danger Zone."
+title: Zarządzanie instancjami VPS
+description: "Znajdź swoje instancje VPS, odczytaj statusy, używaj sterowania zasilaniem i pracuj z zakładkami Overview, Settings i Danger Zone."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: client-panel
 locale: pl
 status: published
@@ -19,11 +19,11 @@ author:
 
 Strona Overview to strona główna panelu. Odpowiada na trzy pytania:
 
-- **Monthly cost**: miesięczny odpowiednik kosztu wszystkich usług, w tym instancji
-  godzinowych przeliczonych na pełny miesiąc.
+- **Monthly total**: łączny miesięczny limit wszystkich usług, a pod spodem równowartość
+  **Credits/h** i **Credits/s, billed per second**.
 - **Running**: ile instancji działa spośród wszystkich.
-- **Next renewal**: najbliższa data i kwota odnowienia albo `Nothing due`, `Expired`
-  lub `auto-renew off`, gdy odnowienie nie jest zaplanowane.
+- **Next renewal**: najbliższa data i kwota odnowienia, `Nothing due` albo odnowienie
+  oznaczone jako `Expired`.
 
 Karty KPI i lista usług należą do **aktywnej przestrzeni**, której nazwa jest na górnym pasku,
 a na szerokich ekranach na górze paska bocznego. Konto prywatne zaczyna od jednej przestrzeni
@@ -43,15 +43,12 @@ dopóki jej nie zaakceptujesz. Opisuje to strona
 
 ## Lista VPS
 
-Otwórz **VPS Instances** w menu bocznym. Dwie zakładki rozdzielają modele rozliczenia:
-
-- **Recurring Plans**: instancje miesięczne.
-- **Hourly Billing**: instancje godzinowe.
-
-Każda karta pokazuje status, nazwę instancji, zużycie CPU/RAM/dysku, publiczny IPv4 (lub
-`Pending IP...`, gdy adres jest przydzielany) oraz parametry planu. Kliknij kartę lub nazwę,
-aby otworzyć instancję. Lista odświeża się automatycznie, więc zmiany statusu widać bez
-przeładowania strony.
+Otwórz **VPS Instances** w menu bocznym. Jedna lista z nagłówkiem **Your VPS Instances**
+pokazuje wszystkie Twoje instancje VPS. Każda karta pokazuje status, nazwę instancji,
+zużycie CPU/RAM/dysku, publiczny IPv4 (lub `Pending`, gdy adres jest przydzielany),
+parametry planu oraz przyciski zasilania **Start Instance**, **Restart Instance**
+i **Stop Instance**. Kliknij kartę lub nazwę, aby otworzyć instancję. Lista odświeża się
+automatycznie, więc zmiany statusu widać bez przeładowania strony.
 
 Kafelek **Deploy a VPS Instance** otwiera formularz wdrożenia opisany w
 [Wdrażanie VPS](/pl/docs/platform/deploy-vps/).
@@ -82,21 +79,28 @@ opłacone, otwórz zgłoszenie z nazwą instancji i czasem zatrzymania.
 
 - **Start** uruchamia zatrzymaną instancję.
 - **Restart** restartuje system. Wymaga potwierdzenia, bo instancja zostanie na chwilę wyłączona.
-- **Stop** wyłącza instancję. Wymaga potwierdzenia; działające usługi zatrzymują się od razu.
+- **Stop** w nagłówku instancji otwiera dwie opcje: **Soft stop** prosi system gościa
+  o bezpieczne wyłączenie, a rozliczenie trwa do zatrzymania; **Hard stop** wymusza
+  wyłączenie zasilania i może utracić niezapisane dane. Obie wymagają potwierdzenia.
 
 Akcje zasilania są niedostępne, gdy trwa operacja, np. `installing` lub `restoring`.
-Zatrzymanie instancji nie wstrzymuje rozliczenia planów miesięcznych; instancje godzinowe
-rozliczają się zgodnie z zasadami opisanymi w [Rozliczeniu godzinowym](/pl/docs/billing/hourly/).
+Zatrzymanie instancji wstrzymuje opłaty za CPU i pamięć; dysk i płatne adresy są nadal
+naliczane zgodnie z zasadami opisanymi w [Rozliczeniu za użycie](/pl/docs/billing/hourly/).
 
-## Przedłużenie, auto-renew i cykl rozliczeniowy
+## Przegląd instancji
 
-Zakładka Overview to strona domowa instancji:
+Zakładka **Overview** to strona domowa instancji:
 
-- **Resource Usage**: bieżące wskaźniki CPU, RAM i dysku.
-- **Instance Details**: lokalizacja, strefa, parametry, sieć i data utworzenia.
-- **Billing & Subscription**: bieżący **Billing Scheme** (po wybraniu zmienia cykl
-  rozliczeniowy; bezpłatnie, obowiązuje od następnego odnowienia), **Next Renewal** z akcją
-  **Extend Instance**, koszt odnowienia lub stawka godzinowa oraz przełącznik **Auto-Renew**.
+- **Run rate** dla instancji rozliczanych za użycie: stawka godzinowa, wartość **Credits/s,
+  billed per second** i miesięczny limit. Opłacony z góry okres pokazuje **Billing**,
+  **Prepaid** i datę opłacenia okresu.
+- **CPU**, **RAM** i **Disk**: bieżące zużycie względem przydziału instancji.
+- **General information**: status, region, strefa dostępności, czas uruchomienia, system
+  operacyjny i identyfikator instancji.
+- **Protection**: stan kopii zapasowych i snapshotów, stan firewalla oraz wirtualny TPM
+  (vTPM).
+- **Shape configuration**: vCPU, pamięć, dostępność, uptime i wolumen, z odnośnikiem
+  **Resize** dla instancji rozliczanych za użycie, gdy Twoja rola pozwala tworzyć usługi.
 
 Pozostałe zakładki opisują osobne strony:
 [Konsola, SSH i RDP](/pl/docs/platform/console-access/),
@@ -106,20 +110,22 @@ Pozostałe zakładki opisują osobne strony:
 
 ## Ustawienia
 
-Zakładka **Settings** zawiera jedno ustawienie: **Instance Name**, które aktualizuje też
-hostname widoczny w panelu. Wybierz **Save**, aby zapisać. Zmiana systemu operacyjnego jest
-w strefie ryzyka, nie tutaj.
+Zakładka **Settings** zawiera kartę **Hostname** z jednym polem, **Instance name**.
+Wybierz **Save**, aby zapisać; aktualizuje to też hostname widoczny w panelu. Zmiana
+systemu operacyjnego jest w strefie ryzyka, nie tutaj.
 
 ## Strefa ryzyka
 
 **Danger Zone** zawiera nieodwracalne akcje:
 
-- **Reinstall Operating System**: wybierz nową rodzinę i wersję systemu oraz nowe hasło
-  roota. Wszystkie dane na instancji zostaną usunięte. Zobacz
+- **Reinstall Operating System**: wybierz **Reinstall**, wybierz nową rodzinę i wersję
+  systemu oraz nowe hasło roota. Wszystkie dane na instancji zostaną usunięte. Zobacz
   [Systemy operacyjne](/pl/docs/platform/operating-systems/).
-- **Destroy Instance**: dostępne dla instancji godzinowych. Musisz wpisać nazwę instancji,
-  aby potwierdzić. Usunięcie jest trwałe; jeśli dane mogą być potrzebne, najpierw zrób kopię.
+- **Delete instance**: wybierz **Delete**. Instancja musi być najpierw zatrzymana, a do
+  potwierdzenia trzeba wpisać jej nazwę. Usunięcie zatrzymuje licznik i zwalnia dysk,
+  adresy oraz miejsce na instancję. Jeśli Twoja rola ma dostęp do rozliczeń, a niewykorzystany
+  okres jest uprawniony, ten czas wraca na saldo przestrzeni; w przeciwnym razie pozostały
+  opłacony czas przepada.
 
-Dla instancji miesięcznych nie ma samodzielnego usuwania. Wyłącz **Auto-Renew** w zakładce
-Overview i pozwól instancji wygasnąć; wygasła instancja zostaje zawieszona, a po 7-dniowym
-okresie łaski trwale usunięta wraz z danymi.
+Usunięcie jest trwałe; jeśli dane mogą być potrzebne, najpierw zrób kopię. Gdy Twoja rola nie
+ma uprawnienia do usuwania usług, akcja jest zablokowana.

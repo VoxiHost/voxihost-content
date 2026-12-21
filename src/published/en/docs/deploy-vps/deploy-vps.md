@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/en/deploy-vps/og-image.png
 title: Deploying a VPS
-description: "Every VPS deploy option explained - region and zone, tier, billing cycle, operating system, add-ons and errors."
+description: "Every VPS deploy option explained - region and zone, shape and classes, operating system, access, add-ons and errors."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: deploy-vps
 locale: en
 status: published
@@ -16,143 +16,143 @@ author:
 
 ## Before you deploy
 
-You need a Credit balance covering the **Total Due**, a password manager for the root
-password, and an optional SSH client; the browser console works without one.
+VoxiHost VPS instances are metered: you are billed per second, never above the monthly cap
+shown in the deploy form. Nothing is charged up front. The form reserves a **1-hour hold**
+from your Credit balance while the instance is created; if the balance is short, it shows
+**Short X Credits** and offers **Add Credits**. The order is refused if the balance cannot
+cover the hold.
 
-The deploy form charges the first period from your Credit balance immediately. Make
-sure the balance covers the **Total Due** shown in the Order Summary; if it does not, the
-form offers **Top up balance** instead of deploying.
+You need enough Credits for that hold, a password manager, and optionally an SSH client;
+the browser console works without one.
 
-Three things can stop a deployment before capacity is even checked:
+Stopping an instance does not stop all billing: the disk and public IPv4 address continue to
+be charged while it is stopped. Deleting the instance ends its billing.
 
-- An insufficient balance.
-- An account or resource limit reached (contact support if you need more instances).
-- An invalid operating system, hostname or password.
+## Start, shape and classes
 
-**Monthly** instances are paid per billing cycle and can use add-ons, promos and
-private networking. **Hourly** instances are prepaid as they run, are configured with
-resource steppers instead of plan cards, and do not support add-ons. The billing models
-are compared in [Hourly billing](/docs/billing/hourly/).
+The deploy wizard runs through **Start**, **Size**, **Shape**, **Image and access**,
+**Placement**, **Add-ons** and **Review**. You can start from a ready-made plan
+(**Cost-optimized**, **Regular performance** or **General purpose**) or set the shape
+yourself.
+
+Every shape has a CPU class and a RAM class:
+
+- **Opportunity** is the cheapest reclaimable capacity, taken back first when the host needs
+  room.
+- **Shared** time-shares CPU and guarantees only part of the memory; it slows down under
+  contention instead of being reclaimed.
+- **Guaranteed** reserves a core and its memory for the instance.
+
+Disk performance is chosen separately: **Standard** is included, while **High** and
+**Extreme** are charged upgrades. The price is fixed at deployment, but the shape is not:
+CPU, memory, bandwidth, classes and add-ons can be changed afterwards. Disk can only grow,
+never shrink.
 
 ## Region and Zone
 
-Pick a **Region** first, then a **Zone** inside it. A zone is where the instance will
-physically run; the panel also uses it for capacity.
+Pick a **Region** first, then a **Zone** inside it. A zone is where the instance physically
+runs; the panel also uses it for capacity and for private networking.
 
-- Zones with no capacity are greyed out with an explanation.
-- If the selected zone runs out of room for the chosen tier, the form says there is no
-  capacity left and offers a support ticket.
+- Zones and locations without capacity are greyed out or locked with an explanation.
+- If the selected zone runs out of room for the chosen shape, the form reports that there
+  is no capacity left instead of accepting the order.
 - Regions and zones are added over time. The form is the authoritative list: this page
-  intentionally does not freeze names that change.
+  deliberately does not freeze names that change.
 
-## Choose a tier
+## Operating system and access
 
-Both tiers run on the same AMD Ryzen 9 7950X3D hardware and the same NVMe storage. The
-difference is how much CPU time, memory and disk I/O the platform guarantees to your instance.
-**vCPU** is a virtual processor, **IOPS** is disk operations per second, and **NVMe** is the
-storage type.
+Choose an OS family and then a **Version** from the active templates. The template list is
+global and available in every zone; the panel is authoritative as versions are added and
+retired.
 
-| | **Budget** | **Premium** |
-|---|---|---|
-| **CPU time** | Capped at 50% of the allocated vCPU time, standard scheduling priority | Uncapped CPU time, high-priority scheduling |
-| **Memory** | 25% guaranteed, burst to 100% | 95% guaranteed, burst to 100% |
-| **Network** | 100 Mbps per instance | 1 Gbps per instance |
-| **Disk I/O** | Per-instance IOPS and throughput caps | No per-instance caps |
+The deploy form lets you set a root password or install existing SSH keys from your account.
+SSH keys are written to the default user's `authorized_keys` at first boot; the root
+password remains the fallback credential. If you use SSH keys, select at least one before
+continuing.
 
-Each instance has its own network rate limit. Premium reserves more CPU time and memory
-headroom for your workload.
+Windows templates have extra rules:
 
-The tier is fixed at deployment. There is no in-place upgrade or downgrade, so choose it for
-the workload's expected lifetime; moving tiers means deploying a new instance.
+- A Windows deployment starts with a **180-day evaluation**. VoxiHost does not sell or
+  include Windows licences; activate or extend the licence with Microsoft or your reseller.
+- The shape must use the **Guaranteed** CPU and RAM classes, with at least **2 vCPU**,
+  **8 GiB RAM** and **100 GB disk**.
+- SSH keys are disabled for Windows images. Set the root password and use the console or
+  RDP instead.
 
-The tier also sets which plans and zones are available.
+See [Operating systems](/docs/platform/operating-systems/) for reinstallation and Windows
+licensing details.
 
-## Plan and billing cycle
+## Hostname and password
 
-For a **Monthly** instance, the plan cards show the included RAM, vCPU, NVMe storage and
-network, and mark sold-out plans as greyed out. A **Popular** badge highlights the plan
-most customers choose.
+- **Hostname**: 3 to 63 characters using lowercase letters, numbers and hyphens; it must
+  start and end with a letter or number. The name must be unique within your workspace. It
+  becomes the instance name in the panel and the default system hostname. There is no random
+  generator; choose a name you will recognise. When deploying several instances, the
+  hostname is used as a prefix and instances are numbered `-01`, `-02`, and so on, so keep it
+  to 60 characters or fewer in that case.
+- **Root Password**: at least 12 characters with uppercase and lowercase letters, a number
+  and a symbol, and it must not appear in known breach data. The form shows a strength
+  indicator and can generate a strong password. Copy it before deploying; the same
+  credentials are stored in **Instance credentials** on the Console tab afterwards.
 
-The **Billing Cycle** step then offers longer prepaid cycles with a **Save X%** badge,
-or **No discount** for the shortest cycle.
-
-For an **Hourly** instance, replace the plan cards with the **Processors**, **Memory**
-and **Storage** steppers. The panel shows the **Hourly Rate**, an approximate monthly
-cost, and, when your configuration matches a standard plan, a prompt to switch to the
-cheaper **Monthly Plan**.
-
-The panel is authoritative for current prices, plan names and discounts.
-
-## Operating system
-
-1. Select an OS family, then a **Version**.
-2. If a template carries a licence surcharge, it appears as an extra charge in the Order
-   Summary. Windows templates are **180-day evaluations**: extending the licence is done
-   with Microsoft, not through VoxiHost.
-3. If a template is missing, use the ticket link to suggest it.
-
-The panel is unmanaged: you own updates, users and service configuration inside the OS.
-See [Operating systems](/docs/platform/operating-systems/) for reinstalling and what
-"unmanaged" means.
-
-## Hostname and root password
-
-- **Hostname**: at least 3 characters, letters, numbers and hyphens. It becomes the
-  instance name in the panel and the default system hostname. Use the random generator
-  if you do not have a naming scheme.
-- **Root Password**: generate one or type your own. The form shows password strength
-  and can reveal the value. Copy it before deploying; the same credentials are stored in
-  the instance's **Credentials** card afterwards.
-
-Use a password manager. A weak root password is the most common way an unmanaged server
-gets compromised.
+Use a password manager. A weak root password is the most common way an unmanaged server gets
+compromised.
 
 ## Add-ons
 
-Add-ons are offered for **Monthly** instances only.
+Add-ons are ordered at deployment and can be changed later on the instance.
 
-| Add-on | What you get | Notes |
+| Add-on | What you get | Billing |
 |---|---|---|
-| **Private Network** | A private address on the zone's internal network | Free; choose the address and the **Speed** tier |
-| **Extra IPv4 Address** | Additional public IPv4 addresses | 1-5 per deployment, charged |
-| **IPv6 Addresses** | Additional IPv6 addresses | 1-5 per deployment; the first is free, the rest are charged |
-| **Automatic Backups** | Weekly automatic snapshots | Charged; available on the instance's Backups tab afterwards |
+| **Private network** | A private address on the zone's internal network; **1 Gbps** is included | Free to enable; **2.5 Gbps** and **10 Gbps** speed tiers are charged |
+| **Extra IPv4 addresses** | Up to 5 additional public IPv4 addresses beyond the included primary IPv4 | Charged per address |
+| **Extra IPv6 addresses** | At deploy, **0** adds no IPv6; choosing **1–5** adds the included first IPv6 plus that many extra addresses | First IPv6 included; extra addresses charged |
+| **Snapshots** | On-demand snapshot slots in bundles of 1, 3 or 5; each slot holds one snapshot for 7 days | 1% of the instance price per slot, billed per second |
+| **Weekly backups** | Automatic weekly backup with **4**, **13** or **26-week** retention | 20%, 30% or 50% of the instance price |
+| **Virtual TPM 2.0** | Virtual TPM state for the guest | Included |
 
-Addresses and private networking can be changed after deployment from the instance's
-**Network** tab, but additional addresses beyond the deploy limits are handled by support.
-See [IP addresses](/docs/platform/networking/ip-addressing/) and
-[Networking](/docs/platform/networking/).
+All add-ons are metered and billed per second; the review shows the resulting monthly cap.
+Private networking, extra addresses, snapshot slots and weekly backups can all be managed
+after deployment from the instance's **Network** and **Backups** tabs. See
+[IP addresses](/docs/platform/networking/ip-addressing/),
+[Networking](/docs/platform/networking/) and
+[Backups & snapshots](/docs/platform/client-panel/snapshots/).
 
-## Order summary, promo code and legal waiver
+## Review and deploy
 
-The **Order Summary** on the right lists the type, region, zone, plan or resources, OS,
-add-ons, the recurring or hourly price, discounts and the final **Total Due**.
+The **Review** step lists the shape, image and access, placement, add-ons and the billing
+figures:
 
-- **Promo Code**: enter it and select **Apply**. Invalid or expired codes are rejected
-  in place.
-- **Insufficient balance**: the summary warns and links to **Top up balance**.
-- **Legal waiver**: you must accept the immediate-performance and withdrawal-waiver
-  checkbox before deploying.
-- **Deploy Now**: submits the order. The button changes to **Deploying…** while the
-  request runs.
+- **Monthly cap** — the most a full month can cost.
+- **Per hour running** and **Per second running** — the actual metered rate.
+- **If stopped** — the continuing disk and IPv4 charge.
 
-## Deploy Now and what happens next
+The panel reminds you that billing is per second and never exceeds the monthly cap. The
+balance box shows the **1-hour hold**; resolve any shortfall with **Add Credits** before
+continuing.
 
-Successful deployments return you to **VPS Instances**. The new instance starts as
-`queue`, moves to `installing`, and finally to `running`; the list refreshes automatically.
-You can open the instance immediately: the Overview tab shows resources as soon as resource
-data becomes available.
+Select **Deploy instance** and, in the **Before you deploy** dialog, accept the Terms of
+Service checkbox. Select **Accept and deploy** to submit; the button changes to
+**Deploying...** while the request runs. There is no promo code field in the deploy wizard.
 
-If the instance stays in `queue` or ends in `error`, open a support ticket with the
-instance name, zone and the status you see.
+## After deployment
+
+Successful deployments return you to **VPS Instances**. The new instance starts as `queue`,
+moves to `installing`, and finally to `running`; the list refreshes automatically. You can
+open it immediately and watch its state.
+
+If the instance stays in `queue` or ends in `error`, open a support ticket with the instance
+name, zone and the status you see.
 
 ## Deploy errors
 
 | Message or state | Meaning | What to do |
 |---|---|---|
-| Insufficient balance | The total due exceeds your Credits | Add Credits, then retry |
-| Duplicate hostname | Another instance in your account already uses that hostname | Choose a unique hostname |
-| Active-instance limit | Your account reached its instance limit (10 instances by default) | Destroy unused hourly instances, let unused monthly instances expire, or contact support for a higher limit |
-| No capacity | The chosen tier cannot be placed in the selected zone | Choose another zone or region |
-| Invalid hostname / password | The value does not meet the form rules | Fix the hostname; the form shows password strength and rejects anything below the top score |
-| Invalid operating system | The template is unavailable | Pick another version or suggest it via ticket |
+| Insufficient balance | Your Credits do not cover the 1-hour hold | Add Credits, then try again |
+| Duplicate hostname | Another instance in your workspace already uses that name | Choose a unique hostname |
+| Workspace or resource limit | The shape or quantity exceeds the limit for your workspace | Reduce the shape or quantity, or contact support about your limit |
+| No capacity | The chosen shape cannot be placed in the selected zone | Choose another zone or region |
+| Invalid hostname / password | The hostname format or password does not meet the rules | Use a valid hostname and a 12+ character password with mixed case, a number and a symbol, not found in breach data |
+| Windows Server needs Guaranteed classes | The image requires Guaranteed CPU and RAM, 2 vCPU, 8 GiB RAM and 100 GB disk | Adjust the shape or choose another image |
+| Invalid operating system or option | The template is unavailable or the option is not supported for that image (for example SSH keys on Windows) | Choose another image or access method |
+| Pricing is temporarily unavailable | The rate card could not be read | Try again shortly |

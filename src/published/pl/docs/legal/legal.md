@@ -3,7 +3,7 @@ image: /assets/images/docs/pl/legal/og-image.png
 title: "Dokumenty prawne i akceptacja"
 description: "Które dokumenty dotyczą Twojego konta, jak dociera do Ciebie nowa wersja i co panel zapisuje przy akceptacji."
 date: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-12-21'
 translationKey: legal
 locale: pl
 status: published
@@ -27,8 +27,8 @@ Korzystanie z VoxiHost oznacza akceptację czterech dokumentów:
 
 Przestrzeń firmowa akceptuje dodatkowo Umowę powierzenia przetwarzania danych
 (DPA), bo gdy przetwarzamy dane firmy jako podmiot przetwarzający, potrzebne są
-odrębne warunki. DPA dotyczy właściciela przestrzeni i jest przyjmowana raz na
-przestrzeń.
+odrębne warunki. DPA dotyczy każdej przestrzeni firmowej, w której jesteś aktywnym
+członkiem z rolą **Owner**, raz na przestrzeń.
 
 Każdy dokument ma numer wersji w formacie `YYYY.MM`, czyli miesiąc zmiany
 opublikowanego tekstu. Opublikowane dokumenty są podlinkowane w stopce każdej
@@ -40,14 +40,25 @@ Gdy wersja obowiązującego dokumentu zostanie opublikowana z datą wejścia w �
 panel prosi o jej akceptację, zanim wrócisz do panelu:
 
 1. Zaloguj się jak zwykle.
-2. Jeśli czeka wersja do przyjęcia, trafisz na stronę potwierdzenia zamiast do
-   panelu. Strona podaje dokument, który się zmienił, i prosi o potwierdzenie.
-3. Wybierz **I accept**.
-4. Panel się otworzy i działa jak zwykle.
+2. Jeśli czeka wersja do przyjęcia, trafisz na stronę potwierdzenia o tytule
+   **Confirmation Required | VoxiHost Panel** zamiast do panelu. Strona pokazuje
+   etykietę **Action Required**, tytuł dokumentu, tekst wersji oraz, dla dokumentu
+   przestrzeni, przestrzeń, której dotyczy.
+3. Potwierdź przyciskiem potwierdzenia dokumentu. Przycisk zwykle ma napis
+   **Confirm and Continue**; dokument może ustawić własną etykietę, np. **Accept and
+   Continue**. Pod przyciskiem jest opcja **Do not wish to accept? Log Out**.
+4. Pokazuje się następny oczekujący dokument, jeśli jest; w przeciwnym razie panel się
+   otwiera i działa jak zwykle.
 
 Oczekująca akceptacja nie zawiesza usługi i nie wstrzymuje odnowienia; blokuje
-tylko panel. Do czasu akceptacji panel pozostaje zamknięty, także dla narzędzi z
-nim połączonych.
+tylko panel. Gdy dokument oczekuje, każda strona panelu przekierowuje na stronę
+potwierdzenia, a narzędzia połączone przez API otrzymują HTTP 403 z komunikatem
+`Pending acceptance required.` do czasu zapisania akceptacji. Wylogowanie jest
+wyłączone z blokady, więc możesz odmówić, wylogowując się.
+
+Akceptacja jest idempotentna. Ponowne wysłanie tego samego potwierdzenia — podwójny
+klik, odświeżenie albo nieaktualna strona — niczego nie zapisuje drugi raz i zwraca
+`Already accepted or not required.`
 
 ## Co zapisuje akceptacja
 

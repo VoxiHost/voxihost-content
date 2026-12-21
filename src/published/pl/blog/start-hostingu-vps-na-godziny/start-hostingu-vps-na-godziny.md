@@ -3,7 +3,7 @@ image: /assets/images/blog/pl/hourly-vps-launch/og-image.png
 title: 'Nowość: Hosting VPS na godziny - Elastyczność, której potrzebujesz'
 description: Wprowadzamy nową ofertę Hourly VPS! Dowiedz się, jak rozliczanie godzinowe, ceny od 0,03 PLN/h oraz specjalny kod promocyjny DEPLOYMENT zrewolucjonizują Twoją pracę.
 date: '2026-04-10'
-updated: '2026-06-02'
+updated: '2026-12-21'
 translationKey: hourly-vps-hosting-launch
 locale: pl
 category: Nowości
@@ -32,6 +32,8 @@ author:
 contributors:
   - danielmarszalkowski
 ---
+
+> **Ten wpis jest nieaktualny.** Zapowiadał premierę Hourly VPS i przełącznik rozliczenia miesięcznego/godzinowego, których nie ma już w obecnym panelu. Każdy VPS w VoxiHost jest teraz rozliczany za użycie: za sekundę, z miesięcznym limitem. Aktualny model opisuje [Rozliczenie za użycie](/pl/docs/billing/hourly/).
 
 W **VoxiHost** dążymy do tego, aby Twoja infrastruktura była tak dynamiczna, jak Twoje pomysły. Dzisiaj robimy ogromny krok w tym kierunku, wprowadzając jedną z najbardziej oczekiwanych funkcji: **Hosting VPS rozliczany godzinowo (Hourly Billing)**.
 

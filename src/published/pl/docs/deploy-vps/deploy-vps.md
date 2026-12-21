@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/pl/deploy-vps/og-image.png
 title: Wdrażanie VPS
-description: "Wszystkie opcje wdrożenia VPS - region i strefa, plan, cykl rozliczeniowy, system operacyjny, dodatki i błędy."
+description: "Wszystkie opcje wdrożenia VPS - region i strefa, kształt i klasy, system operacyjny, dostęp, dodatki i błędy."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: deploy-vps
 locale: pl
 status: published
@@ -14,142 +14,144 @@ author:
   link: https://voxihost.pl/
 ---
 
-
 ## Zanim wdrożysz
 
-Potrzebujesz salda kredytów pokrywającego **Total Due**, menedżera haseł na hasło roota oraz
-opcjonalnego klienta SSH; konsola w przeglądarce działa bez instalacji.
+Instancje VPS VoxiHost są rozliczane za sekundę, nigdy powyżej miesięcznego limitu
+pokazanego w formularzu wdrożenia. Nic nie jest pobierane z góry. Formularz rezerwuje
+**1-hour hold** z Twojego salda kredytów na czas tworzenia instancji; jeśli saldo jest za
+małe, pokazuje **Short X Credits** i proponuje **Add Credits**. Zamówienie jest odrzucane,
+gdy saldo nie pokrywa rezerwacji.
 
-Formularz wdrożenia pobiera pierwszy okres z salda kredytów od razu. Upewnij się, że
-saldo pokrywa **Total Due** z podsumowania zamówienia; jeśli nie, formularz pokaże
-**Top up balance** zamiast wdrożenia.
+Potrzebujesz środków na tę rezerwację, menedżera haseł i opcjonalnie klienta SSH; konsola w
+przeglądarce działa bez niego.
 
-Trzy rzeczy mogą zatrzymać wdrożenie, zanim sprawdzona zostanie pojemność strefy:
+Zatrzymanie instancji nie kończy wszystkich opłat: dysk i publiczny adres IPv4 są dalej
+rozliczane, dopóki instancja jest zatrzymana. Usunięcie instancji kończy jej rozliczanie.
 
-- Za niskie saldo.
-- Osiągnięty limit konta lub zasobów (jeśli potrzebujesz więcej instancji, napisz do
-  supportu).
-- Nieprawidłowy system operacyjny, hostname lub hasło.
+## Start, kształt i klasy
 
-Instancje **Monthly** są opłacane za cykl rozliczeniowy i mogą korzystać z dodatków,
-kodów promocyjnych oraz sieci prywatnej. Instancje **Hourly** są przedpłacane w miarę
-działania, konfiguruje się je suwakami zasobów zamiast kart planów i nie obsługują
-dodatków. Porównanie modeli: [Rozliczenie godzinowe](/pl/docs/billing/hourly/).
+Kreator wdrożenia przechodzi przez kroki **Start**, **Size**, **Shape**, **Image and
+access**, **Placement**, **Add-ons** i **Review**. Możesz zacząć od gotowego planu
+(**Cost-optimized**, **Regular performance** lub **General purpose**) albo ustawić kształt
+samodzielnie.
+
+Każdy kształt ma klasę CPU i klasę RAM:
+
+- **Opportunity** to najtańsza pojemność odzyskiwana jako pierwsza, gdy host potrzebuje
+  miejsca.
+- **Shared** współdzieli czas CPU i gwarantuje tylko część pamięci; pod obciążeniem zwalnia
+  zamiast być odzyskiwana.
+- **Guaranteed** rezerwuje rdzeń i pamięć dla instancji.
+
+Wydajność dysku wybiera się osobno: **Standard** jest w cenie, a **High** i **Extreme** to
+płatne ulepszenia. Cena jest ustalana przy wdrożeniu, ale kształt nie: CPU, pamięć,
+przepustowość, klasy i dodatki można zmieniać później. Dysk można tylko powiększać, nigdy
+zmniejszać.
 
 ## Region i strefa
 
-Najpierw wybierz **Region**, potem **Zone** w jego obrębie. Strefa to miejsce fizycznego
-uruchomienia instancji; panel używa jej również do sprawdzania wolnych miejsc.
+Najpierw wybierz **Region**, a potem **Zone** w jego obrębie. Strefa to miejsce, w którym
+fizycznie działa instancja; panel używa jej też do pojemności i sieci prywatnej.
 
-- Strefy bez wolnych miejsc są wyszarzone wraz z wyjaśnieniem.
-- Jeśli w wybranej strefie zabraknie miejsca dla wybranego poziomu (tier), formularz zgłosi
-  brak pojemności i zaproponuje zgłoszenie do supportu.
-- Regiony i strefy są dodawane z czasem. Wiążąca jest lista w formularzu: ta strona
-  celowo nie zamraża nazw, które się zmieniają.
+- Strefy i lokalizacje bez pojemności są wyszarzone lub zablokowane z wyjaśnieniem.
+- Jeśli wybrana strefa nie ma miejsca na wybrany kształt, formularz zgłasza brak pojemności
+  zamiast przyjąć zamówienie.
+- Regiony i strefy są dodawane z czasem. Formularz jest listą źródłową: ta strona celowo nie
+  wymienia nazw, które się zmieniają.
 
-## Wybierz plan
+## System operacyjny i dostęp
 
-Oba plany działają na tym samym sprzęcie AMD Ryzen 9 7950X3D i tej samej pamięci NVMe.
-Różnica polega na tym, ile czasu CPU, pamięci i I/O dysku platforma gwarantuje instancji.
+Wybierz rodzinę systemu, a następnie **Version** z aktywnych szablonów. Lista szablonów jest
+globalna i dostępna w każdej strefie; panel jest źródłem prawdy, ponieważ wersje są dodawane
+i wycofywane.
 
-| | **Budget** | **Premium** |
-|---|---|---|
-| **Czas CPU** | Ograniczony do 50% przydzielonego vCPU, standardowy priorytet | Bez limitu czasu CPU, wysoki priorytet |
-| **Pamięć** | 25% gwarantowane, burst do 100% | 95% gwarantowane, burst do 100% |
-| **Sieć** | 100 Mbps na instancję | 1 Gbps na instancję |
-| **I/O dysku** | Limity IOPS i przepustowości na instancję | Brak limitów na instancję |
+Formularz wdrożenia pozwala ustawić hasło roota albo zainstalować istniejące klucze SSH z
+konta. Klucze SSH są zapisywane w `authorized_keys` domyślnego użytkownika przy pierwszym
+uruchomieniu; hasło roota pozostaje awaryjnym sposobem logowania. Jeśli używasz kluczy SSH,
+wybierz co najmniej jeden przed przejściem dalej.
 
-Każda instancja ma własny limit przepustowości sieci. Premium rezerwuje więcej czasu CPU
-i zapasu pamięci dla Twojego obciążenia.
+Szablony Windows mają dodatkowe zasady:
 
-Plan jest ustalany przy wdrożeniu. Planu nie można zmienić bez ponownego wdrożenia, więc wybierz go pod
-oczekiwany czas życia obciążenia; zmiana oznacza wdrożenie nowej instancji.
+- Wdrożenie Windows zaczyna się od **180-dniowej oceny**. VoxiHost nie sprzedaje ani nie
+  dołącza licencji Windows; aktywuj lub przedłuż licencję u Microsoftu albo u swojego
+  resellera.
+- Kształt musi używać klas **Guaranteed** dla CPU i RAM, z co najmniej **2 vCPU**, **8 GiB
+  RAM** i **100 GB dysku**.
+- Klucze SSH są wyłączone dla obrazów Windows. Ustaw hasło roota i użyj konsoli lub RDP.
 
-Plan decyduje też o dostępnych kartach i strefach.
+Szczegóły reinstalacji i licencjonowania Windows znajdziesz w
+[Systemy operacyjne](/docs/platform/operating-systems/).
 
-## Plan i cykl rozliczeniowy
+## Nazwa hosta i hasło
 
-Dla instancji **Monthly** karty planów pokazują RAM, vCPU, NVMe i sieć, a plany wyprzedane
-są wyszarzone. Plakietka **Popular** wyróżnia najczęściej wybierany plan.
+- **Hostname**: od 3 do 63 znaków z małych liter, cyfr i myślników; musi zaczynać się i
+  kończyć literą lub cyfrą. Nazwa musi być unikalna w Twoim workspace. Staje się nazwą
+  instancji w panelu i domyślną nazwą hosta w systemie. Nie ma generatora losowego; wybierz
+  nazwę, którą rozpoznasz. Przy wdrażaniu kilku instancji nazwa hosta jest prefiksem, a
+  instancje są numerowane `-01`, `-02` itd., więc wtedy zostaw maksymalnie 60 znaków.
+- **Root Password**: co najmniej 12 znaków z wielkimi i małymi literami, cyfrą i symbolem;
+  nie może występować w znanych wyciekach danych. Formularz pokazuje wskaźnik siły i może
+  wygenerować silne hasło. Skopiuj je przed wdrożeniem; te same dane dostępowe są potem
+  przechowywane w **Instance credentials** w zakładce Console.
 
-Krok **Billing Cycle** proponuje dłuższe, przedpłacone cykle z plakietką **Save X%** albo
-**No discount** dla najkrótszego cyklu.
-
-Dla instancji **Hourly** zamiast kart planów pojawiają się suwaki **Processors**,
-**Memory** i **Storage**. Panel pokazuje **Hourly Rate**, przybliżony koszt miesięczny,
-a gdy konfiguracja odpowiada standardowemu planowi: propozycję przejścia na tańszy
-**Monthly Plan**.
-
-Wiążące są aktualne ceny, nazwy planów i rabaty w panelu.
-
-## System operacyjny
-
-1. Wybierz rodzinę systemu, a następnie **Version**.
-2. Jeśli szablon ma dopłatę licencyjną, pojawia się ona w podsumowaniu zamówienia. Szablony
-   Windows są **180-dniowymi wersjami ewaluacyjnymi**: przedłużenie licencji odbywa się
-   u Microsoftu, nie przez VoxiHost.
-3. Jeśli brakuje szablonu, użyj linku do zgłoszenia i zaproponuj system lub wersję.
-
-VPS jest niezarządzany (unmanaged): aktualizacje, użytkownicy i konfiguracja usług
-w systemie należą do Ciebie. Reinstalacja i znaczenie „unmanaged”:
-[Systemy operacyjne](/pl/docs/platform/operating-systems/).
-
-## Hostname i hasło roota
-
-- **Hostname**: co najmniej 3 znaki: litery, cyfry i myślniki. Staje się nazwą instancji
-  w panelu i domyślnym hostname systemu. Możesz użyć generatora losowego.
-- **Root Password**: wygeneruj hasło albo wpisz własne. Formularz pokazuje siłę hasła
-  i pozwala je podejrzeć. Skopiuj je przed wdrożeniem; te same dane są później widoczne
-  w karcie **Credentials** instancji.
-
-Używaj menedżera haseł. Słabe hasło roota to najczęstsza droga do przejęcia
-niezarządzanego serwera.
+Użyj menedżera haseł. Słabe hasło roota to najczęstsza droga do przejęcia niezarządzanego
+serwera.
 
 ## Dodatki
 
-Dodatki są oferowane wyłącznie dla instancji **Monthly**.
+Dodatki zamawia się przy wdrożeniu i można je zmieniać później na instancji.
 
-| Dodatek | Co daje | Uwagi |
+| Dodatek | Co otrzymujesz | Rozliczanie |
 |---|---|---|
-| **Private Network** | Prywatny adres w sieci wewnętrznej strefy | Bezpłatny; wybierz adres i **Speed** |
-| **Extra IPv4 Address** | Dodatkowe publiczne adresy IPv4 | 1-5 na wdrożenie, płatne |
-| **IPv6 Addresses** | Dodatkowe adresy IPv6 | 1-5 na wdrożenie; pierwszy bezpłatny, kolejne płatne |
-| **Automatic Backups** | Cotygodniowe automatyczne snapshoty | Płatne; dostępne później w zakładce Backups |
+| **Private network** | Prywatny adres w wewnętrznej sieci strefy; **1 Gbps** jest w cenie | Włączenie bezpłatne; płatne są poziomy **2.5 Gbps** i **10 Gbps** |
+| **Extra IPv4 addresses** | Do 5 dodatkowych publicznych adresów IPv4 ponad główny adres IPv4 w cenie | Opłata za adres |
+| **Extra IPv6 addresses** | Przy wdrożeniu **0** nie dodaje IPv6; wybór **1–5** dodaje pierwszy adres IPv6 w cenie plus tyle dodatkowych adresów | Pierwszy IPv6 w cenie; dodatkowe adresy płatne |
+| **Snapshots** | Miejsca na snapshoty na żądanie w pakietach 1, 3 lub 5; każde miejsce mieści jeden snapshot przez 7 dni | 1% ceny instancji za miejsce, rozliczane za sekundę |
+| **Weekly backups** | Automatyczna kopia zapasowa co tydzień z retencją **4**, **13** lub **26 tygodni** | 20%, 30% albo 50% ceny instancji |
+| **Virtual TPM 2.0** | Wirtualny stan TPM dla gościa | W cenie |
 
-Adresy i sieć prywatną zmienisz po wdrożeniu w zakładce **Network**, ale adresy ponad
-limity formularza wymagają kontaktu z supportem. Zobacz
-[Adresy IP](/pl/docs/platform/networking/ip-addressing/) i
-[Sieć](/pl/docs/platform/networking/).
+Wszystkie dodatki są rozliczane za sekundę; podsumowanie pokazuje wynikowy miesięczny limit.
+Sieć prywatną, dodatkowe adresy, miejsca na snapshoty i cotygodniowe kopie można zarządzać po
+wdrożeniu w zakładkach **Network** i **Backups** instancji. Zobacz
+[Adresy IP](/docs/platform/networking/ip-addressing/),
+[Sieć](/docs/platform/networking/) i
+[Kopie zapasowe i snapshoty](/docs/platform/client-panel/snapshots/).
 
-## Podsumowanie zamówienia, kod promocyjny i oświadczenie
+## Podsumowanie i wdrożenie
 
-**Order Summary** po prawej stronie wymienia typ, region, strefę, plan lub zasoby, system,
-dodatki, cenę cykliczną lub godzinową, rabaty i końcowe **Total Due**.
+Krok **Review** pokazuje kształt, obraz i dostęp, lokalizację, dodatki oraz kwoty
+rozliczeniowe:
 
-- **Promo Code**: wpisz kod i wybierz **Apply**. Nieprawidłowe lub wygasłe kody są
-  odrzucane w miejscu.
-- **Insufficient balance**: podsumowanie ostrzega i linkuje do **Top up balance**.
-- **Oświadczenie prawne**: przed wdrożeniem musisz zaakceptować checkbox dotyczący
-  natychmiastowego wykonania usługi i zrzeczenia się prawa odstąpienia.
-- **Deploy Now**: wysyła zamówienie. Przycisk zmienia się w **Deploying…** w trakcie.
+- **Monthly cap** — maksymalny koszt pełnego miesiąca.
+- **Per hour running** i **Per second running** — faktyczna stawka rozliczana za sekundę.
+- **If stopped** — dalsza opłata za dysk i IPv4.
 
-## Deploy Now i co dalej
+Panel przypomina, że rozliczanie jest za sekundę i nigdy nie przekracza miesięcznego limitu.
+Pole salda pokazuje **1-hour hold**; pokryj ewentualny brak przez **Add Credits** przed
+przejściem dalej.
 
-Udane wdrożenie wraca do listy **VPS Instances**. Nowa instancja zaczyna jako `queue`,
-przechodzi w `installing`, a kończy jako `running`; lista odświeża się automatycznie.
-Instancję możesz otworzyć od razu: zakładka Overview pokazuje zasoby, gdy pojawią się dane o zasobach
-je raportować.
+Wybierz **Deploy instance**, a w oknie **Before you deploy** zaznacz zgodę z regulaminem.
+Kliknij **Accept and deploy**, aby wysłać; przycisk zmienia się w **Deploying...** w trakcie
+przetwarzania. W kreatorze wdrożenia nie ma pola kodu promocyjnego.
 
-Jeśli instancja długo pozostaje w `queue` albo kończy w `error`, otwórz zgłoszenie
-z nazwą instancji, strefą i widocznym statusem.
+## Po wdrożeniu
+
+Udane wdrożenia wracają do **VPS Instances**. Nowa instancja zaczyna od `queue`, przechodzi
+do `installing`, a na końcu do `running`; lista odświeża się automatycznie. Możesz ją od razu
+otworzyć i obserwować stan.
+
+Jeśli instancja zostaje w `queue` albo kończy w `error`, otwórz zgłoszenie do supportu z
+nazwą instancji, strefą i widocznym statusem.
 
 ## Błędy wdrożenia
 
 | Komunikat lub stan | Znaczenie | Co zrobić |
 |---|---|---|
-| Insufficient balance | Kwota do zapłaty przekracza saldo | Doładuj kredyty i spróbuj ponownie |
-| Duplicate hostname | Inna instancja na Twoim koncie używa tego hostname | Wybierz unikalny hostname |
-| Active-instance limit | Konto osiągnęło limit instancji (domyślnie 10) | Usuń nieużywane instancje godzinowe, pozwól wygasnąć miesięcznym lub poproś support o wyższy limit |
-| No capacity | Plan nie mieści się w wybranej strefie | Wybierz inną strefę lub region |
-| Invalid hostname / password | Wartość nie spełnia reguł formularza | Popraw hostname; formularz pokazuje siłę hasła i odrzuca hasła poniżej najwyższej oceny |
-| Invalid operating system | Szablon jest niedostępny | Wybierz inną wersję lub zaproponuj ją w zgłoszeniu |
+| Insufficient balance | Kredyty nie pokrywają rezerwacji na godzinę | Dodaj kredyty i spróbuj ponownie |
+| Duplicate hostname | Inna instancja w Twoim workspace używa już tej nazwy | Wybierz unikalną nazwę hosta |
+| Workspace or resource limit | Kształt lub liczba przekracza limit workspace | Zmniejsz kształt lub liczbę albo skontaktuj się z supportem w sprawie limitu |
+| No capacity | Wybranego kształtu nie da się umieścić w wybranej strefie | Wybierz inną strefę lub region |
+| Invalid hostname / password | Format nazwy hosta lub hasło nie spełnia zasad | Użyj poprawnej nazwy hosta i hasła od 12 znaków z mieszaną wielkością liter, cyfrą i symbolem, którego nie ma w wyciekach danych |
+| Windows Server needs Guaranteed classes | Obraz wymaga klas Guaranteed dla CPU i RAM, 2 vCPU, 8 GiB RAM i 100 GB dysku | Dostosuj kształt lub wybierz inny obraz |
+| Invalid operating system or option | Szablon jest niedostępny lub opcja nie jest obsługiwana dla tego obrazu (np. klucze SSH w Windows) | Wybierz inny obraz lub sposób dostępu |
+| Pricing is temporarily unavailable | Nie udało się odczytać cennika | Spróbuj ponownie za chwilę |

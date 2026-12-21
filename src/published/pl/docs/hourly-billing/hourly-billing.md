@@ -1,9 +1,9 @@
 ---
 image: /assets/images/docs/pl/hourly-billing/og-image.png
-title: Rozliczenie godzinowe
-description: "Jak przedpłacone instancje godzinowe naliczają opłaty, odnawiają się, zawieszają i są usuwane oraz czego nie obsługują."
+title: Rozliczenie za użycie
+description: "Jak instancje VPS rozliczane za użycie są naliczane za sekundę z miesięcznym limitem, co się dzieje, gdy skończą się kredyty, i jakie dodatki obsługują."
 date: '2026-10-27'
-updated: '2026-10-27'
+updated: '2026-12-21'
 translationKey: hourly-billing
 locale: pl
 status: published
@@ -15,69 +15,88 @@ author:
 ---
 
 
-## Czym jest rozliczenie godzinowe
+## Czym jest rozliczenie za użycie
 
-Instancje godzinowe są przedpłacone, ale rozliczane za czas: zamiast stałego planu i cyklu
-konfigurujesz procesory, pamięć i dysk i płacisz za czas działania. Formularz wdrożenia
-pokazuje **Hourly Rate**, przybliżoną wartość miesięczną oraz **Monthly Cap** w podsumowaniu.
+Instancje rozliczane za użycie są przedpłacone: konfigurujesz procesory, pamięć,
+dysk, klasy, przepustowość i dodatki, a płacisz za czas działania instancji. Formularz wdrożenia
+pokazuje **Monthly cap** — górny limit konfiguracji — oraz wyceny **Credits per hour**, **Per
+hour running**, **Per second running** i **If stopped**. W stopce widnieje **Monthly total**, a
+podsumowanie przypomina **Billed per second, never above the monthly cap.** Rozliczanie zaczyna
+się w chwili uruchomienia instancji.
 
-Rozliczenie godzinowe przydaje się do krótkich zadań, testów i projektów, które długo
-pozostają bezczynne i można je zatrzymać.
+Rozliczenie za użycie przydaje się do krótkich zadań, testów i projektów, które długo
+pozostają bezczynne i można je zatrzymać. Zatrzymanie zwalnia CPU i pamięć; dysk i ewentualne
+publiczne adresy pozostają płatne.
 
 ## Jak naliczane są opłaty
 
-- Stawka wynika z zasobów wybranych przy wdrożeniu.
-- Opłaty są pobierane z salda kredytów za czas działania instancji.
-- Usunięcie instancji kończy rozliczanie; nie pozostaje uśpiona instancja godzinowa.
-- **Monthly Cap** w podsumowaniu pokazuje górny limit kosztu konfiguracji godzinowej.
+- Stawka wynika z wybranych zasobów i dodatków; opłaty są pobierane z salda kredytów przestrzeni,
+  do której należy instancja.
+- Zużycie jest naliczane za sekundę działania. **Monthly cap** to górny limit opłaty za tę
+  konfigurację w miesiącu, a nie przedpłata ani stała opłata.
+- Każda działająca instancja ma własny licznik. Usunięcie instancji kończy licznik po
+  zakończeniu operacji usunięcia; nie pozostaje uśpiona instancja rozliczana za
+  użycie.
+- Wycena **If stopped** pokazuje, co pozostaje płatne, gdy instancja jest zatrzymana: jej dysk
+  i płatne publiczne adresy. CPU i pamięć nie są naliczane w czasie postoju.
+- Pierwszy adres IPv4 i pierwszy adres IPv6 są wliczone. Dodatkowe publiczne adresy są
+  rozliczane za sekundę z miesięcznym limitem według stawek w panelu.
 
-Zasobów instancji godzinowej nie można zmienić po wdrożeniu. Aby zmienić procesory, pamięć
-lub dysk, wdróż nową instancję z wybraną konfiguracją.
+Zasoby można zmieniać po wdrożeniu bez ponownego tworzenia instancji; zobacz
+[Zmiana zasobów i dodatki](#zmiana-zasobow-i-dodatki). Dysk może tylko rosnąć, nigdy się
+zmniejszyć.
 
-## Odnowienie i przedłużanie
+## Zmiana zasobów i dodatki
 
-Zakładka **Overview** instancji pokazuje **Next Renewal** z akcją **Extend Instance** oraz
-przełącznik **Auto-Renew**.
+Instancję rozliczaną za użycie można zmienić po wdrożeniu w **Overview** → **Shape configuration**
+→ **Resize**. Instancja musi być zatrzymana przed zastosowaniem nowego kształtu; zmiana nie
+działa na żywej ani zawieszonej maszynie. Możesz zmienić CPU, pamięć, klasy CPU i pamięci,
+powiększyć dysk, zmienić wydajność dysku i przepustowość publiczną. Dysk może tylko rosnąć.
+Zmienione zasoby są wyceniane według bieżącej karty stawek w chwili zastosowania, a miesięczny
+limit jest przeliczany; niezmienione zasoby zachowują zablokowaną stawkę. Strona pokazuje stary
+i nowy kształt przed zastosowaniem.
 
-- Pozostaw **Auto-Renew** włączone, jeśli instancja ma działać bez przerwy; panel pobierze
-  kolejny okres z salda.
-- Użyj **Extend Instance**, aby opłacić dodatkowy czas. Na instancji godzinowej staje się
-  dostępne po zawieszeniu instancji; kupuje **jedną dodatkową godzinę** po bieżącej stawce
-  i przywraca instancję.
-- Jeśli saldo nie pokryje odnowienia przy włączonym auto-renew, instancja zostaje zawieszona.
+Instancje rozliczane za użycie obsługują dodatki samoobsługowe w zakładkach instancji:
 
-## Zero salda, zawieszenie i usunięcie
+- **Backups**: migawki na żądanie przez **Take snapshot** i kupowane sloty migawek, przechowywane
+  przez okres retencji slotu (domyślnie 7 dni) i rozliczane za sekundę do miesięcznego limitu.
+  **Weekly backups** to osobne tygodniowe archiwum z retencją 4, 13 lub 26 tygodni; nie zużywa
+  slotu migawki.
+- **Network**: **Enable private network** dodaje prywatny interfejs z wliczoną podstawową
+  prędkością; wyższe prędkości prywatne wybiera się przez **Change speed**, są proporcjonalnie
+  naliczane przy włączeniu lub zmianie i rozliczane za sekundę do miesięcznego limitu. Ruch
+  prywatny zostaje w strefie i nie jest naliczany jako egress.
+- **Public addresses**: **Add address** kupuje dodatkowe adresy IPv4 lub IPv6 według rodziny,
+  rozliczane za sekundę do miesięcznego limitu; **Change address** przepina adres, a **Release
+  address** go zwalnia. Pierwszy adres IPv4 i pierwszy IPv6 są wliczone zgodnie z powyższym
+  opisem.
 
-- Gdy saldo nie pokrywa kolejnej godziny, instancja wygasa i zostaje zawieszona. Około
-  **30 minut** przed wygaśnięciem instancji godzinowej wysyłany jest e-mail ostrzegawczy,
-  chyba że instancja odnowi się automatycznie z salda.
-- Zawieszona instancja nie obsługuje ruchu. Doładuj saldo i przywróć ją albo usuń, jeśli nie
-  jest już potrzebna.
-- Bez odnowienia instancja zostaje **trwale usunięta wraz z danymi po 7 dniach** od wygaśnięcia.
-- **Destroy Instance** znajduje się w **Danger Zone** i wymaga wpisania nazwy instancji.
-  Operacja jest trwała.
+## Saldo, zawieszenie i usunięcie
 
-Usunięcie instancji godzinowej to normalny sposób zakończenia opłat. Najpierw zrób kopię lub
-wyeksportuj dane: instancje godzinowe nie obsługują dodatku kopii zapasowych, więc dane
-znikają razem z instancją.
+Instancja rozliczana za użycie nie ma **Auto-Renew**, **Next Renewal**, **Extend Instance** ani **Billing
+Scheme**. Nie ma stałej daty odnowienia ani przedpłaconego terminu ważności: działa, dopóki saldo
+przestrzeni pokrywa jej zużycie, do wysokości miesięcznego limitu.
 
-## Ograniczenia instancji godzinowych
+- E-maile o niskim saldzie są wysyłane, gdy przewidywany zapas spadnie do **3 dni**, a potem
+  ponownie do **1 dnia**. Próg jest zapamiętywany na portfelu przestrzeni, więc częściowe
+  doładowanie nie powtarza już wysłanego e-maila.
+- Gdy saldo nie pokrywa segmentu rozliczeniowego, pierwszy niedobór daje raz na usługę
+  **48-godziny okres łaski**, w którym instancja działa dalej, żeby zdążyć doładować.
+- Jeśli niedobór wystąpi po wykorzystaniu okresu łaski, instancja zostaje zawieszona. Zawieszona
+  instancja przestaje obsługiwać ruch. Doładuj przestrzeń, do której należy, i uruchom ją
+  ponownie z zakładki **Overview**; jeśli nadal jest zawieszona, otwórz zgłoszenie.
+- Zawieszona instancja jest przechowywana przez **7 dni**, a potem usuwana wraz z danymi.
 
-| Funkcja | Godzinowe |
-|---|---|
-| Dodatki (kopie, dodatkowe IP, sieć prywatna) | Niedostępne |
-| Sieć prywatna | Niedostępna |
-| Automatic Backups | Niedostępne |
-| Kody promocyjne | Niedostępne |
-| Zmiana zasobów | Niemożliwa po wdrożeniu |
-| Samodzielne usunięcie | Dostępne, z potwierdzeniem nazwy |
+Aby przestać płacić za instancję rozliczaną za użycie, usuń ją z **Danger Zone** przez **Delete** (lub
+**Delete instance** na stronie usunięcia). Usunięcie wymaga zatrzymanej instancji i braku
+trwającej reinstalacji; potwierdzasz je wpisaniem nazwy instancji i wybraniem **Delete
+instance**. Dysk, adresy i slot instancji są zwalniane po zakończeniu usunięcia, a komunikat dla
+instancji rozliczanej za użycie informuje, że rozliczanie wtedy się kończy i nie ma
+niewykorzystanego opłaconego okresu do zwrotu. Usunięcie jest trwałe: najpierw zrób kopię,
+migawkę lub eksport we własnym zakresie.
 
-Wdróż instancję miesięczną, jeśli potrzebujesz sieci prywatnej, kopii lub dodatków. Plany
-miesięczne są opłacane za cykl i obsługują rabaty; plany godzinowe są rozliczane za godzinę.
+## Zmiana modelu rozliczenia
 
-## Przejście między Monthly i Hourly
-
-Na instancji **miesięcznej** zakładka **Overview** zawiera akcję **Billing Scheme**. Zmienia
-ona przedpłacony cykl rozliczeniowy (dłuższe okresy z rabatem), jest bezpłatna i obowiązuje od
-następnego odnowienia. Billing Scheme nie jest dostępny dla instancji godzinowych; aby zmienić
-model rozliczenia, skontaktuj się z supportem.
+Instancja rozliczana za użycie korzysta wyłącznie z modelu rozliczania za zużycie. Nie ma akcji
+**Billing Scheme** ani przedpłaconego cyklu do zmiany: zasoby zmieniasz przez **Resize** i
+dodatki powyżej albo wdrażasz osobną instancję z potrzebną konfiguracją.

@@ -3,7 +3,7 @@ image: /assets/images/docs/en/legal/og-image.png
 title: "Legal documents & acceptance"
 description: "Which documents apply to your account, how a new version reaches you, and what the panel records when you accept one."
 date: '2026-11-10'
-updated: '2026-11-10'
+updated: '2026-12-21'
 translationKey: legal
 locale: en
 status: published
@@ -27,7 +27,8 @@ Using VoxiHost means accepting four documents:
 
 A business workspace accepts the Data Processing Agreement (DPA) as well, because
 processing company data as a processor needs its own terms. The DPA is prompted for
-the workspace owner, once per workspace.
+each business workspace where you are an active member with the **Owner** role, once
+per workspace.
 
 Each document carries a version number in the form `YYYY.MM`, the month its
 published text changed. The published documents are linked in the footer of every
@@ -39,15 +40,25 @@ When a version of an applicable document is published with an effective date, th
 panel asks you to accept it before you use the dashboard again:
 
 1. Sign in as usual.
-2. If a version is waiting for acceptance, you land on the confirmation page
-   instead of the dashboard. The page names the document that changed and asks for
-   your confirmation.
-3. Select **I accept**.
-4. The dashboard opens and the panel works as usual.
+2. If a version is waiting for acceptance, you land on a confirmation page titled
+   **Confirmation Required | VoxiHost Panel** instead of the dashboard. The page shows
+   an **Action Required** badge, the document title, the text of the version and, for a
+   workspace document, the workspace it applies to.
+3. Confirm with the document's confirmation button. The button normally reads
+   **Confirm and Continue**; a document may set its own label, such as **Accept and
+   Continue**. Below the button is the option **Do not wish to accept? Log Out**.
+4. The next pending document, if any, is shown; otherwise the dashboard opens and the
+   panel works as usual.
 
 A pending acceptance does not suspend a service and does not stop a renewal; it
-holds the panel, nothing else. Until you accept, the panel stays closed, including
-for tools connected to it.
+holds the panel, nothing else. While a document is pending, every dashboard page
+redirects to the confirmation page, and tools connected through the API receive HTTP
+403 with `Pending acceptance required.` until the acceptance is recorded. Signing out
+is exempt, so you can decline by logging out.
+
+Acceptance is idempotent. Submitting the same confirmation again — a double click, a
+reload or an outdated page — records nothing twice and answers `Already accepted or
+not required.`
 
 ## What your acceptance records
 
