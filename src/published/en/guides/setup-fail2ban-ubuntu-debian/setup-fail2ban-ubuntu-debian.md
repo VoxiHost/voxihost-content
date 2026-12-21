@@ -63,7 +63,7 @@ fail2ban watches your auth logs and bans IP addresses that rack up too many fail
 
 It's not a silver bullet, if you've already set up SSH key auth with passwords disabled, brute-force attacks against SSH are already useless. But fail2ban covers everything else: web services, mail servers, any application that logs authentication failures. And for servers where password auth is still in use for some services, it's a practical first line of defense.
 
-fail2ban is often not installed by default on fresh Linux images, though premium providers like **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** pre-install it on their templates with a sensible baseline configuration. If you need to install it from scratch or tune it for your specific setup, this guide covers that too.
+fail2ban is often not installed by default on fresh Linux images, though premium providers like **VoxiHost** pre-install it on their templates with a sensible baseline configuration. If you need to install it from scratch or tune it for your specific setup, this guide covers that too.
 
 ## Installing fail2ban
 

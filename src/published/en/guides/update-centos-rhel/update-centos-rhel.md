@@ -65,7 +65,7 @@ If you're running AlmaLinux, CentOS Stream, or Rocky Linux, you're on distros th
 
 Good news: all three distros share the exact same package manager, `dnf`. Same commands, same behavior, same output. So this guide applies to AlmaLinux 9, AlmaLinux 10, CentOS Stream 9, CentOS Stream 10, Rocky Linux 9, and Rocky Linux 10 without any changes.
 
-Before we start: if you are deploying a fresh server with a premium provider like **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
+Before we start: if you are deploying a fresh server with a premium provider like **VoxiHost**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
 
 ## Install all available updates
 

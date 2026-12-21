@@ -71,7 +71,7 @@ Era Minecrafta od 1.18 do 1.20.4 opiera się na **Java 17**. Ten poradnik obejmu
 
 * VPS z systemem **Ubuntu lub Debian** (dostępny w ramach [Premium VPS](/pl/vps/premium/)).
 * Dostęp sudo do wstępnej instalacji Javy.
-* Szybki dysk SSD/NVMe (wszystkie węzły <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> używają NVMe).
+* Szybki dysk SSD/NVMe (wszystkie węzły VoxiHost używają NVMe).
 
 ## Obsługiwane wersje
 Ten poradnik dla Java 17 jest w pełni kompatybilny z:
@@ -232,9 +232,9 @@ sudo systemctl start minecraft
 
 Teraz, gdy serwer działa, pamiętaj o:
 
-1. **Ochrona DDoS**: Wszystkie serwery <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> są objęte automatyczną ochroną [VoxiShield](/pl/shield/). Twój serwer jest już monitorowany, aby zapobiec przestojom podczas ataków.
+1. **Ochrona DDoS**: Wszystkie serwery VoxiHost są objęte automatyczną ochroną [VoxiShield](/pl/shield/). Twój serwer jest już monitorowany, aby zapobiec przestojom podczas ataków.
 2. **Otwarcie zapory**: Zezwól na ruch na porcie `25565` poleceniem: `sudo ufw allow 25565/tcp`. Szczegóły znajdziesz w naszym [Poradniku konfiguracji UFW](/pl/guides/konfiguracja-ufw-ubuntu-debian/).
 3. **Transfer plików**: Chcesz wgrać istniejący świat? Skorzystaj z SFTP zgodnie z opisem w naszym [Tutorialu FileZilla](/pl/guides/przesylanie-plikow-vps-sftp-filezilla/).
 4. **Utwardzenie i monitoring**: Zwiększ bezpieczeństwo VPS, [zabezpieczając SSH](/pl/guides/jak-zabezpieczyc-ssh-ubuntu-debian/) i [konfigurując Fail2ban](/pl/guides/konfiguracja-fail2ban-ubuntu-debian/). Możesz też [monitorować zasoby systemowe](/pl/guides/monitorowanie-vps-htop-df-free/) za pomocą htop.
 
-Twój serwer jest gotowy! Dla hostingu z niskim pingiem sprawdź nasze opcje [<span class="text-white">Voxi</span><span class="text-amber-300">Host</span> Budget VPS](/pl/vps/budget/).
+Twój serwer jest gotowy! Dla hostingu z niskim pingiem sprawdź nasze opcje [VoxiHost Budget VPS](/pl/vps/budget/).

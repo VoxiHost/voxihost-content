@@ -35,7 +35,7 @@ While [Nginx and Apache](/guides/nginx-vs-apache/) remain the most widely used w
 
 Both servers are designed to be faster and easier to manage than legacy systems. However, they target completely different use cases and development workflows.
 
-In this guide, we will compare OpenLiteSpeed and Caddy under the hood, analyze their configuration files, evaluate their performance (especially for WordPress), and help you decide which one to install on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server.
+In this guide, we will compare OpenLiteSpeed and Caddy under the hood, analyze their configuration files, evaluate their performance (especially for WordPress), and help you decide which one to install on your VoxiHost server.
 
 ---
 
@@ -119,4 +119,4 @@ If you are deploying a Node.js API, a Go microservice, or a static website (Reac
 *   Install **OpenLiteSpeed** if you are hosting a WordPress blog or e-commerce shop and want the absolute fastest load times using LiteSpeed Cache. It runs beautifully on our [Premium VPS](/vps/premium/) plans where SSD NVMe speeds amplify page loading performance.
 *   Install **Caddy** if you are a developer looking for a simple, modern web server with automated SSL that you can set up in 10 seconds to reverse-proxy your custom apps on a [Budget VPS](/vps/budget/).
 
-Both servers are fully compatible with <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> networks and work seamlessly behind our [Shield DDoS protection](/shield/) to keep your web services secure and fast.
+Both servers are fully compatible with VoxiHost networks and work seamlessly behind our [Shield DDoS protection](/shield/) to keep your web services secure and fast.

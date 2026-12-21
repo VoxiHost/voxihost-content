@@ -146,7 +146,7 @@ sudo fail2ban-client status nginx-http-auth
 sudo fail2ban-client status nginx-botsearch
 ```
 
-If the status returns "Currently failed: 0" and "Total failed: 0," your setup is ready. The service is now actively scanning your `/var/log/nginx/` files for patterns matching the default filters. If you notice any issues with log parsing, ensure that the permissions on your Nginx log files allow the Fail2Ban user to read them. For most standard installations on a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/), the default permissions are sufficient.
+If the status returns "Currently failed: 0" and "Total failed: 0," your setup is ready. The service is now actively scanning your `/var/log/nginx/` files for patterns matching the default filters. If you notice any issues with log parsing, ensure that the permissions on your Nginx log files allow the Fail2Ban user to read them. For most standard installations on a VoxiHost [VPS](/vps/), the default permissions are sufficient.
 
 {% image "/assets/images/blog/en/secure-nginx-with-fail2ban/H3.png", "Verifying the status of active Fail2Ban jails for Nginx", "(max-width: 768px) 100vw, 800px" %}
 
@@ -186,7 +186,7 @@ You should see entries indicating that an IP has been banned.
 
 Securing your web server with Fail2Ban provides a critical layer of defense against automated attacks. By monitoring your Nginx logs in real-time and dynamically updating your firewall, you effectively neutralize brute-force attempts and malicious bot traffic before they can impact your system resources. 
 
-On a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/), this proactive security approach ensures that your services remain performant and available for legitimate users. Remember that security is not a one-time configuration. Periodically review your `jail.local` settings and monitor your logs to ensure your filters remain effective against evolving threats. 
+On a VoxiHost [VPS](/vps/), this proactive security approach ensures that your services remain performant and available for legitimate users. Remember that security is not a one-time configuration. Periodically review your `jail.local` settings and monitor your logs to ensure your filters remain effective against evolving threats. 
 
 If you decide to modify your security policies, always remember to check the syntax of your configuration files before restarting the service:
 

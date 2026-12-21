@@ -63,7 +63,7 @@ Fedora moves fast. It's the distro that ships what RHEL will be running in two y
 
 Starting with **Fedora 41**, the default package manager switched to **dnf5**, a full rewrite of `dnf` that's faster, uses less memory, and has a cleaner API. If you're on Fedora 43, you're using dnf5. The command is `dnf5`, though `dnf` still works as an alias pointing to the same binary.
 
-Before we start: if you are deploying a fresh server with a premium provider like **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
+Before we start: if you are deploying a fresh server with a premium provider like **VoxiHost**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
 
 ## Install all available updates
 

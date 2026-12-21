@@ -35,7 +35,7 @@ Uruchomienie prywatnej wirtualnej sieci prywatnej (VPN) na własnym serwerze wir
 
 Przez wiele lat niekwestionowanym standardem szyfrowania tuneli VPN był **OpenVPN**. Jednak na rynku pojawił się **WireGuard**, lekki i nowoczesny protokół, który reklamuje się jako szybszy, bezpieczniejszy i znacznie prostszy w konfiguracji.
 
-W tym przewodniku porównamy WireGuard i OpenVPN pod kątem kluczowych parametrów: prędkości transmisji, opóźnień (pingu), bezpieczeństwa, zużycia baterii oraz łatwości wdrożenia na serwerze w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+W tym przewodniku porównamy WireGuard i OpenVPN pod kątem kluczowych parametrów: prędkości transmisji, opóźnień (pingu), bezpieczeństwa, zużycia baterii oraz łatwości wdrożenia na serwerze w VoxiHost.
 
 ---
 
@@ -63,7 +63,7 @@ WireGuard został oficjalnie włączony do jądra systemu Linux w 2020 roku. Zos
 
 ## 3. Wydajność i wyniki testów (iperf3 & ping)
 
-Zamiast polegać na ogólnych deklaracjach producentów, przeprowadziliśmy własne testy wydajności obu protokołów na serwerze <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> VPS. 
+Zamiast polegać na ogólnych deklaracjach producentów, przeprowadziliśmy własne testy wydajności obu protokołów na serwerze VoxiHost VPS. 
 
 Pomiarów dokonano za pomocą narzędzia `iperf3` (dla przepustowości) oraz klasycznego `ping` (dla opóźnień) z lokalnego komputera klienckiego podłączonego do światłowodu 1 Gbps.
 
@@ -189,4 +189,4 @@ Do najprostszej instalacji polecamy skorzystanie ze sprawdzonego skryptu instala
 *   Wybierz **WireGuarda** w 95% przypadków. Jest szybszy, bezpieczniejszy, oszczędza baterię w telefonie i łączy się w ułamku sekundy. Idealnie działa na lekkich serwerach VPS.
 *   Wybierz **OpenVPN** tylko wtedy, gdy łączysz się z sieci, która bezwzględnie blokuje protokół UDP i musisz maskować swój ruch na porcie TCP 443.
 
-Aby stworzyć stabilny i bezpieczny tunel, uruchom serwer WireGuard na maszynie VPS chronionej przez <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Shield DDoS](/pl/shield/), co zabezpieczy Twój serwer przed skanowaniem portów i atakami z zewnątrz.
+Aby stworzyć stabilny i bezpieczny tunel, uruchom serwer WireGuard na maszynie VPS chronionej przez VoxiHost [Shield DDoS](/pl/shield/), co zabezpieczy Twój serwer przed skanowaniem portów i atakami z zewnątrz.

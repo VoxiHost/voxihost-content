@@ -146,7 +146,7 @@ sudo fail2ban-client status nginx-http-auth
 sudo fail2ban-client status nginx-botsearch
 ```
 
-Jeśli status zwraca "Currently failed: 0" oraz "Total failed: 0", konfiguracja jest gotowa. Usługa aktywnie skanuje teraz pliki w `/var/log/nginx/` w poszukiwaniu wzorców pasujących do domyślnych filtrów. Jeśli zauważysz jakiekolwiek problemy z analizą logów, upewnij się, że uprawnienia do plików dziennika Nginx pozwalają użytkownikowi Fail2Ban na ich odczyt. W przypadku większości standardowych instalacji na serwerze <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/) domyślne uprawnienia są wystarczające.
+Jeśli status zwraca "Currently failed: 0" oraz "Total failed: 0", konfiguracja jest gotowa. Usługa aktywnie skanuje teraz pliki w `/var/log/nginx/` w poszukiwaniu wzorców pasujących do domyślnych filtrów. Jeśli zauważysz jakiekolwiek problemy z analizą logów, upewnij się, że uprawnienia do plików dziennika Nginx pozwalają użytkownikowi Fail2Ban na ich odczyt. W przypadku większości standardowych instalacji na serwerze VoxiHost [VPS](/pl/vps/) domyślne uprawnienia są wystarczające.
 
 {% image "/assets/images/blog/pl/jak-zabezpieczyc-nginx-przy-pomocy-fail2ban/H3.png", "Weryfikacja statusu aktywnych więzień Fail2Ban dla Nginx", "(max-width: 768px) 100vw, 800px" %}
 
@@ -185,7 +185,7 @@ Powinny pojawić się wpisy wskazujące, że dany adres IP został zablokowany.
 
 Zabezpieczenie serwera WWW przy użyciu Fail2Ban stanowi kluczową warstwę ochrony przed zautomatyzowanymi atakami. Dzięki monitorowaniu logów Nginx w czasie rzeczywistym i dynamicznej aktualizacji firewalla skutecznie neutralizujesz próby ataków typu brute-force oraz ruch generowany przez złośliwe boty, zanim wpłyną one na zasoby Twojego systemu.
 
-Na serwerze <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/) to proaktywne podejście do bezpieczeństwa gwarantuje, że Twoje usługi pozostaną wydajne i dostępne dla legalnych użytkowników. Pamiętaj, że bezpieczeństwo nie jest jednorazową konfiguracją. Okresowo sprawdzaj ustawienia w pliku `jail.local` oraz monitoruj logi, aby upewnić się, że Twoje filtry pozostają skuteczne wobec ewoluujących zagrożeń.
+Na serwerze VoxiHost [VPS](/pl/vps/) to proaktywne podejście do bezpieczeństwa gwarantuje, że Twoje usługi pozostaną wydajne i dostępne dla legalnych użytkowników. Pamiętaj, że bezpieczeństwo nie jest jednorazową konfiguracją. Okresowo sprawdzaj ustawienia w pliku `jail.local` oraz monitoruj logi, aby upewnić się, że Twoje filtry pozostają skuteczne wobec ewoluujących zagrożeń.
 
 Jeśli zdecydujesz się na modyfikację swoich polityk bezpieczeństwa, zawsze pamiętaj o sprawdzeniu składni plików konfiguracyjnych przed ponownym uruchomieniem usługi:
 

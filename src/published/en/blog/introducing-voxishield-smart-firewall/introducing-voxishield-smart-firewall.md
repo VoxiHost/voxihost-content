@@ -33,7 +33,7 @@ faq:
     answer: "No. Unlike traditional tunneling protections that route traffic through distant cleaning centers, our Layer 1 edge network is strategically located near main transit nodes, and Layer 2 filtering runs at the hypervisor level. This means security filtering happens inline without introducing routing loops or increasing latency, keeping game tickrates and api response times low."
 ---
 
-At **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, network security has always been a core foundation, meaning every VPS we host is protected automatically from day one by our two-layer VoxiShield protection. Today, we are taking a massive leap forward by putting that power directly into your hands.
+At **VoxiHost**, network security has always been a core foundation, meaning every VPS we host is protected automatically from day one by our two-layer VoxiShield protection. Today, we are taking a massive leap forward by putting that power directly into your hands.
 
 We are thrilled to announce the official release of the **VoxiShield DDoS Protection & Smart Firewall** management panel inside the VoxiHost dashboard! You are no longer restricted to default background filtering; you can now customize, monitor, and define your network security policies in real-time.
 
@@ -49,7 +49,7 @@ Traditional firewalls operate directly on the server operating system, consuming
 All incoming global traffic first passes through the **PletX Edge scrubbing network**. This layer is unmanaged and operates 100% automatically. It acts as a massive shield, soaking up volumetric DDoS floods (like DNS/NTP amplification or UDP floods) up to 4+ Tbit/s so that your server's bandwidth remains completely untouched.
 
 ### Layer 02: Core Firewall (Dashboard Managed)
-Once volumetric threats are neutralized, traffic reaches our transparent **Core Firewall**. This is the layer you control. Directly from the <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> dashboard, you can define custom traffic access rules, manage ports, configure rate limits, and block malicious traffic with sub-second propagation.
+Once volumetric threats are neutralized, traffic reaches our transparent **Core Firewall**. This is the layer you control. Directly from the VoxiHost dashboard, you can define custom traffic access rules, manage ports, configure rate limits, and block malicious traffic with sub-second propagation.
 
 ---
 

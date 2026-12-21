@@ -234,7 +234,7 @@ sudo systemctl start minecraft
 
 Now that your server is running, don't forget to:
 
-1. **DDoS Protection**: All <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> servers include automatic [VoxiShield](/shield/) protection. Your server is already being monitored to prevent downtime during attacks.
+1. **DDoS Protection**: All VoxiHost servers include automatic [VoxiShield](/shield/) protection. Your server is already being monitored to prevent downtime during attacks.
 2. **Open the Firewall**: Allow traffic on port `25565` by running: `sudo ufw allow 25565/tcp`. For more details, see our [UFW Setup Guide](/guides/configure-ufw-ubuntu-debian/).
 3. **Transfer Files**: Want to upload an existing world? Use SFTP as explained in our [FileZilla Tutorial](/guides/transfer-files-vps-sftp-filezilla/).
 4. **Hardening & Monitoring**: Protect your VPS further by [securing SSH](/guides/secure-ssh-ubuntu-debian/) and [setting up Fail2ban](/guides/setup-fail2ban-ubuntu-debian/). You can also [monitor your system resources](/guides/monitor-vps-htop-df-free/) using htop.

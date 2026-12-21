@@ -35,7 +35,7 @@ Setting up a private Virtual Private Network (VPN) on a Virtual Private Server (
 
 For many years, **OpenVPN** has been the industry standard for secure tunnel encryption. However, **WireGuard** has emerged as a lightweight, modern competitor that claims to be faster, more secure, and significantly easier to configure.
 
-In this guide, we will compare WireGuard and OpenVPN across key metrics: raw speed, latency, security, battery usage, and ease of deployment on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server.
+In this guide, we will compare WireGuard and OpenVPN across key metrics: raw speed, latency, security, battery usage, and ease of deployment on your VoxiHost server.
 
 ---
 
@@ -63,7 +63,7 @@ WireGuard was merged into the Linux kernel in 2020. It was designed from scratch
 
 ## 3. Performance & Benchmark Results (iperf3 & ping)
 
-Rather than relying on generic marketing claims, we conducted our own performance benchmarks comparing both protocols on a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> VPS. 
+Rather than relying on generic marketing claims, we conducted our own performance benchmarks comparing both protocols on a VoxiHost VPS. 
 
 Measurements were taken using `iperf3` (for throughput) and standard `ping` (for round-trip latency) from a local client machine connected to a 1 Gbps fiber connection.
 
@@ -189,4 +189,4 @@ For an easy setup, we recommend using a trusted auto-installation script. Check 
 *   Choose **WireGuard** for 95% of use cases. It is faster, more secure, drains less battery on your phone, and reconnects instantly. It runs perfectly on a lightweight virtual private server.
 *   Choose **OpenVPN** only if you are deploying inside a highly restricted network (like a school or corporate office) that blocks all UDP traffic, requiring you to tunnel through TCP port 443.
 
-For the ultimate secure, private tunnel, deploy a WireGuard server on a VPS protected by <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Shield DDoS protection](/shield/) to shield your connection endpoints from external scans.
+For the ultimate secure, private tunnel, deploy a WireGuard server on a VPS protected by VoxiHost [Shield DDoS protection](/shield/) to shield your connection endpoints from external scans.

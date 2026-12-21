@@ -33,7 +33,7 @@ contributors:
   - danielmarszalkowski
 ---
 
-W **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** dążymy do tego, aby Twoja infrastruktura była tak dynamiczna, jak Twoje pomysły. Dzisiaj robimy ogromny krok w tym kierunku, wprowadzając jedną z najbardziej oczekiwanych funkcji: **Hosting VPS rozliczany godzinowo (Hourly Billing)**.
+W **VoxiHost** dążymy do tego, aby Twoja infrastruktura była tak dynamiczna, jak Twoje pomysły. Dzisiaj robimy ogromny krok w tym kierunku, wprowadzając jedną z najbardziej oczekiwanych funkcji: **Hosting VPS rozliczany godzinowo (Hourly Billing)**.
 
 Niezależnie od tego, czy potrzebujesz serwera na 3 godziny testów, czy chcesz uruchamiać krótkie skrypty bez wiązania się miesięcznym abonamentem - nowa oferta Hourly jest stworzona dla Ciebie.
 

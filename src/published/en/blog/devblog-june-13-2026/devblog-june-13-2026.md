@@ -20,7 +20,7 @@ contributors:
   - danielmarszalkowski
 ---
 
-Our latest platform updates are live as of **June 13, 2026** at **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**. We are committed to making our cloud hosting services more accessible, global, and user-friendly. In this release, we have focused on a major overhaul of our currency and billing systems, along with handy dashboard refinements to keep you updated on all new platform features.
+Our latest platform updates are live as of **June 13, 2026** at **VoxiHost**. We are committed to making our cloud hosting services more accessible, global, and user-friendly. In this release, we have focused on a major overhaul of our currency and billing systems, along with handy dashboard refinements to keep you updated on all new platform features.
 
 From a complete rebranding of our platform currency to native multi-currency payment support, here is everything we’ve rolled out over the past few weeks.
 
@@ -97,9 +97,9 @@ In addition to the new features, we have rolled out several minor user interface
 
 ## What's Next?
 
-Rebranding and multi-currency billing are major steps forward, but we aren't stopping there. We have officially begun working on a **Dashboard Firewall**, which will allow you to manage your network security policies directly from the <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> dashboard.
+Rebranding and multi-currency billing are major steps forward, but we aren't stopping there. We have officially begun working on a **Dashboard Firewall**, which will allow you to manage your network security policies directly from the VoxiHost dashboard.
 
-Stay tuned for more updates, and as always, thank you for choosing **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**!
+Stay tuned for more updates, and as always, thank you for choosing **VoxiHost**!
 
 
 **Ready to check out the new billing page?** Log in to your **[Dashboard](https://dashboard.voxihost.pl)** and check out your active instances today!

@@ -33,7 +33,7 @@ faq:
     answer: "Nie. W przeciwieństwie do tradycyjnych rozwiązań tunelowych, które kierują ruch przez odległe centra filtrowania, nasza sieć brzegowa Layer 1 jest zlokalizowana przy głównych węzłach tranzytowych, a filtrowanie Layer 2 odbywa się na poziomie hiperwizora. Oznacza to, że ochrona działa bezpośrednio na ścieżce pakietu, nie wprowadzając pętli routingu ani nie zwiększając pingu, co pozwala zachować optymalny tickrate gier i szybki czas odpowiedzi API."
 ---
 
-W **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** uważamy, że bezpieczeństwo to nie luksusowa usługa premium, lecz absolutny standard. Dzisiaj z ogromną radością ogłaszamy oficjalne wdrożenie panelu zarządzania **VoxiShield DDoS Protection & Smart Firewall**, który daje Ci pełną kontrolę nad ruchem sieciowym Twojego serwera bezpośrednio z poziomu dashboardu VoxiHost.
+W **VoxiHost** uważamy, że bezpieczeństwo to nie luksusowa usługa premium, lecz absolutny standard. Dzisiaj z ogromną radością ogłaszamy oficjalne wdrożenie panelu zarządzania **VoxiShield DDoS Protection & Smart Firewall**, który daje Ci pełną kontrolę nad ruchem sieciowym Twojego serwera bezpośrednio z poziomu dashboardu VoxiHost.
 
 Dzięki infrastrukturze filtrującej o przepustowości ponad 4+ Tbit/s, VoxiShield skutecznie neutralizuje nawet najbardziej intensywne ataki sieciowe, dbając o ciągłe działanie Twoich aplikacji, stron WWW i serwerów gier. Co najważniejsze: cały system otrzymujesz **całkowicie za darmo** w pakiecie z każdą naszą usługą.
 
@@ -49,7 +49,7 @@ Tradycyjne oprogramowanie zapory sieciowej (firewalla) działa bezpośrednio w s
 Cały ruch przychodzący trafia najpierw do **globalnych węzłów filtrujących PletX Edge**. Ta warstwa działa w 100% automatycznie i bezobsługowo. Neutralizuje ataki wolumetryczne (np. DNS/NTP amplification lub zalewy UDP) o sile do 4+ Tbit/s, gwarantując, że łącze Twojego serwera nie zostanie przeciążone.
 
 ### Layer 02: Core Firewall (Zarządzanie z poziomu dashboardu)
-Oczyszczony z ataków wolumetrycznych ruch trafia do naszego przezroczystego **Core Firewalla**. To tutaj masz pełną kontrolę. Z poziomu dashboardu <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> możesz błyskawicznie tworzyć reguły dostępu, zarządzać portami i ograniczać podejrzany ruch z czasem propagacji poniżej jednej sekundy.
+Oczyszczony z ataków wolumetrycznych ruch trafia do naszego przezroczystego **Core Firewalla**. To tutaj masz pełną kontrolę. Z poziomu dashboardu VoxiHost możesz błyskawicznie tworzyć reguły dostępu, zarządzać portami i ograniczać podejrzany ruch z czasem propagacji poniżej jednej sekundy.
 
 ---
 

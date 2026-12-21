@@ -90,7 +90,7 @@ Use this when you want to contribute an **original, complete guide** that does n
 
 5. **Write your content.** Follow the styling rules in [FORMATTING.md](FORMATTING.md):
    - Use `{% image %}` shortcodes, never `![alt](url)` syntax
-   - Wrap the brand name in HTML spans
+   - Write the brand name as plain `VoxiHost` (no HTML spans — the site renders the wordmark)
    - Use `>` blockquotes for tips and warnings
    - Include enough images that the guide isn't a "wall of text"
 

@@ -43,7 +43,7 @@ faq:
 
 ## Wprowadzenie
 
-Uruchamianie JavaScriptu po stronie serwera wymaga niezawodnego i aktualnego środowiska uruchomieniowego. Wiele dystrybucji Linuksa zawiera Node.js w domyślnych menedżerach pakietów, ale te wersje są zwykle przestarzałe, co może prowadzić do problemów z kompatybilnością nowoczesnych frameworków lub luk w zabezpieczeniach. Dla programistów wdrażających aplikacje na <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/) utrzymanie aktualnego środowiska jest kluczowe dla wydajności i stabilności.
+Uruchamianie JavaScriptu po stronie serwera wymaga niezawodnego i aktualnego środowiska uruchomieniowego. Wiele dystrybucji Linuksa zawiera Node.js w domyślnych menedżerach pakietów, ale te wersje są zwykle przestarzałe, co może prowadzić do problemów z kompatybilnością nowoczesnych frameworków lub luk w zabezpieczeniach. Dla programistów wdrażających aplikacje na VoxiHost [VPS](/pl/vps/) utrzymanie aktualnego środowiska jest kluczowe dla wydajności i stabilności.
 
 Najskuteczniejszym sposobem zarządzania środowiskiem uruchomieniowym jest korzystanie z oficjalnych repozytoriów binarnych NodeSource. Takie podejście gwarantuje, że nie ograniczają Cię starsze wersje oprogramowania dostępne w standardowych repozytoriach systemowych. Konfigurując oficjalne repozytorium, zyskujesz płynny dostęp do najnowszych wydań o długoterminowym wsparciu (LTS), co zapewnia stabilność serwera produkcyjnego przy jednoczesnym wsparciu nowoczesnych funkcji standardu ECMAScript.
 
@@ -107,13 +107,13 @@ sudo apt install -y nodejs
 
 Pakiet `nodejs` zawiera zarówno plik binarny do uruchamiania aplikacji, jak i narzędzie `npm` do zarządzania zależnościami projektu. Instalacja przebiega zwykle szybko, ponieważ wymaga jedynie pobrania plików binarnych z repozytorium, które właśnie skonfigurowałeś.
 
-Po zakończeniu działania polecenia podstawowe środowisko jest już gotowe. Możesz teraz zweryfikować, czy wszystko zostało poprawnie powiązane, i sprawdzić konkretną wersję środowiska uruchomieniowego działającą na Twoim serwerze <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/).
+Po zakończeniu działania polecenia podstawowe środowisko jest już gotowe. Możesz teraz zweryfikować, czy wszystko zostało poprawnie powiązane, i sprawdzić konkretną wersję środowiska uruchomieniowego działającą na Twoim serwerze VoxiHost [VPS](/pl/vps/).
 
 {% image "/assets/images/blog/pl/jak-zainstalowac-nodejs-na-ubuntu-i-debian/H4.png", "Wyjście terminala pokazujące pomyślną instalację pakietu nodejs za pomocą apt", "(max-width: 768px) 100vw, 800px" %}
 
 ## Krok 4: Weryfikacja instalacji
 
-Po zainstalowaniu plików binarnych musisz potwierdzić, że system poprawnie wskazuje na wersje pochodzące z NodeSource. To kluczowy krok, aby upewnić się, że Twój serwer <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/) nie korzysta przypadkowo ze starszej, zbuforowanej lub domyślnej systemowej wersji środowiska uruchomieniowego.
+Po zainstalowaniu plików binarnych musisz potwierdzić, że system poprawnie wskazuje na wersje pochodzące z NodeSource. To kluczowy krok, aby upewnić się, że Twój serwer VoxiHost [VPS](/pl/vps/) nie korzysta przypadkowo ze starszej, zbuforowanej lub domyślnej systemowej wersji środowiska uruchomieniowego.
 
 Wykonaj poniższe polecenia, aby wyświetlić aktualnie aktywne wersje:
 
@@ -135,7 +135,7 @@ Wszystko jest teraz skonfigurowane dla Twojego środowiska programistycznego. Z 
 
 ## Podsumowanie
 
-Pomyślnie skonfigurowałeś stabilne środowisko Node.js na swoim serwerze z systemem Linux. Korzystając z oficjalnego repozytorium NodeSource zamiast domyślnych pakietów dystrybucyjnych, zapewniasz swojemu serwerowi <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/pl/vps/) dostęp do terminowych poprawek bezpieczeństwa oraz nowoczesnych funkcji JavaScript. Taka konfiguracja gwarantuje stabilność wymaganą w środowiskach produkcyjnych - niezależnie od tego, czy uruchamiasz lekkie API na [Budget VPS](/pl/vps/budget/), czy aplikację o dużym natężeniu ruchu na [Premium VPS](/pl/vps/premium/).
+Pomyślnie skonfigurowałeś stabilne środowisko Node.js na swoim serwerze z systemem Linux. Korzystając z oficjalnego repozytorium NodeSource zamiast domyślnych pakietów dystrybucyjnych, zapewniasz swojemu serwerowi VoxiHost [VPS](/pl/vps/) dostęp do terminowych poprawek bezpieczeństwa oraz nowoczesnych funkcji JavaScript. Taka konfiguracja gwarantuje stabilność wymaganą w środowiskach produkcyjnych - niezależnie od tego, czy uruchamiasz lekkie API na [Budget VPS](/pl/vps/budget/), czy aplikację o dużym natężeniu ruchu na [Premium VPS](/pl/vps/premium/).
 
 Pamiętaj, że aktualizacja środowiska uruchomieniowego jest kluczowa zarówno dla wydajności, jak i bezpieczeństwa. Gdy pojawi się nowa wersja LTS, możesz zaktualizować swoje środowisko, odświeżając listy pakietów i aktualizując plik binarny:
 

@@ -33,7 +33,7 @@ contributors:
 
 Wybór między **Nginx** a **Apache** to kluczowy krok podczas konfiguracji serwera VPS. Decyzja ta wpływa bezpośrednio na szybkość ładowania stron, zużycie zasobów oraz stabilność przy dużym obciążeniu.
 
-W tym przewodniku przeanalizujemy ich różnice architektoniczne, porównamy benchmarki zużycia pamięci RAM i pomożemy Ci wybrać najlepszy serwer WWW dla Twojej maszyny w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+W tym przewodniku przeanalizujemy ich różnice architektoniczne, porównamy benchmarki zużycia pamięci RAM i pomożemy Ci wybrać najlepszy serwer WWW dla Twojej maszyny w VoxiHost.
 
 ---
 
@@ -64,7 +64,7 @@ Gdy pojawia się żądanie, proces roboczy odczytuje zdarzenie, przekazuje je do
 
 ## 2. Porównanie wydajności i benchmarki
 
-Aby zademonstrować rzeczywiste różnice w wydajności obu serwerów, przeprowadziliśmy testy na czystych instalacjach Nginx (v1.26, zobacz nasz [poradnik instalacji Nginx](/pl/guides/instalacja-nginx-ubuntu-debian/)) oraz Apache (v2.4 z Event MPM, zobacz naszą [instrukcję instalacji Apache](/pl/guides/instalacja-apache-ubuntu-debian/)), uruchomionych na standardowym serwerze <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Premium VPS](/pl/vps/premium/) (2 vCPU, 4 GB RAM, system Ubuntu 24.04 LTS). W konfiguracjach nie stosowano żadnego dodatkowego tuningu - jedyną modyfikacją było zwiększenie wartości `worker_connections` do `4096` w pliku konfiguracyjnym Nginx, aby umożliwić stabilną obsługę 1000 jednoczesnych połączeń.
+Aby zademonstrować rzeczywiste różnice w wydajności obu serwerów, przeprowadziliśmy testy na czystych instalacjach Nginx (v1.26, zobacz nasz [poradnik instalacji Nginx](/pl/guides/instalacja-nginx-ubuntu-debian/)) oraz Apache (v2.4 z Event MPM, zobacz naszą [instrukcję instalacji Apache](/pl/guides/instalacja-apache-ubuntu-debian/)), uruchomionych na standardowym serwerze VoxiHost [Premium VPS](/pl/vps/premium/) (2 vCPU, 4 GB RAM, system Ubuntu 24.04 LTS). W konfiguracjach nie stosowano żadnego dodatkowego tuningu - jedyną modyfikacją było zwiększenie wartości `worker_connections` do `4096` w pliku konfiguracyjnym Nginx, aby umożliwić stabilną obsługę 1000 jednoczesnych połączeń.
 
 Do symulacji obciążenia użyliśmy nowoczesnego narzędzia benchmarkującego `wrk`, wysyłając 1000 jednoczesnych połączeń przez 30 sekund:
 
@@ -137,6 +137,6 @@ Choć to podejście wymaga dostępu z uprawnieniami roota, czyni Nginx znacznie 
 *   Chcesz uzyskać maksymalną wydajność i obsłużyć tysiące użytkowników na tanim [Budget VPS](/pl/vps/budget/).
 *   Budujesz zoptymalizowany stos LEMP pod wymagający sklep internetowy lub portal (zobacz nasz [poradnik instalacji LEMP na Ubuntu/Debian](/pl/guides/instalacja-lemp-ubuntu-debian/)).
 
-Dla nowoczesnych projektów, optymalnym rozwiązaniem jest użycie Nginx jako reverse proxy przed aplikacją backendową. Taka konfiguracja uruchomiona na serwerze [Premium VPS](/pl/vps/premium/) i zabezpieczona przez <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Shield DDoS](/pl/shield/) stanowi standard rynkowy gwarantujący najwyższą szybkość i stabilność.
+Dla nowoczesnych projektów, optymalnym rozwiązaniem jest użycie Nginx jako reverse proxy przed aplikacją backendową. Taka konfiguracja uruchomiona na serwerze [Premium VPS](/pl/vps/premium/) i zabezpieczona przez VoxiHost [Shield DDoS](/pl/shield/) stanowi standard rynkowy gwarantujący najwyższą szybkość i stabilność.
 
 

@@ -45,7 +45,7 @@ faq:
 
 Managing Python dependencies on a production server often leads to conflicts. When you install packages globally using `pip`, you risk breaking system-level tools that rely on specific library versions. On modern Ubuntu distributions, this issue is further addressed by PEP 668, which restricts global package installations to ensure system stability.
 
-The industry-standard solution is the virtual environment, or `venv`. By isolating your project dependencies into a local directory, you ensure that your application has exactly what it needs without interfering with the underlying operating system or other projects hosted on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Premium VPS](/vps/premium/). 
+The industry-standard solution is the virtual environment, or `venv`. By isolating your project dependencies into a local directory, you ensure that your application has exactly what it needs without interfering with the underlying operating system or other projects hosted on your VoxiHost [Premium VPS](/vps/premium/). 
 
 This guide provides a direct, no-nonsense approach to setting up isolated Python environments. We will walk through installing the necessary module, creating a clean workspace, and activating your environment to start installing packages safely. Whether you are running a lightweight microservice on a [Budget VPS](/vps/budget/) or managing complex data pipelines, this setup is the foundation of professional Python development on Linux.
 
@@ -80,13 +80,13 @@ This installation provides the `venv` module, which allows you to create lightwe
 python3 --version
 ```
 
-If you are using a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Premium VPS](/vps/premium/), this operation will complete in seconds. You are now prepared to initialize your first virtual environment within a dedicated project directory.
+If you are using a VoxiHost [Premium VPS](/vps/premium/), this operation will complete in seconds. You are now prepared to initialize your first virtual environment within a dedicated project directory.
 
 {% image "/assets/images/blog/en/install-python-venv-ubuntu/H2.png", "Terminal output showing the successful installation of the python3-venv package via apt", "(max-width: 768px) 100vw, 800px" %}
 
 ## Step 2: Create a Project Directory
 
-Before you initialize your environment, you need a clean workspace to host your application code and its dependencies. Keeping your projects in separate directories prevents file clutter and makes it easier to manage multiple environments on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server. 
+Before you initialize your environment, you need a clean workspace to host your application code and its dependencies. Keeping your projects in separate directories prevents file clutter and makes it easier to manage multiple environments on your VoxiHost server. 
 
 Navigate to your home directory or a dedicated folder for your development projects, then create a new directory for your specific task:
 
@@ -118,7 +118,7 @@ Once activated, you will notice that your terminal prompt changes to include `(v
 
 > **Note:** If you find that `pip` is not available after activation, you can ensure it is installed by running `python3 -m ensurepip --upgrade`. This will safely install the package manager directly into your virtual environment without affecting your host system.
 
-At this point, your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server is correctly configured for local development. You can now safely install project-specific libraries using `pip install <package_name>`. Because you are using a virtual environment, these packages will remain contained within your `~/my_python_project/venv` directory, keeping your system clean and avoiding conflicts with other applications.
+At this point, your VoxiHost server is correctly configured for local development. You can now safely install project-specific libraries using `pip install <package_name>`. Because you are using a virtual environment, these packages will remain contained within your `~/my_python_project/venv` directory, keeping your system clean and avoiding conflicts with other applications.
 
 {% image "/assets/images/blog/en/install-python-venv-ubuntu/H4.png", "Terminal showing the activated virtual environment with (venv) prefix in the command prompt", "(max-width: 768px) 100vw, 800px" %}
 
@@ -140,7 +140,7 @@ You can verify that the library is installed correctly by listing the currently 
 pip list
 ```
 
-If you are working on a collaborative project or moving your code to a production <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server, you should generate a requirements file. This allows you to track exactly which versions of libraries your project needs:
+If you are working on a collaborative project or moving your code to a production VoxiHost server, you should generate a requirements file. This allows you to track exactly which versions of libraries your project needs:
 
 ```bash
 ## Export the current environment dependencies to a file

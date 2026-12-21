@@ -165,4 +165,4 @@ Now, when creating or editing any monitor (Step 3), make sure you have selected 
 
 Setting up your own monitoring system is just a few minutes of work. Thanks to Uptime Kuma, you maintain full privacy of your logs and avoid paying subscription fees for premium services (like short, 1-minute check intervals, which can be very expensive in SaaS solutions).
 
-Uptime Kuma installed on a stable <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Budget VPS](/vps/budget/) is a guarantee that you will know about the failure of your main projects before your clients or players notice it!
+Uptime Kuma installed on a stable VoxiHost [Budget VPS](/vps/budget/) is a guarantee that you will know about the failure of your main projects before your clients or players notice it!

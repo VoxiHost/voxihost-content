@@ -36,7 +36,7 @@ contributors:
 
 > **Edition Choice:** This guide is specifically for **Minecraft Java Edition**. It is not compatible with Bedrock Edition (consoles, mobile, or Windows 10 "Bedrock" app).
 
-Setting up your own Minecraft Java Edition server gives you complete control over your world and community. At **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, our [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) environments provide the perfect, dedicated resources needed to run a smooth, lag-free server on Linux distributions like Ubuntu or Debian.
+Setting up your own Minecraft Java Edition server gives you complete control over your world and community. At **VoxiHost**, our [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) environments provide the perfect, dedicated resources needed to run a smooth, lag-free server on Linux distributions like Ubuntu or Debian.
 
 However, the most common hurdle for new server administrators isn't the Linux command line. It's **Java** itself.
 

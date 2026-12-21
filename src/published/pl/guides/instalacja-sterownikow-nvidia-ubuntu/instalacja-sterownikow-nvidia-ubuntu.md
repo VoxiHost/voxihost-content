@@ -48,7 +48,7 @@ faq:
 
 ## Wprowadzenie
 
-Wydajna praca karty graficznej NVIDIA pod systemem Linux wymaga instalacji własnościowych sterowników producenta. Choć otwartoźródłowy sterownik Nouveau wystarcza do podstawowych zadań biurowych, nie oferuje on optymalizacji niezbędnych do uruchamiania gier, renderowania wideo oraz obliczeń AI na serwerze lub stacji roboczej w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+Wydajna praca karty graficznej NVIDIA pod systemem Linux wymaga instalacji własnościowych sterowników producenta. Choć otwartoźródłowy sterownik Nouveau wystarcza do podstawowych zadań biurowych, nie oferuje on optymalizacji niezbędnych do uruchamiania gier, renderowania wideo oraz obliczeń AI na serwerze lub stacji roboczej w VoxiHost.
 
 W tym przewodniku przedstawiamy trzy główne metody instalacji sterowników NVIDIA na systemach opartych na Ubuntu, od zautomatyzowanego wdrożenia po zaawansowaną instalację ręczną.
 
@@ -128,4 +128,4 @@ nvidia-smi
 
 Jeśli na ekranie zobaczysz tabelę ze szczegółami swojej karty GPU, wszystko działa prawidłowo! Jeśli uruchamiasz kontenery korzystające z akceleracji graficznej, pamiętaj o zapoznaniu się z dokumentacją [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html).
 
-Szukasz wydajnego środowiska do realizacji swoich projektów sztucznej inteligencji? Sprawdź plany [Premium VPS](/pl/vps/premium/) od <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> z dedykowanymi zasobami sprzętowymi.
+Szukasz wydajnego środowiska do realizacji swoich projektów sztucznej inteligencji? Sprawdź plany [Premium VPS](/pl/vps/premium/) od VoxiHost z dedykowanymi zasobami sprzętowymi.

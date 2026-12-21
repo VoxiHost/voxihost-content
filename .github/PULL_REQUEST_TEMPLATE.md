@@ -40,9 +40,8 @@ Before submitting this PR, please verify all items below. Incomplete submissions
 
 ### 💎 Brand & Formatting
 
-- [ ] The brand name **VoxiHost** in article body text is wrapped in HTML spans:
-  `<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>`
-  *(Exception: inside code blocks, systemd unit files, image alt text, or YAML fields - keep plain text there.)*
+- [ ] The brand name **VoxiHost** in article body text is plain text with no HTML spans:
+  the site renders every visible `VoxiHost` in the two-tone wordmark during the build.
 - [ ] Internal links use standard Markdown format and point to the correct paths:
   - Premium VPS → `/premium-vps/` or `/pl/premium-vps/`
   - Budget VPS → `/budget-vps/` or `/pl/budget-vps/`

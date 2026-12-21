@@ -43,7 +43,7 @@ faq:
 
 ## Introduction
 
-Running JavaScript on the server side requires a reliable and up-to-date runtime environment. While many Linux distributions include Node.js in their default package managers, these versions are often outdated, which can lead to compatibility issues with modern frameworks or security vulnerabilities. For developers deploying applications on a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/), maintaining a current environment is essential for performance and stability.
+Running JavaScript on the server side requires a reliable and up-to-date runtime environment. While many Linux distributions include Node.js in their default package managers, these versions are often outdated, which can lead to compatibility issues with modern frameworks or security vulnerabilities. For developers deploying applications on a VoxiHost [VPS](/vps/), maintaining a current environment is essential for performance and stability.
 
 The most effective way to manage your runtime is by using the official NodeSource binary distribution repositories. This approach ensures you are not limited by the older software versions found in standard system repositories. By configuring the official repository, you gain seamless access to the latest Long Term Support (LTS) releases, ensuring your production server remains stable while supporting modern ECMAScript features.
 
@@ -107,13 +107,13 @@ sudo apt install -y nodejs
 
 The `nodejs` package includes both the binary for running your applications and the `npm` tool for managing your project dependencies. The installation process is typically fast, as it only requires pulling the binaries from the repository you just configured. 
 
-Once the command finishes, you have successfully set up the core environment. You are now ready to verify that everything is correctly linked and identify the specific version of the runtime active on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/) server.
+Once the command finishes, you have successfully set up the core environment. You are now ready to verify that everything is correctly linked and identify the specific version of the runtime active on your VoxiHost [VPS](/vps/) server.
 
 {% image "/assets/images/blog/en/install-nodejs-ubuntu-debian/H4.png", "Terminal output showing the successful installation of the nodejs package via apt", "(max-width: 768px) 100vw, 800px" %}
 
 ## Step 4: Verify the Installation
 
-Now that the binaries are installed, you need to confirm that the system is correctly pointing to the NodeSource versions. This is a critical check to ensure your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/) server is not accidentally using an older, cached, or system-default version of the runtime.
+Now that the binaries are installed, you need to confirm that the system is correctly pointing to the NodeSource versions. This is a critical check to ensure your VoxiHost [VPS](/vps/) server is not accidentally using an older, cached, or system-default version of the runtime.
 
 Run the following commands to output the currently active versions:
 
@@ -135,7 +135,7 @@ Everything is now set up for your development environment. You have successfully
 
 ## Conclusion
 
-You have successfully configured a reliable Node.js environment on your Linux server. By utilizing the official NodeSource repository instead of default distribution packages, you ensure that your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [VPS](/vps/) server receives timely security patches and access to modern JavaScript features. This setup provides the stability required for production workloads, whether you are running a lightweight API on a [Budget VPS](/vps/budget/) or a high-traffic application on a [Premium VPS](/vps/premium/).
+You have successfully configured a reliable Node.js environment on your Linux server. By utilizing the official NodeSource repository instead of default distribution packages, you ensure that your VoxiHost [VPS](/vps/) server receives timely security patches and access to modern JavaScript features. This setup provides the stability required for production workloads, whether you are running a lightweight API on a [Budget VPS](/vps/budget/) or a high-traffic application on a [Premium VPS](/vps/premium/).
 
 Going forward, remember that keeping your runtime updated is essential for both performance and security. When a new LTS version is released, you can keep your environment current by updating your package lists and upgrading the binary:
 

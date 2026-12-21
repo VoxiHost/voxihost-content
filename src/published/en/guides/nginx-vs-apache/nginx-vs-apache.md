@@ -33,7 +33,7 @@ contributors:
 
 Choosing between **Nginx** and **Apache** is a critical decision when configuring your virtual private server. Your choice directly affects page load speeds, resource consumption, and concurrent user capacity. 
 
-In this guide, we break down their architectural differences, compare memory usage benchmarks, and help you select the ideal web server for your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server.
+In this guide, we break down their architectural differences, compare memory usage benchmarks, and help you select the ideal web server for your VoxiHost server.
 
 ---
 
@@ -64,7 +64,7 @@ When a request comes in, a worker process reads the event, passes it to the syst
 
 ## 2. Performance Comparison & Benchmarks
 
-To illustrate the real-world performance differences, we ran a quick benchmark on clean installations of Nginx (v1.26, see our [guide to install Nginx on Ubuntu/Debian](/guides/install-nginx-ubuntu-debian/)) and Apache (v2.4 with Event MPM, see our [guide to install Apache on Ubuntu/Debian](/guides/install-apache-ubuntu-debian/)) running on a standard <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Premium VPS](/vps/premium/) (2 vCPU, 4 GB RAM, running Ubuntu 24.04 LTS). No performance tuning was applied to either server; the only modification was raising the `worker_connections` limit to `4096` in Nginx's configuration file to ensure stable handling of the 1,000 concurrent client threads.
+To illustrate the real-world performance differences, we ran a quick benchmark on clean installations of Nginx (v1.26, see our [guide to install Nginx on Ubuntu/Debian](/guides/install-nginx-ubuntu-debian/)) and Apache (v2.4 with Event MPM, see our [guide to install Apache on Ubuntu/Debian](/guides/install-apache-ubuntu-debian/)) running on a standard VoxiHost [Premium VPS](/vps/premium/) (2 vCPU, 4 GB RAM, running Ubuntu 24.04 LTS). No performance tuning was applied to either server; the only modification was raising the `worker_connections` limit to `4096` in Nginx's configuration file to ensure stable handling of the 1,000 concurrent client threads.
 
 We used `wrk` on a client machine to send 1,000 concurrent requests over a duration of 30 seconds:
 
@@ -137,4 +137,4 @@ While this requires SSH access and root privileges (meaning it is less flexible 
 *   You want to squeeze maximum performance and handle thousands of concurrent users on a [Budget VPS](/vps/budget/).
 *   You want to build a highly optimized LEMP stack (see our [LEMP Stack installation guide](/guides/install-lemp-ubuntu-debian/)) for WordPress.
 
-For modern production setups, the combination of Nginx as a reverse proxy in front of backend applications running on a [Premium VPS](/vps/premium/) protected by <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Shield DDoS protection](/shield/) represents the industry gold standard for speed, reliability, and security.
+For modern production setups, the combination of Nginx as a reverse proxy in front of backend applications running on a [Premium VPS](/vps/premium/) protected by VoxiHost [Shield DDoS protection](/shield/) represents the industry gold standard for speed, reliability, and security.

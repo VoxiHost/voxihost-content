@@ -73,7 +73,7 @@ Ten poradnik dla Java 21 jest w pełni kompatybilny z:
 
 Pełną listę bezpośrednich linków do pobrania dla każdej wersji znajdziesz w naszym [Archiwum linków do serwerów Minecraft Vanilla](/pl/guides/serwer-minecraft-linki-do-pobrania/).
 
-W **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** zalecamy minimum 6GB RAM dla wersji 1.21+, aby zapewnić płynne działanie nawet przy dużych odległościach renderowania.
+W **VoxiHost** zalecamy minimum 6GB RAM dla wersji 1.21+, aby zapewnić płynne działanie nawet przy dużych odległościach renderowania.
 
 > **Bezpieczeństwo przede wszystkim:** Uruchamianie serwera Minecraft (lub jakiejkolwiek publicznej aplikacji) jako użytkownik `root` stanowi poważne zagrożenie. Jeśli serwer zostanie skompromitowany, atakujący uzyska pełny dostęp do całego VPS. Zawsze używaj dedykowanego, ograniczonego użytkownika.
 
@@ -237,7 +237,7 @@ sudo systemctl start minecraft
 
 Teraz, gdy serwer działa, pamiętaj o:
 
-1. **Ochrona DDoS**: Wszystkie serwery <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> są objęte automatyczną ochroną [VoxiShield](/pl/shield/). Twój serwer jest już monitorowany, aby zapobiec przestojom podczas ataków.
+1. **Ochrona DDoS**: Wszystkie serwery VoxiHost są objęte automatyczną ochroną [VoxiShield](/pl/shield/). Twój serwer jest już monitorowany, aby zapobiec przestojom podczas ataków.
 2. **Otwarcie zapory**: Zezwól na ruch na porcie `25565` poleceniami: `sudo firewall-cmd --permanent --add-port=25565/tcp` a następnie `sudo firewall-cmd --reload`. Szczegóły znajdziesz w naszym [Poradniku konfiguracji Firewalld](/pl/guides/konfiguracja-firewalld-centos-rhel/).
 3. **Transfer plików**: Chcesz wgrać istniejący świat? Skorzystaj z SFTP zgodnie z opisem w naszym [Tutorialu FileZilla](/pl/guides/przesylanie-plikow-vps-sftp-filezilla/).
 4. **Utwardzenie i monitoring**: Zwiększ bezpieczeństwo VPS, [zabezpieczając SSH](/pl/guides/jak-zabezpieczyc-ssh-centos-rhel/) i [konfigurując Fail2ban](/pl/guides/konfiguracja-fail2ban-centos-rhel/). Możesz też [monitorować zasoby systemowe](/pl/guides/monitorowanie-vps-htop-df-free/) za pomocą htop.

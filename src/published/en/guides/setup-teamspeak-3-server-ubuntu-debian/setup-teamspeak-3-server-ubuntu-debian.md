@@ -197,4 +197,4 @@ To connect, open your TeamSpeak 3 Client, connect to your server's IP address, a
 
 ### Next Steps
 * If you have a firewall enabled, ensure you open the correct ports. Check out our guide on [how to configure UFW](/guides/configure-ufw-ubuntu-debian/). TeamSpeak requires ports `9987/udp` (Voice), `10011/tcp` (ServerQuery), and `30033/tcp` (File Transfer).
-* Looking for a cost-effective hosting option? Try our [Budget VPS options](/vps/budget/), or get ultimate reliability for large communities on a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Premium VPS](/vps/premium/) backed by [VoxiShield](/shield/) DDoS Protection.
+* Looking for a cost-effective hosting option? Try our [Budget VPS options](/vps/budget/), or get ultimate reliability for large communities on a VoxiHost [Premium VPS](/vps/premium/) backed by [VoxiShield](/shield/) DDoS Protection.

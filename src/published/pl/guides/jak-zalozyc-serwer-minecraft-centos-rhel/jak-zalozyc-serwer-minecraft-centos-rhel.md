@@ -37,7 +37,7 @@ contributors:
 
 > **Wybór wersji:** Ten poradnik dotyczy wyłącznie **Minecraft Java Edition**. Nie jest kompatybilny z Bedrock Edition (konsole, urządzenia mobilne ani aplikacja Windows 10 „Bedrock").
 
-Uruchomienie własnego serwera Minecraft Java Edition daje Ci pełną kontrolę nad światem i społecznością. W **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** nasze środowiska [Budget VPS](/pl/vps/budget/) oraz [Premium VPS](/pl/vps/premium/) zapewniają dedykowane zasoby niezbędne do płynnego działania serwera bez lagów na dystrybucjach klasy Enterprise Linux, takich jak AlmaLinux, Rocky Linux czy CentOS.
+Uruchomienie własnego serwera Minecraft Java Edition daje Ci pełną kontrolę nad światem i społecznością. W **VoxiHost** nasze środowiska [Budget VPS](/pl/vps/budget/) oraz [Premium VPS](/pl/vps/premium/) zapewniają dedykowane zasoby niezbędne do płynnego działania serwera bez lagów na dystrybucjach klasy Enterprise Linux, takich jak AlmaLinux, Rocky Linux czy CentOS.
 
 Jednak największą przeszkodą dla nowych administratorów nie jest wiersz poleceń Linuksa, to **Java**.
 
