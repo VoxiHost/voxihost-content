@@ -54,15 +54,15 @@ traffic** and **Attacks tracked** for the chosen range, a **Passed and dropped**
 **Range** selector with **10M**, **1H**, **1D** and **1W** periods.
 
 **Edge filters** lists dedicated Layer 1 filters for known applications and custom ports.
-**Add rule** creates an **Application** or **Custom rule** filter for TCP or UDP; enter one
+**Add rule** creates an **Application** or **Custom rule** filter for TCP or UDP. Enter one
 port per filter (1-65535), and add the same port separately for TCP and UDP. Custom rules
-accept optional tuning limits. Removing a filter does not block the port; it only drops that
+accept optional tuning limits. Removing a filter does not block the port. It only drops that
 filter's dedicated tuning. Edge filters are separate from the node firewall sections in this
 tab, and traffic dropped at the edge does not appear under **Blocked IPs**.
 
 ## Inbound rules
 
-**Inbound** traffic comes to your server; **outbound** traffic leaves it. Rules are processed
+**Inbound** traffic comes to your server, and **outbound** traffic leaves it. Rules are processed
 in priority order from top to bottom, and you can move a rule up or down. Each row has an
 enable/disable toggle, edit and delete actions, and shows live hit information.
 
@@ -83,10 +83,10 @@ A rule is one or more conditions joined by **IF / AND / OR**. Available fields a
 protocol, TCP/UDP port, TCP flags and packet size. Deep packet inspection is not available.
 You can add up to **10 conditions** per rule.
 
-The builder validates values as you enter them: protocol is `tcp`, `udp` or `icmp`; the
-TCP/UDP port is a single port from 1 to 65535; packet size is 20-65535 bytes; and an address
+The builder validates values as you enter them: protocol is `tcp`, `udp` or `icmp`. The
+TCP/UDP port is a single port from 1 to 65535, packet size is 20-65535 bytes, and an address
 is an IPv4 address or CIDR with a mask from 0 to 32. **OR** works only between conditions on
-the same field; to combine different fields, create separate rules.
+the same field. To combine different fields, create separate rules.
 
 Start with the specific traffic you need (`protocol` + `port` + `source`) and allow it,
 then make the default policy deny everything else. Rules that allow "any source" on
@@ -119,7 +119,7 @@ Every field, action and default is described in
 Outbound rules govern traffic leaving the instance:
 
 - **SMTP mail block (port 25)**: port 25 is blocked by default to prevent spam. Lifting
-  the block requires identity verification; the panel reports that unblocking needs **KYC
+  the block requires identity verification. The panel reports that unblocking needs **KYC
   identity verification**. See [Verification (KYC)](/docs/account/verification/).
 - **Restrict all outgoing**: blocks all outbound traffic. Custom outbound rules are inactive
   while this is off.
@@ -128,7 +128,7 @@ Outbound rules govern traffic leaving the instance:
   delete each rule.
 
 The exception form asks for an **Exception Name**, an optional **Description**, a **Protocol**
-(TCP, UDP, ICMP or ALL), a **Target Port** (single port 1-65535; disabled for ICMP and ALL)
+(TCP, UDP, ICMP or ALL), a **Target Port** (single port 1-65535, disabled for ICMP and ALL)
 and an optional **Destination IP / CIDR**. Leave the destination empty or enter `any` to
 allow all destinations.
 
@@ -158,7 +158,7 @@ Use the analyzer before contacting support about a blocked customer or partner.
 Global settings apply to the whole address:
 
 - **Default packet policy**: what happens to traffic that matches no rule. The default is
-  **Accept**; set **Drop** for a hardened posture.
+  **Accept**. Set **Drop** for a hardened posture.
 - **GeoIP country filter**: allow or block by country, up to 260 countries.
 - **ASN network filter**: allow or block visitors by the network that owns their address
   (their internet provider or hosting company), up to 500 networks.
@@ -166,7 +166,7 @@ Global settings apply to the whole address:
   Open Proxies, High Abuse IPs, Anonymous VPNs, Risky IPs & IoT Nodes and Security Scanners.
 - **Packet rate limiting**: a per-source-IP packet-rate ceiling, off by default. Presets are
   **Relaxed** (2000 PPS), **Standard** (1000 PPS), **Strict** (300 PPS) and **Paranoid**
-  (50 PPS); **Custom** accepts 1-10,000 PPS.
+  (50 PPS). **Custom** accepts 1-10,000 PPS.
 
 Country and ASN filters are powerful and blunt: blocking a country blocks legitimate users
 and crawlers from it. Enable them only with a clear reason and check the result in the

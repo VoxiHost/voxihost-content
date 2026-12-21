@@ -18,7 +18,7 @@ author:
 ## Zanim zaczniesz
 
 VoxiHost działa w modelu przedpłaconym. Doładowujesz kredyty na portfel, a usługi są
-opłacane z tego salda. **1 kredyt = 1,00 PLN**; panel pokazuje przybliżoną wartość
+opłacane z tego salda. **1 kredyt = 1,00 PLN**. Panel pokazuje przybliżoną wartość
 w wybranej walucie. Wdrożenie i odnowienia są pobierane z góry, a instancja zostaje
 zawieszona, gdy wygaśnie, a saldo nie pokryje odnowienia.
 
@@ -28,15 +28,15 @@ Potrzebujesz:
 - Metody płatności obsługiwanej przez Stripe albo portfela kryptowalutowego.
 - Dodatniego salda kredytów przed wdrożeniem.
 - Menedżera haseł na hasło roota oraz, jeśli chcesz łączyć się z własnego komputera, klienta
-  SSH. **SSH** to tekstowy sposób sterowania serwerem; konsola w przeglądarce działa bez
+  SSH. **SSH** to tekstowy sposób sterowania serwerem. Konsola w przeglądarce działa bez
   instalacji.
 
 ## Załóż konto
 
 1. Otwórz stronę rejestracji i podaj adres e-mail oraz datę urodzenia. Musisz mieć co
-   najmniej 16 lat; daty urodzenia nie da się później zmienić. Wybierz **Continue**.
+   najmniej 16 lat. Daty urodzenia nie da się później zmienić. Wybierz **Continue**.
 2. Ustaw hasło i potwierdź je, a następnie wybierz **Create account**. Możesz też założyć
-   konto przez Google, GitHub, Discord lub Fluxer; u tych dostawców panel poprosi
+   konto przez Google, GitHub, Discord lub Fluxer. U tych dostawców panel poprosi
    o ustawienie hasła przyciskiem **Set password** po zalogowaniu u dostawcy.
 3. Panel przejdzie do widoku **Check your inbox** i wyśle 6-cyfrowy kod. Wpisz go,
    zaakceptuj Terms of Service, Privacy Policy, SLA i Fair Usage Policy, a następnie
@@ -44,7 +44,7 @@ Potrzebujesz:
    opiekuna.
 4. Jeśli kod nie dotarł, użyj **Didn't get the code? Resend** po odczekaniu limitu. Jeśli
    podałeś zły adres, wybierz **Wrong email? Change address** i zacznij od nowa.
-5. Przejdź przez onboarding: **Tell us about you** (imię, nazwisko i numer telefonu; data
+5. Przejdź przez onboarding: **Tell us about you** (imię, nazwisko i numer telefonu. Data
    urodzenia z kroku 1 jest tylko do odczytu), **Where should we bill you?** (adres
    rozliczeniowy), **Preferences** (powiadomienia i preferowana waluta), a na końcu
    **Done**. Jeśli przerwiesz przed końcem, kolejne zalogowanie wróci do onboardingu.
@@ -63,7 +63,7 @@ Kolejne metody logowania podłączysz później w **Account → Security**.
    Płatności kryptowalutowe mają kwotę minimalną zależną od preferowanej waluty: 40 PLN,
    10 EUR lub 11 USD.
 5. Wybierz przestrzeń, którą chcesz zasilić. Przestrzeń Personal daje potwierdzenie
-   płatności, a przestrzeń Business z kompletnymi danymi prawnymi — prośbę o fakturę.
+   płatności, a przestrzeń Business z kompletnymi danymi prawnymi: prośbę o fakturę.
    Jeśli przestrzeń nie ma jeszcze danych prawnych, panel ją wyłącza i kieruje najpierw do
    **Workspaces**.
 6. Sprawdź Order Summary, wpisz kod promocyjny, jeśli go masz, zaakceptuj regulamin
@@ -72,7 +72,7 @@ Kolejne metody logowania podłączysz później w **Account → Security**.
 Po powrocie z operatora płatności baner w Billing informuje o wyniku: **Payment
 successful**, **Confirming your payment** dla płatności kartą oczekujących na weryfikację
 banku albo **Payment cancelled**. Płatności kryptowalutowe wracają z banerem sukcesu
-i pozostają oczekujące do potwierdzenia; oczekujące doładowania kryptowalutowe zostają
+i pozostają oczekujące do potwierdzenia. Oczekujące doładowania kryptowalutowe zostają
 w tabeli transakcji z akcją **Continue** lub **Pending**. Wybierz **Continue**, aby wrócić
 do płatności, gdy link jest dostępny.
 
@@ -81,11 +81,11 @@ Więcej: [Płatności i portfel](/pl/docs/billing/payments/).
 ## Wdróż pierwszy VPS
 
 1. Wybierz **Deploy New** w menu bocznym albo **+** na górnym pasku.
-2. Wybierz klasę — **Cost-optimized**, **Regular performance** lub **General purpose** —
+2. Wybierz klasę (**Cost-optimized**, **Regular performance** lub **General purpose**)
    albo skonfiguruj kształt samodzielnie. Prowadzone kroki to Start, Size, Shape, Image
    and access, Placement, Add-ons i Review.
 3. Wybierz rodzinę i wersję systemu operacyjnego. Szablony Windows wymagają klasy
-   **General purpose** i korzystają z 180-dniowej licencji ewaluacyjnej; VoxiHost nie
+   **General purpose** i korzystają z 180-dniowej licencji ewaluacyjnej. VoxiHost nie
    sprzedaje licencji Windows.
 4. Podaj **Instance name** (staje się hostname) i **Root password** albo wygeneruj hasło
    lub użyj klucza SSH, jeśli obraz obsługuje SSH.
@@ -109,7 +109,7 @@ i komunikatów błędów: [Wdrażanie VPS](/pl/docs/platform/deploy-vps/).
   lub hasłem zapasowym. Dokładne polecenie jest widoczne w zakładce Console razem
   z publicznym adresem IP.
 - **RDP**: gdy szablon obsługuje Remote Desktop, zakładka Console pokazuje adres IPv4
-  w wierszu RDP; połącz się danymi widocznymi w tej samej zakładce.
+  w wierszu RDP. Połącz się danymi widocznymi w tej samej zakładce.
 
 ## Zabezpiecz serwer
 

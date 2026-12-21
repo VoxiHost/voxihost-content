@@ -17,7 +17,7 @@ author:
 
 ## Zanim zaczniesz
 
-Wiedz, które porty są potrzebne Twojej aplikacji; reszta może pozostać zamknięta. Zdjęcie
+Wiedz, które porty są potrzebne Twojej aplikacji. Reszta może pozostać zamknięta. Zdjęcie
 blokady portu 25 wymaga weryfikacji tożsamości.
 
 ## Otwórz zakładkę Firewall
@@ -57,9 +57,9 @@ traffic** i **Attacks tracked** dla wybranego zakresu, wykres **Passed and dropp
 selektor **Range** z okresami **10M**, **1H**, **1D** i **1W**.
 
 **Edge filters** lista dedykowane filtry warstwy 1 dla znanych aplikacji i własnych portów.
-**Add rule** tworzy filtr **Application** albo **Custom rule** dla TCP lub UDP; podaj jeden
+**Add rule** tworzy filtr **Application** albo **Custom rule** dla TCP lub UDP. Podaj jeden
 port na filtr (1-65535), a ten sam port dodaj osobno dla TCP i UDP. Reguły własne przyjmują
-opcjonalne parametry dostrajania. Usunięcie filtra nie blokuje portu; usuwa tylko jego
+opcjonalne parametry dostrajania. Usunięcie filtra nie blokuje portu. Usuwa tylko jego
 dedykowane dostrojenie. Filtry brzegowe są oddzielone od sekcji firewalla węzła w tej
 zakładce, a ruch odrzucony na brzegu nie pojawia się w **Blocked IPs**.
 
@@ -87,9 +87,9 @@ Reguła to jedna lub więcej warunków połączonych **IF / AND / OR**. Dostępn
 źródłowy, protokół, port TCP/UDP, flagi TCP i rozmiar pakietu. Inspekcja zawartości pakietów
 nie jest dostępna. Możesz dodać do **10 warunków** w regule.
 
-Kreator waliduje wartości na bieżąco: protokół to `tcp`, `udp` lub `icmp`; port TCP/UDP to
-jeden port od 1 do 65535; rozmiar pakietu to 20-65535 bajtów; a adres to adres IPv4 lub CIDR
-z maską od 0 do 32. **OR** działa tylko między warunkami tego samego pola; aby połączyć różne
+Kreator waliduje wartości na bieżąco: protokół to `tcp`, `udp` lub `icmp`. Port TCP/UDP to
+jeden port od 1 do 65535, rozmiar pakietu to 20-65535 bajtów, a adres to adres IPv4 lub CIDR
+z maską od 0 do 32. **OR** działa tylko między warunkami tego samego pola. Aby połączyć różne
 pola, utwórz osobne reguły.
 
 Zacznij od konkretnego ruchu, którego potrzebujesz (`protokół` + `port` + `źródło`), i go
@@ -122,7 +122,7 @@ Każde pole, akcja i wartość domyślna są opisane w
 Reguły wychodzące dotyczą ruchu opuszczającego instancję:
 
 - **SMTP mail block (port 25)**: port 25 jest domyślnie blokowany, aby zapobiegać spamowi.
-  Usunięcie blokady wymaga weryfikacji tożsamości; panel informuje, że odblokowanie wymaga
+  Usunięcie blokady wymaga weryfikacji tożsamości. Panel informuje, że odblokowanie wymaga
   **KYC identity verification**. Zobacz [Weryfikacja (KYC)](/pl/docs/account/verification/).
 - **Restrict all outgoing**: blokuje cały ruch wychodzący. Własne reguły wychodzące są
   nieaktywne, dopóki ta opcja jest wyłączona.
@@ -131,7 +131,7 @@ Reguły wychodzące dotyczą ruchu opuszczającego instancję:
   włączać i usuwać każdą regułę.
 
 Formularz wyjątku pyta o **Exception Name**, opcjonalny **Description**, **Protocol** (TCP,
-UDP, ICMP lub ALL), **Target Port** (jeden port 1-65535; wyłączony dla ICMP i ALL) oraz
+UDP, ICMP lub ALL), **Target Port** (jeden port 1-65535, wyłączony dla ICMP i ALL) oraz
 opcjonalny **Destination IP / CIDR**. Pozostaw cel pusty lub wpisz `any`, aby zezwolić na
 wszystkie cele.
 
@@ -160,7 +160,7 @@ Użyj analizatora, zanim napiszesz do supportu o zablokowanym kliencie lub partn
 Ustawienia globalne dotyczą całego adresu:
 
 - **Default packet policy**: co dzieje się z ruchem bez dopasowanej reguły. Domyślnie jest
-  to **Accept**; do utwardzonej konfiguracji ustaw **Drop**.
+  to **Accept**. Do utwardzonej konfiguracji ustaw **Drop**.
 - **GeoIP country filter**: zezwalanie lub blokowanie według kraju, do 260 krajów.
 - **ASN network filter**: zezwalanie lub blokowanie gości według sieci, do której należy ich
   adres (ich dostawca internetu lub firma hostingowa), do 500 sieci.
@@ -168,7 +168,7 @@ Ustawienia globalne dotyczą całego adresu:
   Proxies, High Abuse IPs, Anonymous VPNs, Risky IPs & IoT Nodes i Security Scanners.
 - **Packet rate limiting**: limit pakietów na sekundę per źródłowy adres IP, domyślnie
   wyłączony. Presety to **Relaxed** (2000 PPS), **Standard** (1000 PPS), **Strict** (300 PPS)
-  i **Paranoid** (50 PPS); **Custom** przyjmuje 1-10,000 PPS.
+  i **Paranoid** (50 PPS). **Custom** przyjmuje 1-10,000 PPS.
 
 Filtry kraju i ASN są skuteczne, ale mało precyzyjne: blokada kraju odcina legalnych
 użytkowników i roboty z tego kraju. Włączaj je świadomie i sprawdzaj wynik w analizatorze

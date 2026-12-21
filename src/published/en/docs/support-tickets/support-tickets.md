@@ -17,7 +17,7 @@ author:
 ## Support hours
 
 The team is available **12:00-20:00 CET**, with best-effort support 24/7. Tickets are the
-supported channel for account, billing and technical issues; include enough detail to avoid
+supported channel for account, billing and technical issues. Include enough detail to avoid
 a round trip.
 
 Workspace roles control access: viewing the Support page needs `support.view`, opening a
@@ -39,7 +39,7 @@ ticket needs `support.create`, and replying needs `support.reply`.
 7. Enter a **Subject** (5-255 characters) and a **Message** (10-20,000 characters).
 8. Select **Submit Ticket**.
 
-The ticket gets a number in the form `VX-XXXXXX` and appears under **Active**; open it from
+The ticket gets a number in the form `VX-XXXXXX` and appears under **Active**. Open it from
 the list. You can open two tickets per five minutes. The create form has no attachment field:
 attach files when replying from the ticket page.
 
@@ -53,12 +53,12 @@ attach files when replying from the ticket page.
 | **Closed** | The ticket is finished and read-only for you | Open a new ticket, or wait for a reply from support |
 
 A closed ticket is read-only for the customer, but staff can still reply to it, which reopens
-it as **Answered**. The sidebar badge counts tickets that need your attention; tickets can
+it as **Answered**. The sidebar badge counts tickets that need your attention. Tickets can
 also be rated after closing.
 
 ## Reply and attachments
 
-Open the ticket to see the conversation timeline. Type in the reply box and select send;
+Open the ticket to see the conversation timeline. Type in the reply box and select send.
 **Enter** sends the message and **Shift+Enter** starts a new line. Replies have a 3-second
 cooldown. Use the paperclip to attach screenshots or logs.
 
@@ -71,7 +71,7 @@ Attachments are accepted on the reply page only, not in the create form. Limits:
 - Executables, scripts, HTML and SVG files are rejected.
 
 Attachments should be relevant and free of secrets. Never attach identity documents,
-passwords, API keys or full card numbers; support will ask through a secure channel if it
+passwords, API keys or full card numbers. Support will ask through a secure channel if it
 needs them.
 
 ## Response deadlines and rating
@@ -92,7 +92,7 @@ changed once submitted.
 
 ## Close a ticket and download the transcript
 
-- **Close Ticket** ends the thread; it is shown while the ticket is not **Closed**. A closed
+- **Close Ticket** ends the thread. It is shown while the ticket is not **Closed**. A closed
   ticket becomes read-only for you.
 - **Download Transcript** saves the full conversation for your records. It appears once the
   ticket is **Closed**.

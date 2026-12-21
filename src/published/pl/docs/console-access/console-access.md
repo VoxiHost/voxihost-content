@@ -16,7 +16,7 @@ author:
 
 ## Przed połączeniem
 
-- Instancja musi być `running`; panel wyłącza połączenie z konsolą, gdy jest zatrzymana
+- Instancja musi być `running`. Panel wyłącza połączenie z konsolą, gdy jest zatrzymana
   albo gdy trwa akcja zasilania.
 - Potrzebujesz danych dostępowych ustawionych przy wdrożeniu: domyślnego użytkownika
   szablonu i hasła roota albo klucza SSH zainstalowanego przy pierwszym uruchomieniu.
@@ -68,16 +68,16 @@ ssh <defaultUser>@<public-ipv4>
 Jeśli wybrany obraz nie obsługuje SSH, wiersz mówi **Not available**. Uwierzytelnij się
 hasłem z wdrożenia albo kluczem zainstalowanym przy pierwszym uruchomieniu.
 
-Wiersz **SSH keys** pokazuje **None — password only**, gdy nie ma kluczy, albo liczbę
+Wiersz **SSH keys** pokazuje **None** (password only), gdy nie ma kluczy, albo liczbę
 zainstalowanych kluczy. Wybierz go, aby otworzyć **Assigned SSH keys**. Klucze są zapisywane
-w `authorized_keys` domyślnego użytkownika przy pierwszym uruchomieniu; usunięcie klucza z
+w `authorized_keys` domyślnego użytkownika przy pierwszym uruchomieniu. Usunięcie klucza z
 konta nie usuwa go z działającej instancji.
 
 Zalecane praktyki:
 
 - Utwórz nie-rootowego użytkownika z sudo i wyłącz logowanie hasłem, gdy klucze działają.
 - Trzymaj konsolę pod ręką do potwierdzenia dostępu kluczem.
-- Zezwól na port 22 tylko z adresów, których używasz; zobacz
+- Zezwól na port 22 tylko z adresów, których używasz. Zobacz
   [Reguły zapory](/docs/security/firewall-rules/).
 - Konfigurację kluczy omawiają
   [Jak zabezpieczyć SSH na Ubuntu i Debianie](/guides/secure-ssh-ubuntu-debian/) oraz
@@ -86,7 +86,7 @@ Zalecane praktyki:
 ## Dostęp RDP
 
 Instancje Windows obsługujące Remote Desktop pokazują publiczny adres IPv4 w wierszu **RDP**
-w **Access methods** z przyciskiem kopiowania; w przeciwnym razie wiersz mówi **Not
+w **Access methods** z przyciskiem kopiowania. W przeciwnym razie wiersz mówi **Not
 available**. Zaloguj się domyślnym użytkownikiem i danymi dostępowymi z **Instance
 credentials**. Sprawdź, czy zapora Windows przepuszcza RDP, i ogranicz adresy źródłowe w
 zaporze instancji.
@@ -96,10 +96,10 @@ zaporze instancji.
 | Objaw | Co sprawdzić |
 |---|---|
 | Przycisk konsoli jest wyłączony | Potwierdź, że instancja jest `running` i nie trwa akcja zasilania |
-| Konsola wisi na **Connecting...** | Potwierdź, że instancja jest `running`; zamknij i otwórz kartę; spróbuj innej przeglądarki; jeśli trwa, użyj SSH lub otwórz zgłoszenie |
+| Konsola wisi na **Connecting...** | Potwierdź, że instancja jest `running`. Zamknij i otwórz kartę. Spróbuj innej przeglądarki. Jeśli trwa, użyj SSH lub otwórz zgłoszenie |
 | SSH odrzuca połączenie | Instancja działa, publiczny adres IP jest przypisany, port 22 jest dozwolony w zaporze |
 | Uwierzytelnianie SSH nie działa | Użyj danych z wdrożenia albo sprawdź, czy klucz SSH został zainstalowany przy pierwszym uruchomieniu |
-| RDP pokazuje **Not available** | Obraz nie obsługuje RDP; użyj konsoli lub SSH, jeśli są dostępne |
+| RDP pokazuje **Not available** | Obraz nie obsługuje RDP. Użyj konsoli lub SSH, jeśli są dostępne |
 | Konsola się łączy, ale system się nie uruchamia | Zainstaluj system ponownie z Danger zone albo przywróć snapshot |
 | Brak dostępu po zmianie zapory | Użyj konsoli albo popraw regułę w zakładce Firewall |
 

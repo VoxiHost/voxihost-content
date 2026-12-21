@@ -34,16 +34,16 @@ Poniższa tabela pokazuje, co jest zawarte w cenie i jak naliczana jest opłata 
 | Dodatkowe IPv4 | Do 5 dodatkowych na instancję (6 IPv4 łącznie z głównym) | Za adres, rozliczane za sekundę |
 | Pierwszy IPv6 | 1 na instancję | Zawarty w cenie usługi, gdy IPv6 jest obecne |
 | Dodatkowe IPv6 | Do 5 dodatkowych ponad pierwszy adres w cenie (6 IPv6 łącznie) | Za adres, rozliczane za sekundę |
-| Adres sieci prywatnej | 1 na instancję | Zawarty przy 1 Gbps; szybsze poziomy są płatne |
+| Adres sieci prywatnej | 1 na instancję | Zawarty przy 1 Gbps. Szybsze poziomy są płatne |
 
 Przy wdrożeniu selektor **Extra IPv4 addresses** oferuje 0–5 dodatkowych adresów ponad
-główny adres w cenie. Selektor **Extra IPv6 addresses** ustawiony na **0** nie dodaje IPv6;
-wybór **1–5** dodaje pierwszy adres IPv6 w cenie plus tyle dodatkowych adresów, a płatne są
+główny adres w cenie. Selektor **Extra IPv6 addresses** ustawiony na **0** nie dodaje IPv6.
+Wybór **1–5** dodaje pierwszy adres IPv6 w cenie plus tyle dodatkowych adresów, a płatne są
 wyłącznie dodatkowe.
 
 Limity workspace ograniczają też dodatkowe adresy IPv4: domyślnie **Business** pozwala na
 5 dodatkowych na instancję i 10 w całym workspace, a **Education** na 5 na instancję i 5 w
-całym workspace. Inne typy workspace mogą mieć inne limity; panel egzekwuje limity
+całym workspace. Inne typy workspace mogą mieć inne limity. Panel egzekwuje limity
 obowiązujące w bieżącym workspace.
 
 ## Dodawanie adresów
@@ -53,14 +53,14 @@ Dodatkowe adresy można dodać przy wdrożeniu albo po nim:
 1. Otwórz instancję i wybierz **Network**.
 2. Wybierz **Add an address** i wybierz **IPv4** albo **IPv6**.
 3. Sprawdź **New monthly total** oraz stawki za godzinę i za sekundę. Pierwszy adres IPv6
-   jest w cenie, gdy instancja go nie ma; z góry nic nie jest pobierane, a opłata za adres
+   jest w cenie, gdy instancja go nie ma. Z góry nic nie jest pobierane, a opłata za adres
    jest naliczana za sekundę do miesięcznego limitu.
 4. Zaznacz zgodę, jeśli dodanie jest płatne, a następnie wybierz **Add IPv4 address** albo
    **Add IPv6 address**.
 
 Adres jest przydzielony i dopisany do listy dozwolonych od razu. Cloud-init zapisuje jeden
 adres na interfejs, więc dodatkowe adresy trzeba skonfigurować w systemie operacyjnym.
-Zrestartuj działającą instancję, aby nowy adres się pojawił; w przeciwnym razie pojawi się
+Zrestartuj działającą instancję, aby nowy adres się pojawił. W przeciwnym razie pojawi się
 przy następnym uruchomieniu.
 
 ## Zwalnianie adresów
@@ -75,7 +75,7 @@ jego kafelku i potwierdź **Release IPv4 address** albo **Release IPv6 address**
 ## Ustawianie adresu głównego
 
 Zakładka **Network** oznacza główny adres znacznikiem **Primary**. Na dodatkowym adresie
-tej samej rodziny wybierz **Make primary**, aby go awansować; stary główny staje się
+tej samej rodziny wybierz **Make primary**, aby go awansować. Stary główny staje się
 dodatkowym.
 
 Główny adres to domyślny adres źródłowy ruchu wychodzącego. Zmieniaj go ostrożnie:
@@ -87,7 +87,7 @@ Główny adres to domyślny adres źródłowy ruchu wychodzącego. Zmieniaj go o
 
 ## Konfiguracja adresów w systemie
 
-Panel przypisuje adresy do instancji; system operacyjny i tak musi być skonfigurowany, aby
+Panel przypisuje adresy do instancji. System operacyjny i tak musi być skonfigurowany, aby
 korzystać z dodatkowych adresów. Zwykle oznacza to dodanie ich do interfejsu sieciowego lub
 konfiguracji usługi, a potem restart, aby interfejs został odbudowany. Jeśli nie jesteś
 pewien, kieruj się dokumentacją sieciową swojej dystrybucji i trzymaj otwartą konsolę na

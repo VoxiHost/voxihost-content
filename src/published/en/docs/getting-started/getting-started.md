@@ -17,7 +17,7 @@ author:
 ## Before you start
 
 VoxiHost is prepaid. You add Credits to your wallet and services are paid from that
-balance. **1 Credit = 1.00 PLN**; the panel shows an approximate value in your preferred
+balance. **1 Credit = 1.00 PLN**. The panel shows an approximate value in your preferred
 currency. Deployment and renewals are charged before they run, and an instance is suspended
 when it expires and the balance cannot cover the renewal.
 
@@ -27,27 +27,27 @@ You need:
 - A payment method supported by Stripe, or a crypto wallet if you prefer crypto top-ups.
 - A positive Credit balance before you deploy.
 - A password manager for the root password, and an SSH client if you want to connect from
-  your own computer. **SSH** is a text-only way to control the server; the browser console
+  your own computer. **SSH** is a text-only way to control the server. The browser console
   works without installing anything.
 
 ## Create your account
 
 1. Open the sign-up page and enter your email address and date of birth. You must be at
-   least 16 years old; the date of birth cannot be changed later. Select **Continue**.
+   least 16 years old. The date of birth cannot be changed later. Select **Continue**.
 2. Choose a password and confirm it, then select **Create account**. You can also sign up
-   with Google, GitHub, Discord or Fluxer; with those providers the panel asks you to set a
+   with Google, GitHub, Discord or Fluxer. With those providers the panel asks you to set a
    password with **Set password** after the provider sign-in.
 3. The panel switches to **Check your inbox** and emails you a 6-digit code. Enter it,
    accept the Terms of Service, Privacy Policy, SLA and Fair Usage Policy, and select
    **Verify email**. Accounts aged 16–17 also tick the parent or guardian consent box.
 4. If the code does not arrive, use **Didn't get the code? Resend** after the cooldown. If
    you typed the wrong address, select **Wrong email? Change address** and start again.
-5. Continue onboarding: **Tell us about you** (first name, last name and phone number; the
+5. Continue onboarding: **Tell us about you** (first name, last name and phone number. The
    date of birth from step 1 is read-only), **Where should we bill you?** (billing
    address), **Preferences** (notifications and preferred currency), then **Done**. If you
    leave before finishing, signing in again resumes onboarding.
 6. Some accounts must accept a required policy on first sign-in. The confirmation page
-   explains the policy; select the confirmation button shown on the page to reach the
+   explains the policy. Select the confirmation button shown on the page to reach the
    panel, or **Log Out** if you do not accept.
 
 You can link more sign-in methods later in **Account → Security**.
@@ -60,7 +60,7 @@ You can link more sign-in methods later in **Account → Security**.
 4. Choose a payment provider: **Stripe** (Cards, BLIK & Local) or **Crypto Currency**.
    Crypto has a minimum amount that depends on your preferred currency: 40 PLN, 10 EUR or
    11 USD.
-5. Choose the workspace to credit. A Personal workspace produces a payment confirmation; a
+5. Choose the workspace to credit. A Personal workspace produces a payment confirmation. A
    Business workspace with complete legal details produces an invoice request. If the
    workspace has no legal details yet, the panel disables it and points you to
    **Workspaces** first.
@@ -70,7 +70,7 @@ You can link more sign-in methods later in **Account → Security**.
 After the payment provider returns you to Billing, the banner tells you what happened:
 **Payment successful**, **Confirming your payment** for card payments awaiting bank
 verification, or **Payment cancelled**. Crypto payments return with the success banner and
-stay pending until confirmed; pending crypto top-ups remain in the transactions table with
+stay pending until confirmed. Pending crypto top-ups remain in the transactions table with
 a **Continue** or **Pending** action. Select **Continue** to reopen the payment when a link
 is available.
 
@@ -79,11 +79,11 @@ More detail: [Billing & wallet](/docs/billing/payments/).
 ## Deploy your first VPS
 
 1. Select **Deploy New** in the sidebar, or the **+** button in the top bar.
-2. Pick a class — **Cost-optimized**, **Regular performance** or **General purpose** — or
+2. Pick a class (**Cost-optimized**, **Regular performance** or **General purpose**) or
    configure the shape yourself. The guided steps are Start, Size, Shape, Image and access,
    Placement, Add-ons and Review.
 3. Choose an operating system family and version. Windows templates require the
-   **General purpose** class and use a 180-day evaluation licence; VoxiHost does not sell
+   **General purpose** class and use a 180-day evaluation licence. VoxiHost does not sell
    Windows licences.
 4. Set an **Instance name** (it becomes the hostname) and a **Root password**, or
    generate the password or use an SSH key where the image supports SSH.
@@ -107,7 +107,7 @@ detail and error messages: [Deploying a VPS](/docs/platform/deploy-vps/).
   fallback password. The exact command is shown in the Console tab together with the public
   IP.
 - **RDP**: when the template supports Remote Desktop, the Console tab shows the IPv4
-  address in the RDP row; connect with the credentials shown in the same tab.
+  address in the RDP row. Connect with the credentials shown in the same tab.
 
 ## Secure it next
 

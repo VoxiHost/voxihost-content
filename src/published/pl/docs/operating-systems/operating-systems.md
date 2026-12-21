@@ -31,10 +31,10 @@ aktywuj lub przedłuż licencję u Microsoftu albo u swojego resellera.
 
 Obrazy Windows wymagają też zarezerwowanego kształtu: klas **Guaranteed** dla CPU i RAM, co
 najmniej **2 vCPU**, **8 GiB RAM** i **100 GB dysku**. Kluczy SSH nie można instalować na
-obrazach Windows; użyj hasła roota, konsoli albo RDP.
+obrazach Windows. Użyj hasła roota, konsoli albo RDP.
 
 Jeśli planujesz długotrwałe używanie Windows, zaplanuj koszt licencji osobno. VoxiHost jest
-dostawcą infrastruktury i nie weryfikuje licencji klientów; jeśli właściciel praw zgłosi
+dostawcą infrastruktury i nie weryfikuje licencji klientów. Jeśli właściciel praw zgłosi
 naruszenie, usługa może zostać zawieszona do czasu wyjaśnienia statusu licencji.
 
 ## Reinstalacja systemu operacyjnego
@@ -50,10 +50,10 @@ Reinstalacja to destrukcyjne działanie odtworzeniowe, a nie naprawa:
 5. Potwierdź ostrzeżenie o utracie danych i wybierz **Wipe and reinstall**.
 
 Instancja przechodzi w `reinstalling`, gdy jej dysk jest zastępowany. Wszystkie pliki, bazy
-danych i konfiguracje w istniejącym systemie są usuwane; publiczny adres i rozliczanie
+danych i konfiguracje w istniejącym systemie są usuwane. Publiczny adres i rozliczanie
 zostają bez zmian. Stosowane są nowe hasło roota i wybrane klucze SSH, a po zakończeniu
 provisioningu możesz się połączyć ponownie. Reinstalacja to właściwe narzędzie, gdy chcesz
-czysty system lub inną dystrybucję; nie służy do odzyskiwania plików. Jeśli potrzebujesz
+czysty system lub inną dystrybucję. Nie służy do odzyskiwania plików. Jeśli potrzebujesz
 obecnych danych, najpierw zrób snapshot: zobacz
 [Kopie zapasowe i snapshoty](/docs/platform/client-panel/snapshots/).
 
@@ -75,11 +75,11 @@ omawia wiele z tych zadań, na przykład
 
 ## Zgodność szablonów
 
-- Ubuntu i Debian mają najszersze pokrycie poradnikami na tej stronie; AlmaLinux, Rocky
+- Ubuntu i Debian mają najszersze pokrycie poradnikami na tej stronie. AlmaLinux, Rocky
   Linux i obrazy zgodne z CentOS zapewniają przepływy zgodne z Red Hat (w stylu RHEL).
 - Wydania z długoterminowym wsparciem (LTS) i stabilne są oferowane obok starszych wersji
   dla zgodności.
-- Strefy i kształty bez przyszłej pojemności są wyłączone w formularzu wdrożenia; sama lista
+- Strefy i kształty bez przyszłej pojemności są wyłączone w formularzu wdrożenia. Sama lista
   szablonów systemów jest globalna. Obrazy wymagające większego lub Guaranteed kształtu są
   niedostępne na kształtach, które nie mogą ich uruchomić.
 

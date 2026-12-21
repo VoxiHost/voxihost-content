@@ -36,10 +36,10 @@ przechowywana najwyżej **30 dni**, a panel nie ma eksportu.
 
 Zakładka pokazuje dwie karty KPI:
 
-- **Uptime** — łączny czas działania w wybranym zakresie, z **% up over this range**
-  pokazującym procent dostępności (udział zakresu, w którym instancja działała; 0, gdy jest
+- **Uptime**: łączny czas działania w wybranym zakresie, z **% up over this range**
+  pokazującym procent dostępności (udział zakresu, w którym instancja działała, 0, gdy jest
   całkowicie zatrzymana).
-- **Disk space** — szacunek w rodzaju **~12 days left** lub **over 10 years**, oparty na
+- **Disk space**: szacunek w rodzaju **~12 days left** lub **over 10 years**, oparty na
   wzroście zajętości dysku z ostatnich 7 dni. Pokazuje myślnik, gdy szacunek jest niedostępny.
 
 Poniżej kart:
@@ -48,26 +48,26 @@ Poniżej kart:
   **Disk I/O** (odczyt i zapis).
 - **Network**: **Public network** (ruch przychodzący i wychodzący), **Public packets** (liczba
   pakietów), **Private network** i **Private packets**. Dwa wykresy prywatne pojawiają się tylko,
-  gdy instancja ma prywatny adres; mierzą ruch między Twoimi instancjami wewnątrz strefy, który
+  gdy instancja ma prywatny adres. Mierzą ruch między Twoimi instancjami wewnątrz strefy, który
   tam zostaje i nie jest naliczany.
 
-Dla zakresu live widnieją bieżące wartości i legendy; dłuższe zakresy rysują zapisane serie.
+Dla zakresu live widnieją bieżące wartości i legendy. Dłuższe zakresy rysują zapisane serie.
 Wykresy łączą luki między próbkami zamiast oznaczać je osobno, więc do oceny przestojów używaj
 procentu dostępności **Uptime**, a nie samej linii.
 
 ## Źródła danych i qemu-guest-agent
 
-Większość metryk — CPU, pamięć, sieć, Disk I/O oraz uptime/availability — VoxiHost zbiera na
+Większość metryk (CPU, pamięć, sieć, Disk I/O oraz uptime/availability) VoxiHost zbiera na
 poziomie hosta Proxmox i nie wymaga niczego instalować w instancji. **Disk space** to inny
 przypadek: zajętość i pojemność są czytane przez **qemu-guest-agent** wewnątrz instancji
 (włącznie z punktami montowania systemów plików). Utrzymuj `qemu-guest-agent` zainstalowany i
-uruchomiony w instancji, żeby mieć odczyty Disk space; bez niego seria i szacunek dysku nie są
+uruchomiony w instancji, żeby mieć odczyty Disk space. Bez niego seria i szacunek dysku nie są
 raportowane. Liczniki Disk I/O nadal pochodzą z hosta.
 
 Panel mierzy instancję, nie aplikację. Nie pokaże zużycia per proces, opóźnień żądań, czasów
 zapytań ani metryk biznesowych. Gdy instancja jest zatrzymana lub zawieszona, aktualizacje live
 są wstrzymane i zakładka pokazuje **Live metrics are paused while the instance is stopped or
-suspended.**; historia pozostaje dostępna. Instancja, która dopiero się tworzy, pokazuje
+suspended.** Historia pozostaje dostępna. Instancja, która dopiero się tworzy, pokazuje
 **Metrics begin after provisioning finishes.** Inne komunikaty to **No samples yet for this
 range.**, **Metrics are temporarily unavailable.**, **Some metrics are temporarily
 unavailable.**, **Could not load live metrics.** oraz **Could not load metrics history.**
@@ -75,8 +75,8 @@ unavailable.**, **Could not load live metrics.** oraz **Could not load metrics h
 ## Ograniczenia i dalsze kroki
 
 - W panelu nie ma alertów. Jeśli potrzebujesz powiadomień, uruchom monitoring na instancji lub
-  poza nią; [/pl/guides/](/pl/guides/) opisuje m.in. Netdata i Uptime Kuma.
-- Nie ma eksportu metryk; historia jest przechowywana przez **30 dni**, więc starsze dane zapisz
+  poza nią. [/pl/guides/](/pl/guides/) opisuje m.in. Netdata i Uptime Kuma.
+- Nie ma eksportu metryk. Historia jest przechowywana przez **30 dni**, więc starsze dane zapisz
   samodzielnie.
 - Zdarzenia sieciowe i firewall sprawdzisz w zakładce Firewall oraz w
   [Regułach firewalla](/pl/docs/security/firewall-rules/). Przy incydencie hosta otwórz

@@ -29,7 +29,7 @@ samoobsługowe oraz kopia awaryjna dostępna tylko przez support:
 Przywracanie zawsze zatrzymuje instancję i zastępuje jej bieżący dysk snapshotem. Kopie
 obejmują całą instancję, a nie pojedyncze pliki, i nie zastępują eksportów na poziomie
 aplikacji. Snapshoty i cotygodniowe kopie są dostępne na instancjach rozliczanych za
-użycie; nie wymagają osobnego planu.
+użycie. Nie wymagają osobnego planu.
 
 ## Miejsca na snapshoty i opłaty
 
@@ -41,15 +41,15 @@ oknie. Jedno miejsce mieści jeden snapshot.
 Gdy żadne miejsca nie są aktywne, sekcja **Snapshots** mówi **Snapshot slots are off** i
 oferuje **Add snapshot slots**. Przy aktywnych miejscach stopka pokazuje **N snapshot
 slots**, ile jest zajętych, oraz **Change slots**. Nie można zmniejszyć liczby miejsc poniżej
-liczby obecnie przechowywanych snapshotów; najpierw usuń snapshoty.
+liczby obecnie przechowywanych snapshotów. Najpierw usuń snapshoty.
 
 Dodawanie lub zmiana miejsc używa przepływu **Choose** / **Review**:
 
-- Okno pokazuje nową miesięczną sumę i **Charged now 0.00**; opłata jest rozliczana od tego
+- Okno pokazuje nową miesięczną sumę i **Charged now 0.00**. Opłata jest rozliczana od tego
   momentu, nie pobierana z góry.
 - Czas już wykorzystany nie jest zaliczany ani zwracany przy zmianie liczby miejsc.
 - Ustawienie miejsc na **Off** zatrzymuje rozliczanie nowych snapshotów od tego momentu.
-  Istniejące snapshoty zostają do wygaśnięcia; nowych nie można robić.
+  Istniejące snapshoty zostają do wygaśnięcia. Nowych nie można robić.
 
 ## Tworzenie snapshotu
 
@@ -92,13 +92,13 @@ wymienione w sekcji **Snapshots**.
 Gdy dodatek jest wyłączony, sekcja pokazuje **Weekly backups are off** z **Enable weekly
 backups**. Gdy jest aktywny, możesz wybrać **Change retention** albo go wyłączyć. Wyłączenie
 zatrzymuje przyszłe automatyczne kopie, ale już wykonane kopie są przechowywane do końca
-swojej retencji; miejsca na snapshoty są osobne i nie są tym dotknięte.
+swojej retencji. Miejsca na snapshoty są osobne i nie są tym dotknięte.
 
 ## Emergency recovery
 
 VoxiHost przechowuje też codzienną kopię disaster-recovery przez **2 dni**, oddzielnie od
 snapshotów i cotygodniowych kopii. Nie można jej włączyć ani przeglądać z panelu. Otwórz
-zgłoszenie do supportu opisujące, co się stało; support może z niej przywrócić, jeśli
+zgłoszenie do supportu opisujące, co się stało. Support może z niej przywrócić, jeśli
 sytuacja się kwalifikuje. Zastrzegamy prawo odrzucenia zgłoszeń, które nie są nagłymi
 przypadkami spowodowanymi czynnikami poza instancją i Twoją kontrolą.
 
@@ -106,9 +106,9 @@ przypadkami spowodowanymi czynnikami poza instancją i Twoją kontrolą.
 
 | Funkcja | Czym jest | Retencja | Jak jest udostępniana |
 |---|---|---|---|
-| **Snapshots** | Snapshot na żądanie na dysku instancji | 7 dni | Samoobsługowo; 1% ceny instancji za miejsce, rozliczane za sekundę |
-| **Weekly backups** | Cotygodniowa automatyczna kopia w infrastrukturze kopii | 4, 13 lub 26 tygodni | Samoobsługowy dodatek; 20%, 30% albo 50% ceny instancji |
-| **Emergency recovery** | Codzienna kopia disaster-recovery | 2 dni | Tylko przez support; nie można jej włączyć ani przeglądać w panelu |
+| **Snapshots** | Snapshot na żądanie na dysku instancji | 7 dni | Samoobsługowo. 1% ceny instancji za miejsce, rozliczane za sekundę |
+| **Weekly backups** | Cotygodniowa automatyczna kopia w infrastrukturze kopii | 4, 13 lub 26 tygodni | Samoobsługowy dodatek. 20%, 30% albo 50% ceny instancji |
+| **Emergency recovery** | Codzienna kopia disaster-recovery | 2 dni | Tylko przez support. Nie można jej włączyć ani przeglądać w panelu |
 
 Kopie chronią dysk instancji. Nie chronią Twojego konta VoxiHost, więc włącz 2FA i trzymaj
 osobne kopie wszystkiego, czego nie da się odtworzyć.

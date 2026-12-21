@@ -51,8 +51,8 @@ Podzakładka **Edge protection** pokazuje warstwę 1 dla wybranego adresu:
 - **Edge filters**: dedykowane filtry warstwy 1 dla znanych aplikacji i własnych portów na
   adresie. PletX uczy się filtrów z ruchu, a własne możesz dodać przyciskiem **Add rule**.
   Wybierz **Application** dla znanego profilu albo **Custom rule** dla ogólnego filtra TCP
-  lub UDP; podaj jeden port na filtr (1-65535), a ten sam port dodaj osobno dla TCP i UDP.
-  Reguły własne przyjmują opcjonalne parametry dostrajania; puste pola używają wartości
+  lub UDP. Podaj jeden port na filtr (1-65535), a ten sam port dodaj osobno dla TCP i UDP.
+  Reguły własne przyjmują opcjonalne parametry dostrajania. Puste pola używają wartości
   domyślnych brzegu.
 
 Usunięcie filtra brzegowego nie blokuje portu. Usuwa tylko jego dedykowane dostrojenie.
@@ -90,7 +90,7 @@ Zacznij od domyślnego blokowania i otwieraj tylko rzeczywiście obsługiwane po
    w monitoringu.
 3. Otwórz zgłoszenie z tymi danymi i nazwą instancji.
 4. Nie wyłączaj reguł firewalla w panice. Sprawdź **Edge protection** dla ruchu zatrzymanego
-   w warstwie 1; ruch odrzucony w warstwie 2 pojawia się w **Blocked IPs**, gdzie **Analyze
+   w warstwie 1. Ruch odrzucony w warstwie 2 pojawia się w **Blocked IPs**, gdzie **Analyze
    IP State** wyjaśnia przyczynę.
 
 ## Fałszywe alarmy
@@ -103,6 +103,6 @@ Jeśli legalni użytkownicy są blokowani:
   Wynik **Security policy audit** pokazuje, czy wpływ miał limit połączeń, GeoIP, ASN czy
   Threat Shield, i pozwala zdjąć ban limitu przyciskiem **Release now**.
 - Przejrzyj filtry GeoIP i ASN: filtr kraju lub sieci może być zbyt szeroki.
-- Przejrzyj limity; zbyt niski próg może banować normalne skoki ruchu.
+- Przejrzyj limity. Zbyt niski próg może banować normalne skoki ruchu.
 - Jeśli blokada pochodzi z brzegu sieci, a nie z Twoich reguł, otwórz zgłoszenie z adresem
   źródłowym i oknem czasu.

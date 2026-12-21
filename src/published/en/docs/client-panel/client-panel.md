@@ -26,7 +26,7 @@ The Overview page is the panel home. It answers three questions at a glance:
 
 The KPIs and the services list belong to the **active workspace**, whose name sits in the top
 bar, and at the top of the sidebar on wide screens. A personal account starts with one Personal
-workspace; a company or a school can add its own, each with a separate wallet and its own
+workspace. A company or a school can add its own, each with a separate wallet and its own
 members. The Recommendations card concerns your account rather than the workspace. See
 [Workspaces](/docs/account/workspaces/) for switching, inviting people and what each role may
 do.
@@ -61,10 +61,10 @@ The empty tile **Deploy a VPS Instance** opens the deploy form described in
 | `installing` | The operating system is being installed |
 | `running` | The instance is up and reachable |
 | `stopped` | The instance is powered off |
-| `reinstalling` | The OS is being reinstalled; all data is replaced |
-| `restoring` | A backup is being restored; the instance is stopped and data is overwritten |
-| `error` | The last operation failed; open the instance or contact support |
-| `suspended` | Billing or policy action; contact support if unexpected |
+| `reinstalling` | The OS is being reinstalled. All data is replaced |
+| `restoring` | A backup is being restored. The instance is stopped and data is overwritten |
+| `error` | The last operation failed. Open the instance or contact support |
+| `suspended` | Billing or policy action. Contact support if unexpected |
 | `deleted` | The instance is being removed |
 
 Long-lived `queue`, `installing` or `error` states usually mean a capacity or host problem.
@@ -79,11 +79,11 @@ Start, restart and stop are available on the instance header and on the list car
 - **Start** powers on a stopped instance.
 - **Restart** reboots it. A confirmation is required because the instance loses uptime.
 - **Stop** opens two options on the instance header: **Soft stop** asks the guest operating
-  system to shut down safely, and billing continues until it stops; **Hard stop** forces the
+  system to shut down safely, and billing continues until it stops. **Hard stop** forces the
   power off and may lose unsaved data. Both require confirmation.
 
 Power actions are unavailable while an operation such as `installing` or `restoring` is
-in progress. Stopping an instance stops the CPU and memory charges; its disk and billable
+in progress. Stopping an instance stops the CPU and memory charges. Its disk and billable
 addresses stay charged as described in [Metered billing](/docs/billing/hourly/).
 
 ## Instance overview
@@ -108,7 +108,7 @@ Other tabs are covered separately: [Console, SSH & RDP](/docs/platform/console-a
 ## Settings
 
 The **Settings** tab contains the **Hostname** card with one field, **Instance name**.
-Select **Save** to apply it; it also updates the hostname shown in the panel. Operating
+Select **Save** to apply it. It also updates the hostname shown in the panel. Operating
 system changes are in the Danger Zone, not here.
 
 ## Danger Zone
@@ -121,8 +121,8 @@ The **Danger Zone** contains irreversible actions:
 - **Delete instance**: select **Delete**. The instance must be stopped first, and you must
   type the instance name to confirm. Deleting stops the meter and releases the disk,
   addresses and instance slot. If your role has billing access and the unused paid period is
-  eligible, that time is credited back to the workspace; otherwise the remaining paid time
+  eligible, that time is credited back to the workspace. Otherwise the remaining paid time
   is forfeited.
 
-Deletion is permanent; take a backup first if you might need the data. If your role lacks
+Deletion is permanent. Take a backup first if you might need the data. If your role lacks
 permission to delete services, the action is locked.

@@ -22,7 +22,7 @@ network** status, and **Reachable**, which counts the other instances on this pr
 that the instance can reach.
 
 - Select an address to copy it.
-- The primary address is marked **Primary**; it is included in the service price and cannot
+- The primary address is marked **Primary**. It is included in the service price and cannot
   be released.
 - Additional addresses have **Make primary** and a **Release address** action.
 - A newly deployed instance whose address has not finished assigning can show `Pending`.
@@ -34,18 +34,18 @@ switch, and check the instance's own network configuration.
 ## Adding and releasing public addresses
 
 Additional IPv4 and IPv6 addresses are self-service. At deployment you can request extra
-addresses; after deployment, open the instance's **Network** tab and use the **Add an
+addresses. After deployment, open the instance's **Network** tab and use the **Add an
 address** tile.
 
 1. Select **Add an address** and choose **IPv4** or **IPv6**.
 2. Review the **New monthly total** and the per-hour and per-second rates. The first IPv6
-   address on an instance that has none is included; IPv4 additions and further IPv6
+   address on an instance that has none is included. IPv4 additions and further IPv6
    addresses are charged. Nothing is charged up front.
 3. Confirm the consent checkbox and select **Add IPv4 address** or **Add IPv6 address**.
 
 A new address is allocated and whitelisted immediately. Cloud-init writes one address per
 interface, so configure additional addresses inside the guest. If the instance is running,
-reboot it to bring the new address up; otherwise it comes up on the next start.
+reboot it to bring the new address up. Otherwise it comes up on the next start.
 
 To remove an additional address, choose **Release address** on its tile, review the warning,
 and confirm **Release IPv4 address** or **Release IPv6 address**:
@@ -55,16 +55,16 @@ and confirm **Release IPv4 address** or **Release IPv6 address**:
 - A running instance keeps the address on its interface until you reboot it.
 - The primary address cannot be released.
 
-Address changes can re-price the instance at the current rate card; the sheet shows the new
+Address changes can re-price the instance at the current rate card. The sheet shows the new
 monthly total before you confirm. For limits and per-address charges, see
 [IP addresses](/docs/platform/networking/ip-addressing/).
 
 ## Private networking
 
 A private network gives the instance an address on the zone's internal network, without
-exposing it publicly. Only your instances in the same zone can reach it; traffic is switched
+exposing it publicly. Only your instances in the same zone can reach it. Traffic is switched
 on the host and never leaves the datacenter. The Private network add-on itself is free, with
-**1 Gbps** included; **2.5 Gbps** and **10 Gbps** speed tiers are charged.
+**1 Gbps** included. **2.5 Gbps** and **10 Gbps** speed tiers are charged.
 
 If private networking is off (**Not enabled.**):
 
@@ -78,7 +78,7 @@ If it is on, the tab shows the private address with a copy control, the **On thi
 member list, and **Change address**, **Change speed** and **Disable private network**:
 
 - **Change address** opens **Change private address**. Select **Move private address** to
-  pick a new address ending; the network, VLAN and speed stay the same, and the change takes
+  pick a new address ending. The network, VLAN and speed stay the same, and the change takes
   effect on the next boot (reboot required).
 - **Change speed** opens **Change private network speed**, where you can move between
   **1 Gbps**, **2.5 Gbps** and **10 Gbps**. The sheet shows the new monthly total and any
@@ -91,7 +91,7 @@ guests.
 
 ## Locations and network tests
 
-Instances run in a chosen region and zone; the zone is where the hardware sits and where
+Instances run in a chosen region and zone. The zone is where the hardware sits and where
 private networks are shared. To test latency from your location, use the Looking Glass tools
 on the website. VoxiHost operates AS211011, its autonomous system number, the network
 identity used when troubleshooting routing with your ISP or a remote service.
@@ -107,6 +107,6 @@ identity used when troubleshooting routing with your ISP or a remote service.
 - **Private network not visible**: confirm both instances are in the same zone and that
   private networking is enabled on both. Reboot after enabling if the panel asked you to.
 - **Private traffic blocked**: remember the firewall and threat shield do not cover private
-  addresses; check the guest's own firewall and services.
+  addresses. Check the guest's own firewall and services.
 - **Routing oddities**: include the source and destination addresses, timestamps and
   `traceroute` output in a support ticket.

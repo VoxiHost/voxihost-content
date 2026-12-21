@@ -45,19 +45,19 @@ panel prosi o jej akceptację, zanim wrócisz do panelu:
    etykietę **Action Required**, tytuł dokumentu, tekst wersji oraz, dla dokumentu
    przestrzeni, przestrzeń, której dotyczy.
 3. Potwierdź przyciskiem potwierdzenia dokumentu. Przycisk zwykle ma napis
-   **Confirm and Continue**; dokument może ustawić własną etykietę, np. **Accept and
+   **Confirm and Continue**. Dokument może ustawić własną etykietę, np. **Accept and
    Continue**. Pod przyciskiem jest opcja **Do not wish to accept? Log Out**.
-4. Pokazuje się następny oczekujący dokument, jeśli jest; w przeciwnym razie panel się
+4. Pokazuje się następny oczekujący dokument, jeśli jest. W przeciwnym razie panel się
    otwiera i działa jak zwykle.
 
-Oczekująca akceptacja nie zawiesza usługi i nie wstrzymuje odnowienia; blokuje
+Oczekująca akceptacja nie zawiesza usługi i nie wstrzymuje odnowienia. Blokuje
 tylko panel. Gdy dokument oczekuje, każda strona panelu przekierowuje na stronę
 potwierdzenia, a narzędzia połączone przez API otrzymują HTTP 403 z komunikatem
 `Pending acceptance required.` do czasu zapisania akceptacji. Wylogowanie jest
 wyłączone z blokady, więc możesz odmówić, wylogowując się.
 
-Akceptacja jest idempotentna. Ponowne wysłanie tego samego potwierdzenia — podwójny
-klik, odświeżenie albo nieaktualna strona — niczego nie zapisuje drugi raz i zwraca
+Akceptacja jest idempotentna. Ponowne wysłanie tego samego potwierdzenia (podwójny
+klik, odświeżenie albo nieaktualna strona) niczego nie zapisuje drugi raz i zwraca
 `Already accepted or not required.`
 
 ## Co zapisuje akceptacja

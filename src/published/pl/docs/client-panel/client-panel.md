@@ -27,7 +27,7 @@ Strona Overview to strona główna panelu. Odpowiada na trzy pytania:
 
 Karty KPI i lista usług należą do **aktywnej przestrzeni**, której nazwa jest na górnym pasku,
 a na szerokich ekranach na górze paska bocznego. Konto prywatne zaczyna od jednej przestrzeni
-Personal; firma lub szkoła może dodać własną, każda z osobnym portfelem i własnymi członkami.
+Personal. Firma lub szkoła może dodać własną, każda z osobnym portfelem i własnymi członkami.
 Karta Recommendations dotyczy całego konta. Przełączanie, zapraszanie osób i zakres uprawnień
 opisuje strona [Przestrzenie robocze](/pl/docs/account/workspaces/).
 
@@ -61,16 +61,16 @@ Kafelek **Deploy a VPS Instance** otwiera formularz wdrożenia opisany w
 | `installing` | Trwa instalacja systemu operacyjnego |
 | `running` | Instancja działa i jest osiągalna |
 | `stopped` | Instancja jest wyłączona |
-| `reinstalling` | Trwa reinstalacja systemu; wszystkie dane są zastępowane |
-| `restoring` | Trwa przywracanie kopii; instancja jest zatrzymana, dane nadpisywane |
-| `error` | Ostatnia operacja nie powiodła się; otwórz instancję lub zgłoś problem |
-| `suspended` | Zawieszenie rozliczeniowe lub regulaminowe; przy niespodziewanym stanie napisz do supportu |
+| `reinstalling` | Trwa reinstalacja systemu. Wszystkie dane są zastępowane |
+| `restoring` | Trwa przywracanie kopii. Instancja jest zatrzymana, dane nadpisywane |
+| `error` | Ostatnia operacja nie powiodła się. Otwórz instancję lub zgłoś problem |
+| `suspended` | Zawieszenie rozliczeniowe lub regulaminowe. Przy niespodziewanym stanie napisz do supportu |
 | `deleted` | Instancja jest usuwana |
 
 Długotrwałe stany `queue`, `installing` lub `error` zwykle oznaczają problem z pojemnością
 albo hostem. Przy `error` otwórz instancję i zanotuj treść statusu oraz strefę. Przy
 `suspended` sprawdź najpierw
-[zasady przedpłaty i zawieszenia](/pl/docs/billing/payments/); jeśli doładowanie zostało już
+[zasady przedpłaty i zawieszenia](/pl/docs/billing/payments/). Jeśli doładowanie zostało już
 opłacone, otwórz zgłoszenie z nazwą instancji i czasem zatrzymania.
 
 ## Sterowanie zasilaniem
@@ -80,11 +80,11 @@ opłacone, otwórz zgłoszenie z nazwą instancji i czasem zatrzymania.
 - **Start** uruchamia zatrzymaną instancję.
 - **Restart** restartuje system. Wymaga potwierdzenia, bo instancja zostanie na chwilę wyłączona.
 - **Stop** w nagłówku instancji otwiera dwie opcje: **Soft stop** prosi system gościa
-  o bezpieczne wyłączenie, a rozliczenie trwa do zatrzymania; **Hard stop** wymusza
+  o bezpieczne wyłączenie, a rozliczenie trwa do zatrzymania. **Hard stop** wymusza
   wyłączenie zasilania i może utracić niezapisane dane. Obie wymagają potwierdzenia.
 
 Akcje zasilania są niedostępne, gdy trwa operacja, np. `installing` lub `restoring`.
-Zatrzymanie instancji wstrzymuje opłaty za CPU i pamięć; dysk i płatne adresy są nadal
+Zatrzymanie instancji wstrzymuje opłaty za CPU i pamięć. Dysk i płatne adresy są nadal
 naliczane zgodnie z zasadami opisanymi w [Rozliczeniu za użycie](/pl/docs/billing/hourly/).
 
 ## Przegląd instancji
@@ -111,7 +111,7 @@ Pozostałe zakładki opisują osobne strony:
 ## Ustawienia
 
 Zakładka **Settings** zawiera kartę **Hostname** z jednym polem, **Instance name**.
-Wybierz **Save**, aby zapisać; aktualizuje to też hostname widoczny w panelu. Zmiana
+Wybierz **Save**, aby zapisać. Aktualizuje to też hostname widoczny w panelu. Zmiana
 systemu operacyjnego jest w strefie ryzyka, nie tutaj.
 
 ## Strefa ryzyka
@@ -124,8 +124,8 @@ systemu operacyjnego jest w strefie ryzyka, nie tutaj.
 - **Delete instance**: wybierz **Delete**. Instancja musi być najpierw zatrzymana, a do
   potwierdzenia trzeba wpisać jej nazwę. Usunięcie zatrzymuje licznik i zwalnia dysk,
   adresy oraz miejsce na instancję. Jeśli Twoja rola ma dostęp do rozliczeń, a niewykorzystany
-  okres jest uprawniony, ten czas wraca na saldo przestrzeni; w przeciwnym razie pozostały
+  okres jest uprawniony, ten czas wraca na saldo przestrzeni. W przeciwnym razie pozostały
   opłacony czas przepada.
 
-Usunięcie jest trwałe; jeśli dane mogą być potrzebne, najpierw zrób kopię. Gdy Twoja rola nie
+Usunięcie jest trwałe. Jeśli dane mogą być potrzebne, najpierw zrób kopię. Gdy Twoja rola nie
 ma uprawnienia do usuwania usług, akcja jest zablokowana.
