@@ -3,7 +3,7 @@ image: /assets/images/blog/en/hourly-vps-launch/og-image.png
 title: 'Now Live: Hourly VPS Hosting - The Ultimate Flexibility for Your Projects'
 description: We are launching our new Hourly VPS offer! Discover how hourly billing, rates starting at €0.01/hr, and the special DEPLOYMENT promo code will revolutionize your workflow.
 date: '2026-04-10'
-updated: '2026-06-02'
+updated: '2026-12-21'
 translationKey: hourly-vps-hosting-launch
 locale: en
 category: Updates
@@ -32,6 +32,8 @@ author:
 contributors:
   - danielmarszalkowski
 ---
+
+> **This post is outdated.** It announced the Hourly VPS launch and a monthly/hourly billing toggle, neither of which is part of the current dashboard. Every VoxiHost VPS is now metered: billed per second against a monthly cap. See [Metered billing](/docs/billing/hourly/) for the current model.
 
 At **VoxiHost**, we strive to make your infrastructure as dynamic as your ideas. Today, we are taking a massive leap forward by introducing one of our most requested features: **Hourly VPS Hosting**.
 
