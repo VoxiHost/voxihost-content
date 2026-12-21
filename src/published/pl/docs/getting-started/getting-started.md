@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/getting-started/og-image.png
 title: Pierwsze kroki
-description: Załóż konto w VoxiHost, doładuj kredyty, wdróż pierwszą usługę i połącz się przez SSH lub konsolę.
+description: Załóż konto w VoxiHost, doładuj kredyty, wdróż pierwszy VPS i połącz się przez SSH lub konsolę.
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: getting-started
@@ -78,7 +78,7 @@ do płatności, gdy link jest dostępny.
 
 Więcej: [Płatności i portfel](/pl/docs/billing/payments/).
 
-## Wdróż pierwszą usługę
+## Wdróż pierwszy VPS
 
 1. Wybierz **Deploy New** w menu bocznym albo **+** na górnym pasku.
 2. Wybierz klasę — **Cost-optimized**, **Regular performance** lub **General purpose** —

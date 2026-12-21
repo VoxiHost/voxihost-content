@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/getting-started/og-image.png
 title: Getting started
-description: Create your VoxiHost account, add Credits, deploy your first service and connect to it over SSH or the console.
+description: Create your VoxiHost account, add Credits, deploy your first VPS and connect to it over SSH or the console.
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: getting-started
@@ -76,7 +76,7 @@ is available.
 
 More detail: [Billing & wallet](/docs/billing/payments/).
 
-## Deploy your first service
+## Deploy your first VPS
 
 1. Select **Deploy New** in the sidebar, or the **+** button in the top bar.
 2. Pick a class — **Cost-optimized**, **Regular performance** or **General purpose** — or

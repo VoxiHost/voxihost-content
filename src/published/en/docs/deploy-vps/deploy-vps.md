@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/deploy-vps/og-image.png
 title: Deploying a VPS
-description: "Every VPS deploy option explained - region and zone, tier, billing cycle, operating system, add-ons and errors."
+description: "Every VPS deploy option explained - region and zone, shape and classes, operating system, access, add-ons and errors."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: deploy-vps

@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/hourly-billing/og-image.png
 title: Hourly billing
-description: "How prepaid hourly VPS instances accrue charges, renew, suspend and get destroyed, and what hourly instances cannot do."
+description: "How metered (hourly) VPS instances are billed per second against a monthly cap, what happens when Credits run out, and which add-ons hourly instances support."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: hourly-billing

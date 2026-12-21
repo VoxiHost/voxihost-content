@@ -62,9 +62,9 @@ Traffic stopped at Layer 1 does not appear under **Blocked IPs**. If a legitimat
 is dropped at the edge, the cause is an edge filter or the edge's own protection, not your
 Layer 2 rules.
 
-## Protection on every service
+## Protection on every VPS
 
-VoxiShield is included with every service: there is no separate DDoS protection tier to
+VoxiShield is included with every VPS: there is no separate DDoS protection tier to
 buy, and every resource class gets the same two layers and the same firewall controls.
 Traffic capacity and any optional upgrades are listed on the VoxiShield product page. If you
 expect a very large attack, confirm the volume with support before deploying.

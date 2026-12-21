@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/ip-addressing/og-image.png
 title: Adresy IP
-description: "IPv4 i IPv6 w VoxiHost: limity dodatkowych adresów, opłaty, ustawianie adresu głównego i kiedy kontaktować się z supportem."
+description: "IPv4 i IPv6 w VoxiHost: wliczone adresy, limity i opłaty za dodatkowe adresy, ustawianie adresu głównego i zwalnianie adresu."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: ip-addressing

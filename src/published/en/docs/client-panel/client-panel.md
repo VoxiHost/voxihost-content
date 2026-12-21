@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/client-panel/og-image.png
-title: Managing your instances
-description: "Find your instances, read their statuses, use power controls and work with the Overview, Settings and Danger Zone tabs."
+title: Managing your VPS instances
+description: "Find your VPS instances, read their statuses, use power controls and work with the Overview, Settings and Danger Zone tabs."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: client-panel

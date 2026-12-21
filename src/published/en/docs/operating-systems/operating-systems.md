@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/operating-systems/og-image.png
 title: Operating systems
-description: "Available OS templates, paid licences, reinstalling an instance and what running an unmanaged VPS actually means."
+description: "Available OS templates, the Windows 180-day evaluation, reinstalling an instance and what running an unmanaged VPS actually means."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: operating-systems

@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/hourly-billing/og-image.png
 title: Rozliczenie godzinowe
-description: "Jak przedpłacone instancje godzinowe naliczają opłaty, odnawiają się, zawieszają i są usuwane oraz czego nie obsługują."
+description: "Jak instancje godzinowe VPS są rozliczane za sekundę z miesięcznym limitem, co się dzieje, gdy skończą się kredyty, i jakie dodatki obsługują."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: hourly-billing

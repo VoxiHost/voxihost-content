@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/networking/og-image.png
 title: Networking
-description: "Public and private networking on a VPS: primary IPv4, private network enablement, speed changes and hourly limits."
+description: "Public and private networking on a VPS: primary IPv4 and included IPv6, private network enablement and speed changes."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: networking

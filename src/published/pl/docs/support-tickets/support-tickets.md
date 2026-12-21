@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/support-tickets/og-image.png
 title: Zgłoszenia do supportu
-description: "Kontakt z supportem VoxiHost: utwórz zgłoszenie, wybierz dział i priorytet, odpowiadaj z załącznikami i śledź status."
+description: "Kontakt z supportem VoxiHost: utwórz zgłoszenie, wybierz temat i priorytet, odpowiadaj z załącznikami i śledź status."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: support-tickets

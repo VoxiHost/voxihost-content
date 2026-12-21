@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/ip-addressing/og-image.png
 title: IP addresses
-description: "IPv4 and IPv6 on VoxiHost: extra address limits, charges, making an address primary and when to contact support."
+description: "IPv4 and IPv6 on VoxiHost: included addresses, extra address limits and charges, making an address primary and releasing an address."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: ip-addressing

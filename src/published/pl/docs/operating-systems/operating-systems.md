@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/operating-systems/og-image.png
 title: Systemy operacyjne
-description: "Dostępne szablony systemów, licencje Windows, reinstalacja instancji i co oznacza niezarządzany VPS."
+description: "Dostępne szablony systemów, 180-dniowa ewaluacja Windows, reinstalacja instancji i co oznacza niezarządzany VPS."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: operating-systems

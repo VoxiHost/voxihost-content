@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/client-panel/og-image.png
-title: Zarządzanie instancjami
-description: "Znajdź swoje instancje, odczytaj statusy, używaj sterowania zasilaniem i pracuj z zakładkami Overview, Settings i Danger Zone."
+title: Zarządzanie instancjami VPS
+description: "Znajdź swoje instancje VPS, odczytaj statusy, używaj sterowania zasilaniem i pracuj z zakładkami Overview, Settings i Danger Zone."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: client-panel

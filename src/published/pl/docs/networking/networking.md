@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/pl/networking/og-image.png
 title: Sieć
-description: "Sieć publiczna i prywatna VPS: główny adres IPv4, włączanie sieci prywatnej, zmiana prędkości i ograniczenia."
+description: "Sieć publiczna i prywatna VPS: główny adres IPv4 i wliczony IPv6, włączanie sieci prywatnej i zmiana prędkości."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: networking

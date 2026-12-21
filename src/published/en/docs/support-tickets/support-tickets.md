@@ -1,7 +1,7 @@
 ---
 image: /assets/images/docs/en/support-tickets/og-image.png
 title: Support tickets
-description: "Contact VoxiHost support: create a ticket, choose department and priority, reply with attachments, and follow its status."
+description: "Contact VoxiHost support: create a ticket, choose a topic and priority, reply with attachments, and follow its status."
 date: '2026-10-27'
 updated: '2026-12-21'
 translationKey: support-tickets

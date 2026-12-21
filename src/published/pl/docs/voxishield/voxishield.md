@@ -62,9 +62,9 @@ Ruch zatrzymany w warstwie 1 nie pojawia się w **Blocked IPs**. Jeśli legalny 
 odrzucony na brzegu, przyczyną jest filtr brzegowy albo sama ochrona brzegu, a nie reguły
 warstwy 2.
 
-## Ochrona w każdej usłudze
+## Ochrona na każdym VPS
 
-VoxiShield jest częścią każdej usługi: nie ma osobnego planu ochrony DDoS do dokupienia,
+VoxiShield jest częścią każdego VPS: nie ma osobnego planu ochrony DDoS do dokupienia,
 a każda klasa zasobów otrzymuje te same dwie warstwy i te same mechanizmy firewalla.
 Przepustowość i ewentualne rozszerzenia opisuje strona produktu VoxiShield. Jeśli
 spodziewasz się bardzo dużego ataku, potwierdź wolumen z supportem przed wdrożeniem.
