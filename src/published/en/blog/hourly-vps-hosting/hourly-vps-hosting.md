@@ -33,7 +33,7 @@ contributors:
   - danielmarszalkowski
 ---
 
-At **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, we strive to make your infrastructure as dynamic as your ideas. Today, we are taking a massive leap forward by introducing one of our most requested features: **Hourly VPS Hosting**.
+At **VoxiHost**, we strive to make your infrastructure as dynamic as your ideas. Today, we are taking a massive leap forward by introducing one of our most requested features: **Hourly VPS Hosting**.
 
 Whether you need a server for 3 hours of testing or want to run short-term scripts without committing to a monthly subscription, the new Hourly offer is built for you.
 

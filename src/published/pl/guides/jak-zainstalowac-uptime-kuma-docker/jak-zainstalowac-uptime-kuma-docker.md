@@ -165,4 +165,4 @@ Teraz przy tworzeniu lub edycji jakiegokolwiek monitora (Krok 3) po prawej stron
 
 Uruchomienie własnego systemu monitorowania to zaledwie kilkanaście minut pracy. Dzięki Uptime Kumie zachowujesz pełną prywatność logów i nie ponosisz opłat abonamentowych za usługi premium (jak krótkie, 1-minutowe interwały sprawdzania, które w rozwiązaniach SaaS bywają bardzo drogie).
 
-Uptime Kuma zainstalowana na stabilnym serwerze [Budget VPS](/pl/vps/budget/) od <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> to gwarancja, że będziesz wiedział o awarii swoich głównych projektów zanim zauważą ją Twoi klienci lub gracze!
+Uptime Kuma zainstalowana na stabilnym serwerze [Budget VPS](/pl/vps/budget/) od VoxiHost to gwarancja, że będziesz wiedział o awarii swoich głównych projektów zanim zauważą ją Twoi klienci lub gracze!

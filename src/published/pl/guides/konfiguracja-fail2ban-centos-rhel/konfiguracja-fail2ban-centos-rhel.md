@@ -68,7 +68,7 @@ fail2ban monitoruje logi autoryzacji i automatycznie banuje adresy IP które gro
 
 Dla serwerów działających na AlmaLinux, CentOS Stream, Rocky Linux lub Fedorze, konfiguracja jest prawie identyczna z dowolnym innym systemem Linux. Jedna znacząca różnica to backend zapory: te dystrybucje używają `firewalld`, i fail2ban musi o tym wiedzieć tak aby wstawiaj bany przez `firewalld` zamiast próbować surowe polecenia `iptables` które mogą być w konflikcie.
 
-Podczas gdy dostawcy premium jak **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** preinstalują fail2ban na swoich szablonach z działającą konfiguracją bazową, większość domyślnych obrazów Linuksa tego nie robi. Ten przewodnik przeprowadzi przez instalację i dostrojenie go do twoich specyficznych potrzeb.
+Podczas gdy dostawcy premium jak **VoxiHost** preinstalują fail2ban na swoich szablonach z działającą konfiguracją bazową, większość domyślnych obrazów Linuksa tego nie robi. Ten przewodnik przeprowadzi przez instalację i dostrojenie go do twoich specyficznych potrzeb.
 
 ## Instalowanie fail2ban
 

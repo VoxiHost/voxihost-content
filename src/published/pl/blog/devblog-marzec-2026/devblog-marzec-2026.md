@@ -23,7 +23,7 @@ contributors:
   - danielmarszalkowski
 ---
 
-Marzec był niesamowicie produktywnym miesiącem w **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**. Słuchaliśmy Waszych opinii i ciężko pracowaliśmy nad funkcjami, które sprawią, że zarządzanie Twoją infrastrukturą w chmurze będzie szybsze, bezpieczniejsze i bardziej elastyczne.
+Marzec był niesamowicie produktywnym miesiącem w **VoxiHost**. Słuchaliśmy Waszych opinii i ciężko pracowaliśmy nad funkcjami, które sprawią, że zarządzanie Twoją infrastrukturą w chmurze będzie szybsze, bezpieczniejsze i bardziej elastyczne.
 
 Od niskopoziomowego dostępu do serwera po ogromne rozszerzenie listy wspieranych systemów operacyjnych - oto wszystko, co wdrożyliśmy w ciągu ostatnich kilku tygodni.
 
@@ -57,7 +57,7 @@ Bezpieczeństwo i wygoda nie muszą się wykluczać. Aby ułatwić Ci życie, wd
 
 {% image "/assets/images/blog/pl/devblog-marzec-2026/google-select.png", "Panel logowania VoxiHost prezentujący nową funkcję 'Zaloguj z Google'", "(max-width: 768px) 100vw, 800px" %}
 
-Możesz teraz powiązać swoje konto Google z <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> i logować się jednym kliknięciem. To nie tylko przyspiesza dostęp do panelu, ale pozwala również wykorzystać zaawansowane uwierzytelnianie wieloskładnikowe (MFA) od Google, aby jeszcze lepiej chronić Twoje usługi hostingowe.
+Możesz teraz powiązać swoje konto Google z VoxiHost i logować się jednym kliknięciem. To nie tylko przyspiesza dostęp do panelu, ale pozwala również wykorzystać zaawansowane uwierzytelnianie wieloskładnikowe (MFA) od Google, aby jeszcze lepiej chronić Twoje usługi hostingowe.
 
 ## 4. Zweryfikowane opinie przez Trustpilot
 
@@ -77,7 +77,7 @@ Poza dużymi nowościami, wprowadziliśmy dziesiątki mniejszych usprawnień:
 ## Co dalej?
 Marzec był wielkim krokiem naprzód, ale nie zwalniamy tempa. Pracujemy już nad kolejnymi ulepszeniami sieciowymi oraz nowymi zautomatyzowanymi narzędziami w Twoim panelu.
 
-Bądźcie czujni, i jak zawsze - dziękujemy za wybranie **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**!
+Bądźcie czujni, i jak zawsze - dziękujemy za wybranie **VoxiHost**!
 
 
 **Gotowy przetestować nową konsolę VNC?** Zaloguj się do swojego **[Panelu](https://dashboard.voxihost.pl)** i sprawdź swoje aktywne usługi już dzisiaj!

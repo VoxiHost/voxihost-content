@@ -67,7 +67,7 @@ Jeśli wdrożyłeś świeży serwer VPS i nie jesteś pewien co robić najpierw,
 
 Ubuntu i Debian dostarczają solidne domyślne ustawienia, ale "solidne" nie znaczy "bezpieczne na zawsze". Pakiety dostają CVE co tydzień. Jądro jest łatkowane. OpenSSH, OpenSSL, curl, wszystkie z nich miały poważne luki w zabezpieczeniach przez lata które były już naprawione w aktualizacji której większość ludzi nie chciała się zastosować. Więc naprawmy to.
 
-Zanim zaczniemy: jeśli wdrażasz świeży serwer z premium dostawcą jak **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, system automatycznie uruchamia pełną aktualizację pakietów natychmiast po wdrożeniu przy pierwszym uruchomieniu. Ale gdy twój serwer działa przez jakiś czas, nadal będziesz musiał wiedzieć jak sam go utrzymywać.
+Zanim zaczniemy: jeśli wdrażasz świeży serwer z premium dostawcą jak **VoxiHost**, system automatycznie uruchamia pełną aktualizację pakietów natychmiast po wdrożeniu przy pierwszym uruchomieniu. Ale gdy twój serwer działa przez jakiś czas, nadal będziesz musiał wiedzieć jak sam go utrzymywać.
 
 ## Odświeżenie indeksu pakietów
 

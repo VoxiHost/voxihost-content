@@ -91,12 +91,11 @@ To keep Markdown clean, the engine styles links dynamically based on their desti
 *   **Shield/DDoS Links** (target contains `/shield/`): Styled in **Emerald Green** (`text-emerald-300`).
     *   *Example:* `[Shield protection](/shield/)` or `[ochronę DDoS Shield](/pl/shield/)`
 
-### 🏷️ Brand Logo Wrapping
-Always format the brand name as follows in headings and paragraphs to render the correct design tokens:
-```html
-<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>
-```
-*Note: Do not wrap the brand name when it appears in code blocks, systemd files, metadata fields, or image alt tags.*
+### 🏷️ Brand Name
+Write the brand name as plain text: `VoxiHost`. The site renders every visible `VoxiHost` in the
+two-tone wordmark (`Voxi` white, `Host` amber) during the build, so no HTML is needed — and
+do not wrap it in `<span>` tags. Keep it plain everywhere, including code blocks, systemd files,
+metadata fields and image alt tags.
 
 ### 🔍 Image Zooming (Lightbox)
 Any image inserted outside lists or figures automatically gains hover effects (`cursor-zoom-in`). Clicking it opens a beautiful, glassmorphic modal displaying the image in full screen.
@@ -171,16 +170,16 @@ author:
 
 ---
 
-### 3. Unformatted brand name in body text
+### 3. Brand name wrapped in HTML spans
 
-❌ **Wrong** - VoxiHost will render as plain text with no brand styling:
-```markdown
-Thank you for choosing VoxiHost!
-```
-
-✅ **Correct** - wrap with HTML spans (outside of code blocks and alt text only):
+❌ **Wrong** - the site styles the brand itself; spans are not needed and will be stripped:
 ```html
 Thank you for choosing <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>!
+```
+
+✅ **Correct** - plain text; every visible `VoxiHost` renders as the two-tone wordmark:
+```markdown
+Thank you for choosing VoxiHost!
 ```
 
 ---

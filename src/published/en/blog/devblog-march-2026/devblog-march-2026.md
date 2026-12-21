@@ -23,7 +23,7 @@ contributors:
   - danielmarszalkowski
 ---
 
-March has been an incredibly productive month at **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**. We’ve been listening to your feedback and working hard to bring features that make managing your cloud infrastructure faster, more secure, and more flexible. 
+March has been an incredibly productive month at **VoxiHost**. We’ve been listening to your feedback and working hard to bring features that make managing your cloud infrastructure faster, more secure, and more flexible. 
 
 From low-level server access to a massive expansion of our supported operating systems, here is everything we’ve rolled out over the past few weeks.
 
@@ -57,7 +57,7 @@ Security and convenience shouldn't be a trade-off. To make your life easier, we 
 
 {% image "/assets/images/blog/en/devblog-march-2026/google-select.png", "VoxiHost login page showcasing the new 'Sign in with Google' feature for faster dashboard access", "(max-width: 768px) 100vw, 800px" %}
 
-You can now link your Google account to <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> and log in with a single click. This not only speeds up your workflow but also allows you to leverage Google’s advanced multi-factor authentication (MFA) to protect your hosting account.
+You can now link your Google account to VoxiHost and log in with a single click. This not only speeds up your workflow but also allows you to leverage Google’s advanced multi-factor authentication (MFA) to protect your hosting account.
 
 ## 4. Verified Reviews via Trustpilot
 
@@ -77,7 +77,7 @@ Beyond the big features, we’ve made dozens of small improvements:
 ## What's Next?
 March was huge, but we aren't stopping there. We are already working on several networking upgrades and more automated tools for your dashboard.
 
-Stay tuned for more updates, and as always, thank you for choosing **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**!
+Stay tuned for more updates, and as always, thank you for choosing **VoxiHost**!
 
 
 **Ready to try the new VNC console?** Log in to your **[Dashboard](https://dashboard.voxihost.pl)** and check out your active instances today!

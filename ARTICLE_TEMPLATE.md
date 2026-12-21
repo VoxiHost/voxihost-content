@@ -110,8 +110,7 @@ contributors:
      - Use {% image %} shortcodes for ALL images (see FORMATTING.md)
      - Use standard Markdown links for internal pages - they get auto-colored:
          /premium-vps/ → amber   |   /budget-vps/ → sky blue   |   /shield/ → emerald
-     - Wrap the brand name in HTML spans (NOT in code blocks or alt text):
-         <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>
+     - Write the brand name as plain VoxiHost (no HTML spans; the site renders the wordmark)
      - Use > blockquotes for tips and warnings
      ════════════════════════════════════════════════════════════════════════ -->
 

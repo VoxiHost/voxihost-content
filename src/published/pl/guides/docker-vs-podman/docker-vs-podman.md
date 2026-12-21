@@ -36,7 +36,7 @@ Konteneryzacja całkowicie odmieniła sposób, w jaki programiści budują, dost
 
 Jeśli konfigurujesz nowy wirtualny serwer prywatny, możesz się zastanawiać: czy powinieneś trzymać się sprawdzonego standardu, jakim jest Docker, czy też nadszedł czas na przejście na zorientowanego na bezpieczeństwo Podmana?
 
-W tym poradniku szczegółowo omówimy różnice strukturalne, aspekty bezpieczeństwa (kontenery bez roota), kompatybilność z narzędziem Docker Compose i pomożemy Ci wybrać odpowiednie rozwiązanie dla Twojego serwera w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+W tym poradniku szczegółowo omówimy różnice strukturalne, aspekty bezpieczeństwa (kontenery bez roota), kompatybilność z narzędziem Docker Compose i pomożemy Ci wybrać odpowiednie rozwiązanie dla Twojego serwera w VoxiHost.
 
 ---
 
@@ -162,4 +162,4 @@ Aby wyjść poza teoretyczne porównania, przeprowadziliśmy serię testów wyda
 *   Uruchamiasz pojedyncze aplikacje webowe lub bazy danych na wydajnym serwerze [Premium VPS](/pl/vps/premium/).
 *   Chcesz w pełni zintegrować kontenery z systemd w celu automatycznego uruchamiania i wygodnego logowania procesów.
 
-Oba te rozwiązania działają sprawnie na maszynach typu [Budget VPS](/pl/vps/budget/) oraz [Premium VPS](/pl/vps/premium/) w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+Oba te rozwiązania działają sprawnie na maszynach typu [Budget VPS](/pl/vps/budget/) oraz [Premium VPS](/pl/vps/premium/) w VoxiHost.

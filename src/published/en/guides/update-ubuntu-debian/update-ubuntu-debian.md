@@ -67,7 +67,7 @@ If you've spun up a fresh VPS and aren't sure what to do first, update it. Sound
 
 Ubuntu and Debian ship solid defaults, but "solid" doesn't mean "secure forever". Packages get CVEs every week. The kernel gets patched. OpenSSH, OpenSSL, curl, all of them have had serious vulnerabilities over the years that were already fixed in an update most people hadn't bothered to apply. So let's fix that.
 
-Before we start: if you are deploying a fresh server with a premium provider like **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
+Before we start: if you are deploying a fresh server with a premium provider like **VoxiHost**, the system automatically runs a full package update immediately after deployment on first boot. But as your server runs over time, you will still need to know how to maintain it yourself.
 
 ## Refresh the package index
 

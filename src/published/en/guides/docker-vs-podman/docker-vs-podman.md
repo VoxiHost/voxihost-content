@@ -36,7 +36,7 @@ Containerization has completely changed how developers build, ship, and run soft
 
 If you are setting up a new virtual private server, you might wonder: should you stick with the industry-standard Docker, or is it time to switch to the security-focused Podman?
 
-In this guide, we will break down the structural differences, security configurations (rootless containers), Docker Compose compatibility, and help you select the ideal engine for your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server.
+In this guide, we will break down the structural differences, security configurations (rootless containers), Docker Compose compatibility, and help you select the ideal engine for your VoxiHost server.
 
 ---
 
@@ -164,4 +164,4 @@ To move beyond theoretical differences, we ran a series of performance benchmark
 *   You are running isolated applications, web servers, or databases on a [Premium VPS](/vps/premium/).
 *   You want clean, native integration with systemd services for automated startup and process monitoring.
 
-Both runtimes are fully compatible with [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) hosting configurations from <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+Both runtimes are fully compatible with [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) hosting configurations from VoxiHost.

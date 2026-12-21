@@ -68,7 +68,7 @@ fail2ban monitors authentication logs and automatically bans IP addresses that a
 
 For servers running AlmaLinux, CentOS Stream, Rocky Linux, or Fedora, the setup is almost identical to any other Linux system. The one meaningful difference is the firewall backend: these distros use `firewalld`, and fail2ban needs to know that so it inserts bans through `firewalld` rather than attempting raw `iptables` commands that might conflict.
 
-While premium providers like **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>** pre-install fail2ban on their templates with a working baseline configuration, most default Linux images do not. This guide walks through installing and tuning it for your specific needs.
+While premium providers like **VoxiHost** pre-install fail2ban on their templates with a working baseline configuration, most default Linux images do not. This guide walks through installing and tuning it for your specific needs.
 
 ## Installing fail2ban
 

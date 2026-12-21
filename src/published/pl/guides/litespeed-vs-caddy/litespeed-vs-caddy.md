@@ -35,7 +35,7 @@ Podczas gdy [Nginx i Apache](/pl/guides/nginx-vs-apache/) pozostają najpopularn
 
 Oba te serwery zostały zaprojektowane z myślą o wyższej wydajności i łatwiejszym zarządzaniu niż starsze rozwiązania. Trafiają one jednak w zupełnie inne scenariusze użycia i filozofie pracy.
 
-W tym przewodniku porównamy OpenLiteSpeed oraz Caddy pod maską, przeanalizujemy ich pliki konfiguracyjne, ocenimy wydajność (szczególnie w środowisku WordPress) i pomożemy Ci zdecydować, które z nich zainstalować na swoim serwerze w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>.
+W tym przewodniku porównamy OpenLiteSpeed oraz Caddy pod maską, przeanalizujemy ich pliki konfiguracyjne, ocenimy wydajność (szczególnie w środowisku WordPress) i pomożemy Ci zdecydować, które z nich zainstalować na swoim serwerze w VoxiHost.
 
 ---
 
@@ -119,4 +119,4 @@ Jeśli wdrażasz API w Node.js, mikroserwisy w Go lub statyczną witrynę (React
 *   Zainstaluj **OpenLiteSpeed**, jeśli budujesz sklep WooCommerce lub stronę na WordPressie i zależy Ci na najkrótszym czasie ładowania strony dzięki wtyczce LSCache. Serwer ten idealnie sprawdzi się na pakietach [Premium VPS](/pl/vps/premium/), gdzie szybkie dyski SSD NVMe dodatkowo przyspieszą działanie bazy danych.
 *   Zainstaluj **Caddy**, jeśli jesteś deweloperem, chcesz postawić serwer w 10 sekund, automatycznie zabezpieczyć swoje aplikacje certyfikatem SSL i uruchomić lekki reverse proxy na maszynie typu [Budget VPS](/pl/vps/budget/).
 
-Oba serwery świetnie współpracują z architekturą sieciową <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> oraz są chronione przez naszą ochronę [Shield DDoS](/pl/shield/), zapewniając bezpieczną i stabilną pracę Twoich projektów.
+Oba serwery świetnie współpracują z architekturą sieciową VoxiHost oraz są chronione przez naszą ochronę [Shield DDoS](/pl/shield/), zapewniając bezpieczną i stabilną pracę Twoich projektów.

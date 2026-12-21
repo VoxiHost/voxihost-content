@@ -46,7 +46,7 @@ faq:
 
 ## Introduction
 
-When deploying a new Ubuntu server, the default APT package manager configuration typically points to global mirrors. Depending on your <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> server's physical location, this may cause slower download speeds during package installations and system updates.
+When deploying a new Ubuntu server, the default APT package manager configuration typically points to global mirrors. Depending on your VoxiHost server's physical location, this may cause slower download speeds during package installations and system updates.
 
 To maximize throughput, you should configure APT to use the fastest regional mirror. This guide provides a simple script that benchmarks mirror speeds, selects the lowest-latency option, and updates your configuration (supporting both the legacy `sources.list` and modern `ubuntu.sources` formats).
 
@@ -254,4 +254,4 @@ APT source optimization completed!
 
 Your server is now configured to fetch packages from the fastest available regional mirror, drastically reducing the time it takes to install software and apply security updates.
 
-Looking for high-performance hosting in Europe? Deploy a <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Budget VPS](/vps/budget/) today and experience the speed of NVMe storage combined with optimal network routing.
+Looking for high-performance hosting in Europe? Deploy a VoxiHost [Budget VPS](/vps/budget/) today and experience the speed of NVMe storage combined with optimal network routing.

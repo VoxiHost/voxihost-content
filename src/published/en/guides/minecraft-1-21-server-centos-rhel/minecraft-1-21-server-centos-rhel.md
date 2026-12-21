@@ -73,7 +73,7 @@ This Java 21 guide is fully compatible with:
 
 For a complete list of direct download URLs for every version, visit our [Minecraft Vanilla Server Download Links Archive](/guides/minecraft-server-download-links/).
 
-At **<span class="text-white">Voxi</span><span class="text-amber-300">Host</span>**, we recommend using at least 6GB of RAM for 1.21+ versions to ensure smooth performance even with high render distances.
+At **VoxiHost**, we recommend using at least 6GB of RAM for 1.21+ versions to ensure smooth performance even with high render distances.
 
 > **Security First:** Running a Minecraft server (or any public-facing application) as the `root` user is a major security risk. If the server application is compromised, an attacker would have full access to your entire VPS. Always use a dedicated, restricted user.
 
@@ -237,7 +237,7 @@ sudo systemctl start minecraft
 
 Now that your server is running, don't forget to:
 
-1. **DDoS Protection**: All <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> servers include automatic [VoxiShield](/shield/) protection. Your server is already being monitored to prevent downtime during attacks.
+1. **DDoS Protection**: All VoxiHost servers include automatic [VoxiShield](/shield/) protection. Your server is already being monitored to prevent downtime during attacks.
 2. **Open the Firewall**: Allow traffic on port `25565` by running: `sudo firewall-cmd --permanent --add-port=25565/tcp` followed by `sudo firewall-cmd --reload`. For more details, see our [Firewalld Setup Guide](/guides/configure-firewalld-centos-rhel/).
 3. **Transfer Files**: Want to upload an existing world? Use SFTP as explained in our [FileZilla Tutorial](/guides/transfer-files-vps-sftp-filezilla/).
 4. **Hardening & Monitoring**: Protect your VPS further by [securing SSH](/guides/secure-ssh-centos-rhel/) and [setting up Fail2ban](/guides/setup-fail2ban-centos-rhel/). You can also [monitor your system resources](/guides/monitor-vps-htop-df-free/) using htop.

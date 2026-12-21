@@ -46,7 +46,7 @@ faq:
 
 ## Wprowadzenie
 
-Po wdrożeniu nowego serwera z systemem Ubuntu domyślna konfiguracja menedżera pakietów APT zazwyczaj wskazuje na główne, globalne serwery lustrzane (mirrory). W zależności od fizycznej lokalizacji Twojego serwera VPS w <span class="text-white">Voxi</span><span class="text-amber-300">Host</span>, może to spowolnić pobieranie pakietów podczas operacji `apt update` oraz `apt install`.
+Po wdrożeniu nowego serwera z systemem Ubuntu domyślna konfiguracja menedżera pakietów APT zazwyczaj wskazuje na główne, globalne serwery lustrzane (mirrory). W zależności od fizycznej lokalizacji Twojego serwera VPS w VoxiHost, może to spowolnić pobieranie pakietów podczas operacji `apt update` oraz `apt install`.
 
 Aby uzyskać najlepszą przepustowość, warto skonfigurować APT do korzystania z najszybszego serwera lustrzanego w Twoim regionie. W tym poradniku udostępniamy prosty skrypt, który automatycznie przetestuje kilkanaście globalnych mirrorów, wybierze ten o najniższych opóźnieniach i zaktualizuje pliki konfiguracyjne (wspierając tradycyjny format `sources.list` oraz nowoczesny standard `ubuntu.sources`).
 
@@ -254,4 +254,4 @@ Optymalizacja źródeł APT zakończona pomyślnie!
 
 Twój serwer pobiera teraz pakiety z najszybszego regionalnego serwera lustrzanego, co znacząco przyspieszy instalowanie programów oraz codzienne aktualizacje bezpieczeństwa.
 
-Szukasz wydajnego hostingu w Europie? Uruchom serwer <span class="text-white">Voxi</span><span class="text-amber-300">Host</span> [Budget VPS](/pl/vps/budget/) już dzisiaj i przekonaj się, jak szybko działa połączenie pamięci NVMe z optymalną ścieżką routingu sieciowego.
+Szukasz wydajnego hostingu w Europie? Uruchom serwer VoxiHost [Budget VPS](/pl/vps/budget/) już dzisiaj i przekonaj się, jak szybko działa połączenie pamięci NVMe z optymalną ścieżką routingu sieciowego.
