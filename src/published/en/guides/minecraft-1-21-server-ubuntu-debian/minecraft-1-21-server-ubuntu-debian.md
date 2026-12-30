@@ -78,7 +78,7 @@ At **VoxiHost**, we recommend using at least 6GB of RAM for 1.21+ versions to en
 
 ## Prerequisites
 
-* A VPS running **Ubuntu or Debian** (Available on [Premium VPS](/vps/premium/)).
+* A VPS running **Ubuntu or Debian** (Available on [Dedicated VPS](/vps/dedicated/)).
 * Root or sudo access via SSH (for installing Java).
 * **A restricted non-root user** to run the server software safely.
 ## Step 1: Install Java 21
@@ -240,4 +240,4 @@ Now that your server is running, don't forget to:
 3. **Transfer Files**: Want to upload an existing world? Use SFTP as explained in our [FileZilla Tutorial](/guides/transfer-files-vps-sftp-filezilla/).
 4. **Hardening & Monitoring**: Protect your VPS further by [securing SSH](/guides/secure-ssh-ubuntu-debian/) and [setting up Fail2ban](/guides/setup-fail2ban-ubuntu-debian/). You can also [monitor your system resources](/guides/monitor-vps-htop-df-free/) using htop.
 
-Now your **Minecraft 1.21.1** server is live! If you need more power for your community, check out our [Premium VPS](/vps/premium/) plans optimized for game hosting.
+Now your **Minecraft 1.21.1** server is live! If you need more power for your community, check out our [Dedicated VPS](/vps/dedicated/) plans optimized for game hosting.

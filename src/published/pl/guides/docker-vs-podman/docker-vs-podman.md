@@ -116,7 +116,7 @@ systemctl --user enable --now container-moja-aplikacja.service
 
 ## 5. Wydajność w praktyce: Benchmarki
 
-Aby wyjść poza teoretyczne porównania, przeprowadziliśmy serię testów wydajnościowych na maszynie **VoxiHost Premium VPS** (2 vCPU, 4 GB RAM, Ubuntu 24.04 LTS). Porównaliśmy oficjalne wydanie Docker Engine v26.1.0 oraz Podman v4.9.4 w trybie rootless. Wyniki są średnią z trzech prób.
+Aby wyjść poza teoretyczne porównania, przeprowadziliśmy serię testów wydajnościowych na maszynie **VoxiHost Dedicated VPS** (2 vCPU, 4 GB RAM, Ubuntu 24.04 LTS). Porównaliśmy oficjalne wydanie Docker Engine v26.1.0 oraz Podman v4.9.4 w trybie rootless. Wyniki są średnią z trzech prób.
 
 ### Tabela wyników testów
 
@@ -159,7 +159,7 @@ Aby wyjść poza teoretyczne porównania, przeprowadziliśmy serię testów wyda
 
 ### Wybierz Podmana, jeśli:
 *   Bezpieczeństwo jest dla Ciebie priorytetem i chcesz izolować uruchomione aplikacje bez nadawania im uprawnień roota.
-*   Uruchamiasz pojedyncze aplikacje webowe lub bazy danych na wydajnym serwerze [Premium VPS](/pl/vps/premium/).
+*   Uruchamiasz pojedyncze aplikacje webowe lub bazy danych na wydajnym serwerze [Dedicated VPS](/pl/vps/dedicated/).
 *   Chcesz w pełni zintegrować kontenery z systemd w celu automatycznego uruchamiania i wygodnego logowania procesów.
 
-Oba te rozwiązania działają sprawnie na maszynach typu [Budget VPS](/pl/vps/budget/) oraz [Premium VPS](/pl/vps/premium/) w VoxiHost.
+Oba te rozwiązania działają sprawnie na maszynach typu [Regular Performance VPS](/pl/vps/regular-performance/) oraz [Dedicated VPS](/pl/vps/dedicated/) w VoxiHost.

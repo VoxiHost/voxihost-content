@@ -18,7 +18,7 @@ faq:
   - question: "How does VoxiHost calculate the hourly VPS billing?"
     answer: "Our billing system calculates the usage on an hourly basis. Each VPS instance has a base configuration price (starting at €0.01/hr), and any upgraded resources (CPU, RAM, or Disk) add a dynamic surcharge per hour."
   - question: "Is Hourly VPS hosting more expensive than Monthly plans?"
-    answer: "On a per-hour basis, yes. Hourly rates are approximately 1.46x higher for Budget plans and 1.77x higher for Premium plans compared to our fixed Monthly packages. For long-term 24/7 projects, Monthly billing remains the most economical choice."
+    answer: "On a per-hour basis, yes. Hourly rates are approximately 1.46x higher for Regular Performance plans and 1.77x higher for Dedicated plans compared to our fixed Monthly packages. For long-term 24/7 projects, Monthly billing remains the most economical choice."
   - question: "How do I stop billing for an Hourly VPS?"
     answer: "To stop billing immediately, you must click the <b>Destroy</b> button in your dashboard. This deletes the VPS instance and releases all reserved resources, halting all future hourly charges."
   - question: "Can I switch an existing Hourly VPS to a Monthly plan?"
@@ -47,15 +47,15 @@ The Hourly system isn't just a different way to pay, it's a total shift in how y
 
 ### 1. Pay Only for What You Use
 No more paying for unused time. If your compute needs only last a few hours a week, the Hourly model will save you real money. Prices start as low as:
-*   **€0.01 / hour** on the [Budget VPS](/vps/budget/) plan
-*   **€0.02 / hour** on the [Premium VPS](/vps/premium/) plan
+*   **€0.01 / hour** on the [Regular Performance VPS](/vps/regular-performance/) plan
+*   **€0.02 / hour** on the [Dedicated VPS](/vps/dedicated/) plan
 
 ### 2. Full Flexibility of Choice
-We don't compromise on quality. Hourly billing is available for both our [Premium VPS](/vps/premium/) and [Budget VPS](/vps/budget/) base models. 
+We don't compromise on quality. Hourly billing is available for both our [Dedicated VPS](/vps/dedicated/) and [Regular Performance VPS](/vps/regular-performance/) base models. 
 
 For full transparency, here is how we calculate the hourly rate based on your selected resources:
 
-| Element | [Budget VPS](/vps/budget/) | [Premium VPS](/vps/premium/) |
+| Element | [Regular Performance VPS](/vps/regular-performance/) | [Dedicated VPS](/vps/dedicated/) |
 | :--- | :--- | :--- |
 | **Base (minimum)** | **€0.01/hr** (2 vCPU, 2 GB RAM, 10 GB SSD) | **€0.02/hr** (1 vCPU, 2 GB RAM, 10 GB SSD) |
 | **CPU Upgrade** | +€0.0023/hr (per +2 vCores) | +€0.01/hr (per +1 vCore) |
@@ -70,7 +70,7 @@ If you need more resources, you simply increase the specific parameter, for inst
 
 > The final total hourly price is calculated by summing up the base price and any additional parameter upgrades. The final result is always rounded to **2 decimal places** (e.g., €0.03).
 
-> **Flexibility vs. Cost:** You can use the Hourly model for long-term projects, but the total monthly cost will be higher than choosing a predefined [Monthly Plan](/vps/budget/). Specifically, hourly rates are approximately **1.46x** higher for **Budget** and **1.77x** higher for **Premium** models compared to our fixed monthly packages. You are paying for the absolute freedom to delete or change your instance at any second. For long-term 24/7 projects, our Monthly plans are always the most economical choice.
+> **Flexibility vs. Cost:** You can use the Hourly model for long-term projects, but the total monthly cost will be higher than choosing a predefined [Monthly Plan](/vps/regular-performance/). Specifically, hourly rates are approximately **1.46x** higher for **Regular Performance** and **1.77x** higher for **Dedicated** models compared to our fixed monthly packages. You are paying for the absolute freedom to delete or change your instance at any second. For long-term 24/7 projects, our Monthly plans are always the most economical choice.
 
 ### 3. Intelligent Server Management
 We’ve introduced several features to make life easier for Hourly users:

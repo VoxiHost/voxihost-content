@@ -70,7 +70,7 @@ Era Minecrafta od 1.18 do 1.20.4 opiera się na **Java 17**. Ten poradnik obejmu
 
 ### Wymagania wstępne
 
-* VPS z systemem **AlmaLinux, Rocky Linux lub CentOS** (dostępny w ramach [Premium VPS](/pl/vps/premium/)).
+* VPS z systemem **AlmaLinux, Rocky Linux lub CentOS** (dostępny w ramach [Dedicated VPS](/pl/vps/dedicated/)).
 * Dostęp sudo do wstępnej instalacji Javy.
 * Szybki dysk SSD/NVMe (wszystkie węzły VoxiHost używają NVMe).
 
@@ -238,4 +238,4 @@ Teraz, gdy serwer działa, pamiętaj o:
 3. **Transfer plików**: Chcesz wgrać istniejący świat? Skorzystaj z SFTP zgodnie z opisem w naszym [Tutorialu FileZilla](/pl/guides/przesylanie-plikow-vps-sftp-filezilla/).
 4. **Utwardzenie i monitoring**: Zwiększ bezpieczeństwo VPS, [zabezpieczając SSH](/pl/guides/jak-zabezpieczyc-ssh-centos-rhel/) i [konfigurując Fail2ban](/pl/guides/konfiguracja-fail2ban-centos-rhel/). Możesz też [monitorować zasoby systemowe](/pl/guides/monitorowanie-vps-htop-df-free/) za pomocą htop.
 
-Twój serwer jest gotowy! Dla hostingu z niskim pingiem sprawdź nasze opcje [VoxiHost Budget VPS](/pl/vps/budget/).
+Twój serwer jest gotowy! Dla hostingu z niskim pingiem sprawdź nasze opcje [VoxiHost Regular Performance VPS](/pl/vps/regular-performance/).

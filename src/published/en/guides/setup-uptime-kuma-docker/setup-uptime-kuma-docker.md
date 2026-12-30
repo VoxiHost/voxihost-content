@@ -37,7 +37,7 @@ faq:
   - question: "Is Uptime Kuma completely free?"
     answer: "Yes, Uptime Kuma is a 100% free and open-source self-hosted monitoring tool under the MIT license."
   - question: "How many resources does Uptime Kuma need?"
-    answer: "Uptime Kuma is extremely lightweight and consumes very few resources, making it perfect for running on a low-cost <code>Budget VPS</code>."
+    answer: "Uptime Kuma is extremely lightweight and consumes very few resources, making it perfect for running on a low-cost <code>Regular Performance VPS</code>."
   - question: "Can Uptime Kuma monitor Minecraft servers?"
     answer: "Yes, Uptime Kuma has a built-in Minecraft ping feature that queries the game port directly."
 ---
@@ -48,7 +48,7 @@ Have you ever woken up in the morning only to discover that your Minecraft serve
 
 **Uptime Kuma** is a powerful open-source tool that can monitor websites, game servers, TCP ports, and DNS services. In this quick tutorial, we will show you how to install it on your own server using Docker in just 15 minutes!
 
-> **Tip:** Uptime Kuma does not consume many resources. The cheapest plan from our [Budget VPS](/vps/budget/) lineup (e.g., based on Ubuntu 22.04) will easily be enough for this task.
+> **Tip:** Uptime Kuma does not consume many resources. The cheapest plan from our [Regular Performance VPS](/vps/regular-performance/) lineup (e.g., based on Ubuntu 22.04) will easily be enough for this task.
 
 ---
 
@@ -165,4 +165,4 @@ Now, when creating or editing any monitor (Step 3), make sure you have selected 
 
 Setting up your own monitoring system is just a few minutes of work. Thanks to Uptime Kuma, you maintain full privacy of your logs and avoid paying subscription fees for premium services (like short, 1-minute check intervals, which can be very expensive in SaaS solutions).
 
-Uptime Kuma installed on a stable VoxiHost [Budget VPS](/vps/budget/) is a guarantee that you will know about the failure of your main projects before your clients or players notice it!
+Uptime Kuma installed on a stable VoxiHost [Regular Performance VPS](/vps/regular-performance/) is a guarantee that you will know about the failure of your main projects before your clients or players notice it!

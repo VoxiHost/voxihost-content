@@ -18,7 +18,7 @@ faq:
   - question: "Jak naliczane są opłaty w hostingu godzinowym VPS?"
     answer: "Nasz system rozliczeniowy nalicza opłaty za każdą rozpoczętą godzinę działania serwera. Każda konfiguracja posiada cenę bazową (od 0,03 PLN/h), a dodatkowe zasoby (CPU, RAM, dysk) doliczają stałą stawkę godzinową."
   - question: "Czy hosting godzinowy jest droższy od planów miesięcznych?"
-    answer: "W przeliczeniu na cały miesiąc ciągłego działania - tak. Stawki godzinowe są średnio o 1.46x wyższe dla planów Budget i 1.77x wyższe dla planów Premium. Dla projektów działających 24/7 pakiety miesięczne są najbardziej opłacalne."
+    answer: "W przeliczeniu na cały miesiąc ciągłego działania - tak. Stawki godzinowe są średnio o 1.46x wyższe dla planów Regular Performance i 1.77x wyższe dla planów Dedicated. Dla projektów działających 24/7 pakiety miesięczne są najbardziej opłacalne."
   - question: "Jak mogę przestać płacić za serwer godzinowy?"
     answer: "Aby natychmiast zatrzymać naliczanie opłat, należy użyć przycisku <b>Destroy</b> (Usuń) w panelu klienta. Usunie to instancję VPS i zwolni zasoby, całkowicie wstrzymując dalsze rozliczanie."
   - question: "Czy mogę zmienić rozliczenie godzinowe na plan miesięczny?"
@@ -47,15 +47,15 @@ System Hourly to nie tylko inny sposób płatności - to całkowita zmiana podej
 
 ### 1. Płać tylko za to, co zużyjesz
 Koniec z płaceniem za niewykorzystany czas. Jeśli Twoje zapotrzebowanie na moc obliczeniową trwa tylko kilkanaście godzin w tygodniu, model Hourly pozwoli Ci zaoszczędzić realne pieniądze. Ceny zaczynają się już od:
-*   **0,03 PLN / godz.** w modelu [Budget VPS](/pl/vps/budget/)
-*   **0,07 PLN / godz.** w modelu [Premium VPS](/pl/vps/premium/)
+*   **0,03 PLN / godz.** w modelu [Regular Performance VPS](/pl/vps/regular-performance/)
+*   **0,07 PLN / godz.** w modelu [Dedicated VPS](/pl/vps/dedicated/)
 
 ### 2. Pełna swoboda wyboru
-Nie idziemy na kompromisy. Model godzinowy jest dostępny zarówno dla naszych modeli bazowych [Premium VPS](/pl/vps/premium/) oraz [Budget VPS](/pl/vps/budget/). 
+Nie idziemy na kompromisy. Model godzinowy jest dostępny zarówno dla naszych modeli bazowych [Dedicated VPS](/pl/vps/dedicated/) oraz [Regular Performance VPS](/pl/vps/regular-performance/). 
 
 Dla pełnej transparentności, oto jak wyliczamy stawkę godzinową na podstawie wybranych modeli bazowych:
 
-| Element | [Budget VPS](/pl/vps/budget/) | [Premium VPS](/pl/vps/premium/) |
+| Element | [Regular Performance VPS](/pl/vps/regular-performance/) | [Dedicated VPS](/pl/vps/dedicated/) |
 | :--- | :--- | :--- |
 | **Baza (minimum)** | **0,03 PLN/h** (2 vCPU, 2 GB RAM, 10 GB SSD) | **0,07 PLN/h** (1 vCPU, 2 GB RAM, 10 GB SSD) |
 | **Rozbudowa CPU** | +0,01 PLN/h (za każde +2 vCore) | +0,04 PLN/h (za każde +1 vCore) |
@@ -70,7 +70,7 @@ Jeśli potrzebujesz więcej zasobów, po prostu zwiększasz dany parametr - każ
 
 > Ostateczna cena godzinowa jest sumą bazy oraz opłat za dodatkowo zwiększone parametry. Wynik końcowy jest zawsze zaokrąglany do **2 miejsc po przecinku** (np. 0,07 PLN).
 
-> **Swoboda vs Koszt:** Możesz używać modelu Hourly jako stałej oferty miesięcznej, ale warto pamiętać, że będzie ona droższa (średnio o **1.46x** w przypadku modeli **Budget** oraz o **1.77x** w modelach **Premium**) niż wybranie predefiniowanego planu Monthly. Płacisz za pełną swobodę i brak zobowiązań. Jeśli szukasz najniższej ceny dla projektów działających 24/7 przez długi czas, nasze plany miesięczne niezmiennie pozostają najbardziej opłacalnym wyborem.
+> **Swoboda vs Koszt:** Możesz używać modelu Hourly jako stałej oferty miesięcznej, ale warto pamiętać, że będzie ona droższa (średnio o **1.46x** w przypadku modeli **Regular Performance** oraz o **1.77x** w modelach **Dedicated**) niż wybranie predefiniowanego planu Monthly. Płacisz za pełną swobodę i brak zobowiązań. Jeśli szukasz najniższej ceny dla projektów działających 24/7 przez długi czas, nasze plany miesięczne niezmiennie pozostają najbardziej opłacalnym wyborem.
 
 ### 3. Inteligentne zarządzanie serwerem
 Wprowadziliśmy szereg funkcji, które ułatwiają życie użytkownikom modelu Hourly:

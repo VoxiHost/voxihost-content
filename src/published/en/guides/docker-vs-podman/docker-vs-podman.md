@@ -118,7 +118,7 @@ systemctl --user enable --now container-my-web-app.service
 
 ## 5. Performance in Practice: Benchmarks
 
-To move beyond theoretical differences, we ran a series of performance benchmarks on a **VoxiHost Premium VPS** (2 vCPU, 4 GB RAM, Ubuntu 24.04 LTS). We compared Docker Engine v26.1.0 with Podman v4.9.4 running in rootless mode. The results below are averaged across three independent test runs.
+To move beyond theoretical differences, we ran a series of performance benchmarks on a **VoxiHost Dedicated VPS** (2 vCPU, 4 GB RAM, Ubuntu 24.04 LTS). We compared Docker Engine v26.1.0 with Podman v4.9.4 running in rootless mode. The results below are averaged across three independent test runs.
 
 ### Test Results Matrix
 
@@ -161,7 +161,7 @@ To move beyond theoretical differences, we ran a series of performance benchmark
 
 ### Choose Podman if:
 *   Security is your top priority, and you want to run containers in a multi-tenant environment without granting root access.
-*   You are running isolated applications, web servers, or databases on a [Premium VPS](/vps/premium/).
+*   You are running isolated applications, web servers, or databases on a [Dedicated VPS](/vps/dedicated/).
 *   You want clean, native integration with systemd services for automated startup and process monitoring.
 
-Both runtimes are fully compatible with [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) hosting configurations from VoxiHost.
+Both runtimes are fully compatible with [Regular Performance VPS](/vps/regular-performance/) and [Dedicated VPS](/vps/dedicated/) hosting configurations from VoxiHost.

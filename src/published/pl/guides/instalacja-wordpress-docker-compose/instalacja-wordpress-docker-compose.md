@@ -151,4 +151,4 @@ Twoja strona na WordPressie działa teraz w kontenerach Docker na Twoim VPS-ie. 
 
 W następnym kroku zdecydowanie zalecamy umieszczenie strony za Nginx Proxy Manager, aby przypisać do niej własną domenę i włączyć bezpłatny HTTPS przez Let's Encrypt. Sprawdź nasz poradnik: [jak skonfigurować Nginx Proxy Manager na VPS](/pl/guides/konfiguracja-nginx-proxy-manager-vps/).
 
-Jeśli potrzebujesz niezawodnego serwera VPS dla swojej strony WordPress, sprawdź nasze [plany Premium VPS](/pl/vps/premium/) lub [Budget VPS](/pl/vps/budget/), które oferują szybkie dyski NVMe SSD i natychmiastowe wdrożenie.
+Jeśli potrzebujesz niezawodnego serwera VPS dla swojej strony WordPress, sprawdź nasze [plany Dedicated VPS](/pl/vps/dedicated/) lub [Regular Performance VPS](/pl/vps/regular-performance/), które oferują szybkie dyski NVMe SSD i natychmiastowe wdrożenie.

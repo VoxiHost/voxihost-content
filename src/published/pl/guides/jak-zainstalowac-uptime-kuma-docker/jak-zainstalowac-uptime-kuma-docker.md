@@ -37,7 +37,7 @@ faq:
   - question: "Czy Uptime Kuma jest całkowicie darmowa?"
     answer: "Tak, Uptime Kuma to w 100% darmowe i otwartoźródłowe narzędzie do monitorowania na licencji MIT."
   - question: "Jakich zasobów wymaga Uptime Kuma?"
-    answer: "Uptime Kuma jest niezwykle lekka i zużywa minimalną ilość zasobów, dzięki czemu idealnie nadaje się na tani serwer <code>Budget VPS</code>."
+    answer: "Uptime Kuma jest niezwykle lekka i zużywa minimalną ilość zasobów, dzięki czemu idealnie nadaje się na tani serwer <code>Regular Performance VPS</code>."
   - question: "Czy Uptime Kuma pozwala monitorować serwery Minecraft?"
     answer: "Tak, Uptime Kuma posiada wbudowaną funkcję odpytującą serwery Minecraft, która bezpośrednio sprawdza status portu gry."
 ---
@@ -48,7 +48,7 @@ Czy kiedykolwiek obudziłeś się rano, tylko po to, by odkryć, że Twój serwe
 
 **Uptime Kuma** to potężne narzędzie o otwartym kodzie źródłowym, które potrafi monitorować strony WWW, serwery gier, porty TCP i usługi DNS. W tym szybkim poradniku pokażemy, jak w 15 minut zainstalować je na własnym serwerze za pomocą Dockera!
 
-> **Wskazówka:** Uptime Kuma nie zajmuje wiele zasobów. Do tego zadania spokojnie wystarczy najtańszy plan z naszej oferty [Budget VPS](/pl/vps/budget/) (np. oparty na Ubuntu 22.04).
+> **Wskazówka:** Uptime Kuma nie zajmuje wiele zasobów. Do tego zadania spokojnie wystarczy najtańszy plan z naszej oferty [Regular Performance VPS](/pl/vps/regular-performance/) (np. oparty na Ubuntu 22.04).
 
 ---
 
@@ -165,4 +165,4 @@ Teraz przy tworzeniu lub edycji jakiegokolwiek monitora (Krok 3) po prawej stron
 
 Uruchomienie własnego systemu monitorowania to zaledwie kilkanaście minut pracy. Dzięki Uptime Kumie zachowujesz pełną prywatność logów i nie ponosisz opłat abonamentowych za usługi premium (jak krótkie, 1-minutowe interwały sprawdzania, które w rozwiązaniach SaaS bywają bardzo drogie).
 
-Uptime Kuma zainstalowana na stabilnym serwerze [Budget VPS](/pl/vps/budget/) od VoxiHost to gwarancja, że będziesz wiedział o awarii swoich głównych projektów zanim zauważą ją Twoi klienci lub gracze!
+Uptime Kuma zainstalowana na stabilnym serwerze [Regular Performance VPS](/pl/vps/regular-performance/) od VoxiHost to gwarancja, że będziesz wiedział o awarii swoich głównych projektów zanim zauważą ją Twoi klienci lub gracze!
