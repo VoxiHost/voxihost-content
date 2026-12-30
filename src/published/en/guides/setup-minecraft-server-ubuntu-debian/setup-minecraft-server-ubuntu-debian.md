@@ -36,7 +36,7 @@ contributors:
 
 > **Edition Choice:** This guide is specifically for **Minecraft Java Edition**. It is not compatible with Bedrock Edition (consoles, mobile, or Windows 10 "Bedrock" app).
 
-Setting up your own Minecraft Java Edition server gives you complete control over your world and community. At **VoxiHost**, our [Budget VPS](/vps/budget/) and [Premium VPS](/vps/premium/) environments provide the perfect, dedicated resources needed to run a smooth, lag-free server on Linux distributions like Ubuntu or Debian.
+Setting up your own Minecraft Java Edition server gives you complete control over your world and community. At **VoxiHost**, our [Regular Performance VPS](/vps/regular-performance/) and [Dedicated VPS](/vps/dedicated/) environments provide the perfect, dedicated resources needed to run a smooth, lag-free server on Linux distributions like Ubuntu or Debian.
 
 However, the most common hurdle for new server administrators isn't the Linux command line. It's **Java** itself.
 
@@ -88,6 +88,6 @@ Looking to experience the game exactly as it was in the classic era? Deploy a pu
 
 ## Conclusion
 
-Understanding the connection between Minecraft versions and Java versions is the most important step toward successful server administration. Whether you lean toward our [Budget VPS](/vps/budget/) for a cost-effective start or our [Premium VPS](/vps/premium/) for a high-performance community world, ensuring the correct Java environment is the key to a stable launch. 
+Understanding the connection between Minecraft versions and Java versions is the most important step toward successful server administration. Whether you lean toward our [Regular Performance VPS](/vps/regular-performance/) for a cost-effective start or our [Dedicated VPS](/vps/dedicated/) for a high-performance community world, ensuring the correct Java environment is the key to a stable launch. 
 
 Pick your target version from the requirements table above and follow our specific setup guides to bring your Minecraft Java Edition world online!

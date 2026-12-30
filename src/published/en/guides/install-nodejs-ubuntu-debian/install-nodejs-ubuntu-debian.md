@@ -135,7 +135,7 @@ Everything is now set up for your development environment. You have successfully
 
 ## Conclusion
 
-You have successfully configured a reliable Node.js environment on your Linux server. By utilizing the official NodeSource repository instead of default distribution packages, you ensure that your VoxiHost [VPS](/vps/) server receives timely security patches and access to modern JavaScript features. This setup provides the stability required for production workloads, whether you are running a lightweight API on a [Budget VPS](/vps/budget/) or a high-traffic application on a [Premium VPS](/vps/premium/).
+You have successfully configured a reliable Node.js environment on your Linux server. By utilizing the official NodeSource repository instead of default distribution packages, you ensure that your VoxiHost [VPS](/vps/) server receives timely security patches and access to modern JavaScript features. This setup provides the stability required for production workloads, whether you are running a lightweight API on a [Regular Performance VPS](/vps/regular-performance/) or a high-traffic application on a [Dedicated VPS](/vps/dedicated/).
 
 Going forward, remember that keeping your runtime updated is essential for both performance and security. When a new LTS version is released, you can keep your environment current by updating your package lists and upgrading the binary:
 

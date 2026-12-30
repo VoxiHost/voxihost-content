@@ -75,7 +75,7 @@ Dokładny link do pobrania swojej wersji znajdziesz w naszym [Archiwum linków d
 
 ## Wymagania wstępne
 
-* VPS z systemem **Ubuntu lub Debian** (dostępny w ramach [Premium VPS](/pl/vps/premium/)).
+* VPS z systemem **Ubuntu lub Debian** (dostępny w ramach [Dedicated VPS](/pl/vps/dedicated/)).
 * Dostęp root lub sudo przez SSH (do instalacji Javy).
 * **Ograniczony użytkownik inny niż root** do bezpiecznego uruchamiania serwera.
 
@@ -249,4 +249,4 @@ Teraz, gdy serwer działa, pamiętaj o:
 3. **Transfer plików**: Chcesz wgrać istniejący świat? Skorzystaj z SFTP zgodnie z opisem w naszym [Tutorialu FileZilla](/pl/guides/przesylanie-plikow-vps-sftp-filezilla/).
 4. **Utwardzenie i monitoring**: Zwiększ bezpieczeństwo VPS, [zabezpieczając SSH](/pl/guides/jak-zabezpieczyc-ssh-ubuntu-debian/) i [konfigurując Fail2ban](/pl/guides/konfiguracja-fail2ban-ubuntu-debian/). Możesz też [monitorować zasoby systemowe](/pl/guides/monitorowanie-vps-htop-df-free/) za pomocą htop.
 
-Szukasz stabilnego domu dla swojego świata? Sprawdź **[Premium VPS](/pl/vps/premium/)**.
+Szukasz stabilnego domu dla swojego świata? Sprawdź **[Dedicated VPS](/pl/vps/dedicated/)**.

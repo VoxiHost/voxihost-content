@@ -177,4 +177,4 @@ Ponieważ WireGuard jest już zainstalowany, skrypt zmieni się w przejrzyste me
 
 Wybierz opcję `1`, aby błyskawicznie wygenerować kolejny plik `.conf` i kod QR.
 
-Jeśli szukasz stabilnego środowiska do testowania konfiguracji WireGuard, plany **[Budget VPS](/pl/vps/budget/)** od **VoxiHost** są idealnym punktem wyjścia. Możesz uruchomić nową instancję w kilka sekund i od razu zacząć budować swoją prywatną sieć.
+Jeśli szukasz stabilnego środowiska do testowania konfiguracji WireGuard, plany **[Regular Performance VPS](/pl/vps/regular-performance/)** od **VoxiHost** są idealnym punktem wyjścia. Możesz uruchomić nową instancję w kilka sekund i od razu zacząć budować swoją prywatną sieć.

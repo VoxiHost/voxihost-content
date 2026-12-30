@@ -116,7 +116,7 @@ Jeśli wdrażasz API w Node.js, mikroserwisy w Go lub statyczną witrynę (React
 
 ## Podsumowanie: Który serwer pasuje do Twojego VPS?
 
-*   Zainstaluj **OpenLiteSpeed**, jeśli budujesz sklep WooCommerce lub stronę na WordPressie i zależy Ci na najkrótszym czasie ładowania strony dzięki wtyczce LSCache. Serwer ten idealnie sprawdzi się na pakietach [Premium VPS](/pl/vps/premium/), gdzie szybkie dyski SSD NVMe dodatkowo przyspieszą działanie bazy danych.
-*   Zainstaluj **Caddy**, jeśli jesteś deweloperem, chcesz postawić serwer w 10 sekund, automatycznie zabezpieczyć swoje aplikacje certyfikatem SSL i uruchomić lekki reverse proxy na maszynie typu [Budget VPS](/pl/vps/budget/).
+*   Zainstaluj **OpenLiteSpeed**, jeśli budujesz sklep WooCommerce lub stronę na WordPressie i zależy Ci na najkrótszym czasie ładowania strony dzięki wtyczce LSCache. Serwer ten idealnie sprawdzi się na pakietach [Dedicated VPS](/pl/vps/dedicated/), gdzie szybkie dyski SSD NVMe dodatkowo przyspieszą działanie bazy danych.
+*   Zainstaluj **Caddy**, jeśli jesteś deweloperem, chcesz postawić serwer w 10 sekund, automatycznie zabezpieczyć swoje aplikacje certyfikatem SSL i uruchomić lekki reverse proxy na maszynie typu [Regular Performance VPS](/pl/vps/regular-performance/).
 
 Oba serwery świetnie współpracują z architekturą sieciową VoxiHost oraz są chronione przez naszą ochronę [Shield DDoS](/pl/shield/), zapewniając bezpieczną i stabilną pracę Twoich projektów.

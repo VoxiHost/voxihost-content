@@ -75,7 +75,7 @@ To find the exact link for your version, visit our [Minecraft Vanilla Server Dow
 
 ## Prerequisites
 
-* A VPS running **Ubuntu or Debian** (Available on [Premium VPS](/vps/premium/)).
+* A VPS running **Ubuntu or Debian** (Available on [Dedicated VPS](/vps/dedicated/)).
 * Root or sudo access via SSH (for installing Java).
 * **A restricted non-root user** to run the server software safely.
 
@@ -249,4 +249,4 @@ Now that your server is running, don't forget to:
 3. **Transfer Files**: Want to upload an existing world? Use SFTP as explained in our [FileZilla Tutorial](/guides/transfer-files-vps-sftp-filezilla/).
 4. **Hardening & Monitoring**: Protect your VPS further by [securing SSH](/guides/secure-ssh-ubuntu-debian/) and [setting up Fail2ban](/guides/setup-fail2ban-ubuntu-debian/). You can also [monitor your system resources](/guides/monitor-vps-htop-df-free/) using htop.
 
-Looking for a stable home for your world? Check out **[Premium VPS](/vps/premium/)**.
+Looking for a stable home for your world? Check out **[Dedicated VPS](/vps/dedicated/)**.

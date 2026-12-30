@@ -78,7 +78,7 @@ W **VoxiHost** zalecamy minimum 6GB RAM dla wersji 1.21+, aby zapewnić płynne 
 
 ## Wymagania wstępne
 
-* VPS z systemem **Ubuntu lub Debian** (dostępny w ramach [Premium VPS](/pl/vps/premium/)).
+* VPS z systemem **Ubuntu lub Debian** (dostępny w ramach [Dedicated VPS](/pl/vps/dedicated/)).
 * Dostęp root lub sudo przez SSH (do instalacji Javy).
 * **Ograniczony użytkownik inny niż root** do bezpiecznego uruchamiania serwera.
 
@@ -241,4 +241,4 @@ Teraz, gdy serwer działa, pamiętaj o:
 3. **Transfer plików**: Chcesz wgrać istniejący świat? Skorzystaj z SFTP zgodnie z opisem w naszym [Tutorialu FileZilla](/pl/guides/przesylanie-plikow-vps-sftp-filezilla/).
 4. **Utwardzenie i monitoring**: Zwiększ bezpieczeństwo VPS, [zabezpieczając SSH](/pl/guides/jak-zabezpieczyc-ssh-ubuntu-debian/) i [konfigurując Fail2ban](/pl/guides/konfiguracja-fail2ban-ubuntu-debian/). Możesz też [monitorować zasoby systemowe](/pl/guides/monitorowanie-vps-htop-df-free/) za pomocą htop.
 
-Twój serwer **Minecraft 1.21.1** jest gotowy! Jeśli potrzebujesz więcej mocy dla swojej społeczności, sprawdź nasze plany [Premium VPS](/pl/vps/premium/) zoptymalizowane pod hosting gier.
+Twój serwer **Minecraft 1.21.1** jest gotowy! Jeśli potrzebujesz więcej mocy dla swojej społeczności, sprawdź nasze plany [Dedicated VPS](/pl/vps/dedicated/) zoptymalizowane pod hosting gier.

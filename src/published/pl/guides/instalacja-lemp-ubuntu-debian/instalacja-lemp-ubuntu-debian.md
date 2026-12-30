@@ -217,4 +217,4 @@ Powinieneś zobaczyć ogromną, szczegółową tabelę fioletowo-szarą opisują
 sudo rm /var/www/html/info.php
 ```
 
-Gratulacje! Pomyślnie zbudowałeś sprawdzony, przetestowany i solidny fundament do hostowania dynamicznych aplikacji na Linuksie. Czy masz ciężki sklep e-commerce, forum czy blog o dużym ruchu gotowy do uruchomienia? Połącz swój nowy stos LEMP z jednym z naszych środowisk [Premium VPS](/pl/vps/premium/), zainstaluj [bezpłatne SSL przez Let's Encrypt](/pl/guides/certyfikat-ssl-letsencrypt-ubuntu/) i wdróż swoją ostateczną aplikację do świata.
+Gratulacje! Pomyślnie zbudowałeś sprawdzony, przetestowany i solidny fundament do hostowania dynamicznych aplikacji na Linuksie. Czy masz ciężki sklep e-commerce, forum czy blog o dużym ruchu gotowy do uruchomienia? Połącz swój nowy stos LEMP z jednym z naszych środowisk [Dedicated VPS](/pl/vps/dedicated/), zainstaluj [bezpłatne SSL przez Let's Encrypt](/pl/guides/certyfikat-ssl-letsencrypt-ubuntu/) i wdróż swoją ostateczną aplikację do świata.
