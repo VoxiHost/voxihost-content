@@ -3,7 +3,7 @@ image: /assets/images/docs/pl/operating-systems/og-image.png
 title: Systemy operacyjne
 description: "Dostępne szablony systemów, 180-dniowa ewaluacja Windows, reinstalacja instancji i co oznacza niezarządzany VPS."
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: operating-systems
 locale: pl
 status: published
@@ -29,7 +29,7 @@ Szablony Windows są udostępniane jako **180-dniowa ocena**. VoxiHost nie sprze
 odnawia licencji Windows i żadna licencja Windows nie jest zawarta w cenie. Po okresie oceny
 aktywuj lub przedłuż licencję u Microsoftu albo u swojego resellera.
 
-Obrazy Windows wymagają też zarezerwowanego kształtu: klas **Guaranteed** dla CPU i RAM, co
+Obrazy Windows wymagają też zarezerwowanego kształtu: klas **Dedicated** dla CPU i RAM, co
 najmniej **2 vCPU**, **8 GiB RAM** i **100 GB dysku**. Kluczy SSH nie można instalować na
 obrazach Windows. Użyj hasła roota, konsoli albo RDP.
 
@@ -80,7 +80,7 @@ omawia wiele z tych zadań, na przykład
 - Wydania z długoterminowym wsparciem (LTS) i stabilne są oferowane obok starszych wersji
   dla zgodności.
 - Strefy i kształty bez przyszłej pojemności są wyłączone w formularzu wdrożenia. Sama lista
-  szablonów systemów jest globalna. Obrazy wymagające większego lub Guaranteed kształtu są
+  szablonów systemów jest globalna. Obrazy wymagające większego lub Dedicated kształtu są
   niedostępne na kształtach, które nie mogą ich uruchomić.
 
 Po pierwszym uruchomieniu połącz się przez konsolę, SSH lub RDP. Zobacz

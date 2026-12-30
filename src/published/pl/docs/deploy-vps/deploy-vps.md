@@ -3,7 +3,7 @@ image: /assets/images/docs/pl/deploy-vps/og-image.png
 title: Wdrażanie VPS
 description: "Wszystkie opcje wdrożenia VPS - region i strefa, kształt i klasy, system operacyjny, dostęp, dodatki i błędy."
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: deploy-vps
 locale: pl
 status: published
@@ -32,19 +32,21 @@ rozliczane, dopóki instancja jest zatrzymana. Usunięcie instancji kończy jej 
 
 Kreator wdrożenia przechodzi przez kroki **Start**, **Size**, **Shape**, **Image and
 access**, **Placement**, **Add-ons** i **Review**. Możesz zacząć od gotowego planu
-(**Cost-optimized**, **Regular performance** lub **General purpose**) albo ustawić kształt
+(**Cost-Optimized**, **Regular Performance** lub **Dedicated**) albo ustawić kształt
 samodzielnie.
 
 Każdy kształt ma klasę CPU i klasę RAM:
 
-- **Opportunity** to najtańsza pojemność odzyskiwana jako pierwsza, gdy host potrzebuje
-  miejsca.
-- **Shared** współdzieli czas CPU i gwarantuje tylko część pamięci. Pod obciążeniem zwalnia
-  zamiast być odzyskiwana.
-- **Guaranteed** rezerwuje rdzeń i pamięć dla instancji.
+- **Cost-Optimized** gwarantuje 25% pamięci i współdzielony CPU. Host odzyskuje ją jako
+  pierwszą, gdy potrzebuje miejsca, z dwuminutowym powiadomieniem.
+- **Regular Performance** gwarantuje 50% pamięci i zachowuje swoją część CPU. Nigdy nie jest
+  odzyskiwana.
+- **Dedicated** gwarantuje 100% pamięci i dedykowany rdzeń. Nigdy nie jest odzyskiwana.
 
 Wydajność dysku wybiera się osobno: **Standard** jest w cenie, a **High** i **Extreme** to
-płatne ulepszenia. Cena jest ustalana przy wdrożeniu, ale kształt nie: CPU, pamięć,
+płatne ulepszenia. Każdy dysk zawiera **1 GB swap** w ramach przydzielonego rozmiaru, więc
+dysk 40 GB pokazuje łącznie 40 GB, z czego 1 GB zajmuje swap. Swap nie jest rozliczany
+osobno. Cena jest ustalana przy wdrożeniu, ale kształt nie: CPU, pamięć,
 przepustowość, klasy i dodatki można zmieniać później. Dysk można tylko powiększać, nigdy
 zmniejszać.
 
@@ -75,7 +77,7 @@ Szablony Windows mają dodatkowe zasady:
 - Wdrożenie Windows zaczyna się od **180-dniowej oceny**. VoxiHost nie sprzedaje ani nie
   dołącza licencji Windows. Aktywuj lub przedłuż licencję u Microsoftu albo u swojego
   resellera.
-- Kształt musi używać klas **Guaranteed** dla CPU i RAM, z co najmniej **2 vCPU**, **8 GiB
+- Kształt musi używać klas **Dedicated** dla CPU i RAM, z co najmniej **2 vCPU**, **8 GiB
   RAM** i **100 GB dysku**.
 - Klucze SSH są wyłączone dla obrazów Windows. Ustaw hasło roota i użyj konsoli lub RDP.
 
@@ -152,6 +154,6 @@ nazwą instancji, strefą i widocznym statusem.
 | Workspace or resource limit | Kształt lub liczba przekracza limit workspace | Zmniejsz kształt lub liczbę albo skontaktuj się z supportem w sprawie limitu |
 | No capacity | Wybranego kształtu nie da się umieścić w wybranej strefie | Wybierz inną strefę lub region |
 | Invalid hostname / password | Format nazwy hosta lub hasło nie spełnia zasad | Użyj poprawnej nazwy hosta i hasła od 12 znaków z mieszaną wielkością liter, cyfrą i symbolem, którego nie ma w wyciekach danych |
-| Windows Server needs Guaranteed classes | Obraz wymaga klas Guaranteed dla CPU i RAM, 2 vCPU, 8 GiB RAM i 100 GB dysku | Dostosuj kształt lub wybierz inny obraz |
+| Windows Server needs Dedicated classes | Obraz wymaga klas Dedicated dla CPU i RAM, 2 vCPU, 8 GiB RAM i 100 GB dysku | Dostosuj kształt lub wybierz inny obraz |
 | Invalid operating system or option | Szablon jest niedostępny lub opcja nie jest obsługiwana dla tego obrazu (np. klucze SSH w Windows) | Wybierz inny obraz lub sposób dostępu |
 | Pricing is temporarily unavailable | Nie udało się odczytać cennika | Spróbuj ponownie za chwilę |

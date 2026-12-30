@@ -3,7 +3,7 @@ image: /assets/images/docs/en/operating-systems/og-image.png
 title: Operating systems
 description: "Available OS templates, the Windows 180-day evaluation, reinstalling an instance and what running an unmanaged VPS actually means."
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: operating-systems
 locale: en
 status: published
@@ -29,7 +29,7 @@ Windows templates are provided as a **180-day evaluation**. VoxiHost does not se
 Windows licences, and no Windows licence is included in the price. After the evaluation
 period, activate or extend the licence with Microsoft or your reseller.
 
-Windows images also require a reserved shape: **Guaranteed** CPU and RAM classes, at least
+Windows images also require a reserved shape: **Dedicated** CPU and RAM classes, at least
 **2 vCPU**, **8 GiB RAM** and **100 GB disk**. SSH keys cannot be installed on Windows
 images. Use the root password, console or RDP instead.
 
@@ -80,7 +80,7 @@ tasks, for example
 - Long-term-support (LTS) and stable releases are offered alongside older versions for
   compatibility.
 - Zones and shapes without future capacity are disabled in the deploy form. The OS template
-  list itself is global. Images that need a larger or Guaranteed shape are unavailable on
+  list itself is global. Images that need a larger or Dedicated shape are unavailable on
   shapes that cannot run them.
 
 After the first boot, connect over the console, SSH or RDP. See

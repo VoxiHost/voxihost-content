@@ -3,7 +3,7 @@ image: /assets/images/docs/pl/getting-started/og-image.png
 title: Pierwsze kroki
 description: Załóż konto w VoxiHost, doładuj kredyty, wdróż pierwszy VPS i połącz się przez SSH lub konsolę.
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: getting-started
 locale: pl
 status: published
@@ -81,12 +81,13 @@ Więcej: [Płatności i portfel](/pl/docs/billing/payments/).
 ## Wdróż pierwszy VPS
 
 1. Wybierz **Deploy New** w menu bocznym albo **+** na górnym pasku.
-2. Wybierz klasę (**Cost-optimized**, **Regular performance** lub **General purpose**)
+2. Wybierz klasę (**Cost-Optimized**, **Regular Performance** lub **Dedicated**)
    albo skonfiguruj kształt samodzielnie. Prowadzone kroki to Start, Size, Shape, Image
    and access, Placement, Add-ons i Review.
-3. Wybierz rodzinę i wersję systemu operacyjnego. Szablony Windows wymagają klasy
-   **General purpose** i korzystają z 180-dniowej licencji ewaluacyjnej. VoxiHost nie
-   sprzedaje licencji Windows.
+3. Wybierz rodzinę i wersję systemu operacyjnego. Szablony Windows wymagają klas
+   **Dedicated** dla CPU i RAM, co najmniej **2 vCPU**, **8 GiB RAM** i **100 GB dysku**,
+   i korzystają z 180-dniowej licencji ewaluacyjnej. VoxiHost nie sprzedaje licencji
+   Windows.
 4. Podaj **Instance name** (staje się hostname) i **Root password** albo wygeneruj hasło
    lub użyj klucza SSH, jeśli obraz obsługuje SSH.
 5. Wybierz region i strefę dostępności. Strefy bez wolnych miejsc są wyszarzone.

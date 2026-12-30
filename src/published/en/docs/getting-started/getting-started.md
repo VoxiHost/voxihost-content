@@ -3,7 +3,7 @@ image: /assets/images/docs/en/getting-started/og-image.png
 title: Getting started
 description: Create your VoxiHost account, add Credits, deploy your first VPS and connect to it over SSH or the console.
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: getting-started
 locale: en
 status: published
@@ -79,12 +79,12 @@ More detail: [Billing & wallet](/docs/billing/payments/).
 ## Deploy your first VPS
 
 1. Select **Deploy New** in the sidebar, or the **+** button in the top bar.
-2. Pick a class (**Cost-optimized**, **Regular performance** or **General purpose**) or
+2. Pick a class (**Cost-Optimized**, **Regular Performance** or **Dedicated**) or
    configure the shape yourself. The guided steps are Start, Size, Shape, Image and access,
    Placement, Add-ons and Review.
 3. Choose an operating system family and version. Windows templates require the
-   **General purpose** class and use a 180-day evaluation licence. VoxiHost does not sell
-   Windows licences.
+   **Dedicated** CPU and RAM classes, at least **2 vCPU**, **8 GiB RAM** and **100 GB disk**,
+   and use a 180-day evaluation licence. VoxiHost does not sell Windows licences.
 4. Set an **Instance name** (it becomes the hostname) and a **Root password**, or
    generate the password or use an SSH key where the image supports SSH.
 5. Pick a region and availability zone. Sold-out zones are greyed out.
