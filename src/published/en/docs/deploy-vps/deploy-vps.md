@@ -3,7 +3,7 @@ image: /assets/images/docs/en/deploy-vps/og-image.png
 title: Deploying a VPS
 description: "Every VPS deploy option explained - region and zone, shape and classes, operating system, access, add-ons and errors."
 date: '2026-10-27'
-updated: '2026-12-21'
+updated: '2026-12-30'
 translationKey: deploy-vps
 locale: en
 status: published
@@ -32,21 +32,23 @@ be charged while it is stopped. Deleting the instance ends its billing.
 
 The deploy wizard runs through **Start**, **Size**, **Shape**, **Image and access**,
 **Placement**, **Add-ons** and **Review**. You can start from a ready-made plan
-(**Cost-optimized**, **Regular performance** or **General purpose**) or set the shape
+(**Cost-Optimized**, **Regular Performance** or **Dedicated**) or set the shape
 yourself.
 
 Every shape has a CPU class and a RAM class:
 
-- **Opportunity** is the cheapest reclaimable capacity, taken back first when the host needs
-  room.
-- **Shared** time-shares CPU and guarantees only part of the memory. It slows down under
-  contention instead of being reclaimed.
-- **Guaranteed** reserves a core and its memory for the instance.
+- **Cost-Optimized** guarantees 25% of memory and pooled CPU. It is reclaimed first when the
+  host needs room, with two minutes' notice.
+- **Regular Performance** guarantees 50% of memory and keeps its CPU share. It is never
+  reclaimed.
+- **Dedicated** guarantees 100% of memory and a dedicated core. It is never reclaimed.
 
 Disk performance is chosen separately: **Standard** is included, while **High** and
-**Extreme** are charged upgrades. The price is fixed at deployment, but the shape is not:
-CPU, memory, bandwidth, classes and add-ons can be changed afterwards. Disk can only grow,
-never shrink.
+**Extreme** are charged upgrades. Every disk includes **1 GB swap** inside the allocated
+size, so a 40 GB disk shows 40 GB in total with 1 GB used for swap. Swap is not billed
+separately. The price is fixed at deployment, but the shape is not: CPU, memory,
+bandwidth, classes and add-ons can be changed afterwards. Disk can only grow, never
+shrink.
 
 ## Region and Zone
 
@@ -74,7 +76,7 @@ Windows templates have extra rules:
 
 - A Windows deployment starts with a **180-day evaluation**. VoxiHost does not sell or
   include Windows licences. Activate or extend the licence with Microsoft or your reseller.
-- The shape must use the **Guaranteed** CPU and RAM classes, with at least **2 vCPU**,
+- The shape must use the **Dedicated** CPU and RAM classes, with at least **2 vCPU**,
   **8 GiB RAM** and **100 GB disk**.
 - SSH keys are disabled for Windows images. Set the root password and use the console or
   RDP instead.
@@ -153,6 +155,6 @@ name, zone and the status you see.
 | Workspace or resource limit | The shape or quantity exceeds the limit for your workspace | Reduce the shape or quantity, or contact support about your limit |
 | No capacity | The chosen shape cannot be placed in the selected zone | Choose another zone or region |
 | Invalid hostname / password | The hostname format or password does not meet the rules | Use a valid hostname and a 12+ character password with mixed case, a number and a symbol, not found in breach data |
-| Windows Server needs Guaranteed classes | The image requires Guaranteed CPU and RAM, 2 vCPU, 8 GiB RAM and 100 GB disk | Adjust the shape or choose another image |
+| Windows Server needs Dedicated classes | The image requires Dedicated CPU and RAM, 2 vCPU, 8 GiB RAM and 100 GB disk | Adjust the shape or choose another image |
 | Invalid operating system or option | The template is unavailable or the option is not supported for that image (for example SSH keys on Windows) | Choose another image or access method |
 | Pricing is temporarily unavailable | The rate card could not be read | Try again shortly |

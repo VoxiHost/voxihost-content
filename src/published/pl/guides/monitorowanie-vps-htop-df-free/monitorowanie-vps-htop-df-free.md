@@ -3,7 +3,7 @@ image: /assets/images/blog/pl/monitorowanie-vps-htop-df-free/og-image.png
 title: 'Jak monitorować swój VPS: Przewodnik początkującego do htop, df i free'
 description: Kompletny przewodnik początkującego do monitorowania zdrowia swojego serwera Linux. Naucz się sprawdzać użycie CPU, RAM i przestrzeni dyskowej używając htop, free i df.
 date: '2026-03-25'
-updated: '2026-06-02'
+updated: '2026-12-30'
 translationKey: monitor-vps-htop-df-free
 category: Poradniki
 tags:
@@ -42,7 +42,7 @@ faq:
   - question: "Dlaczego kolumna available w poleceniu free jest ważniejsza niż free?"
     answer: "Linux wykorzystuje nieużywaną pamięć jako pamięć podręczną (cache). Kolumna <code>free</code> pokazuje tylko całkowicie pusty RAM, natomiast <code>available</code> szacuje, ile pamięci system może natychmiast odzyskać z pamięci podręcznej na potrzeby nowych aplikacji."
   - question: "Co to jest przestrzeń Swap i kiedy jest używana?"
-    answer: "Swap to obszar na dysku twardym używany przez system operacyjny jako pamięć zapasowa, gdy fizyczna pamięć RAM ulegnie całkowitemu przepełnieniu. Swap zapobiega awariom systemu, ale działa znacznie wolniej niż fizyczny RAM."
+    answer: "Swap to obszar na dysku twardym używany przez system operacyjny jako pamięć zapasowa, gdy fizyczna pamięć RAM ulegnie całkowitemu przepełnieniu. Swap zapobiega awariom systemu, ale działa znacznie wolniej niż fizyczny RAM. Na instancjach VPS VoxiHost 1 GB swap jest zawarty w przydzielonym dysku i nie jest rozliczany osobno."
   - question: "Jak ubić proces obciążający serwer bezpośrednio w htop?"
     answer: "Wskaż proces na liście za pomocą strzałek, naciśnij klawisz <code>F9</code> (lub <code>k</code>), wybierz sygnał zamknięcia (najczęściej <code>15</code> dla SIGTERM lub <code>9</code> dla natychmiastowego SIGKILL) i zatwierdź klawiszem <code>Enter</code>."
   - question: "Jak sprawdzić zużycie i-węzłów (inodes) na serwerze?"
@@ -107,7 +107,7 @@ Przykładowy wynik:
 ```text
                total        used        free      shared  buff/cache   available
 Mem:           2.0G        412M        1.2G         15M        400M        1.4G
-Swap:            0B          0B          0B
+Swap:           1.0G          0B        1.0G
 ```
 
 ### Najczęstsza panika początkującego:

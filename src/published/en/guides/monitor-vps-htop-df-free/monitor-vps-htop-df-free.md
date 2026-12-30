@@ -3,7 +3,7 @@ image: /assets/images/blog/en/monitor-vps-htop-df-free/og-image.png
 title: 'How to Monitor Your VPS: A Beginner''s Guide to htop, df, and free'
 description: A complete beginner's guide to monitoring your Linux server's health. Learn how to check CPU, RAM, and disk space usage using htop, free, and df.
 date: '2026-03-25'
-updated: '2026-06-02'
+updated: '2026-12-30'
 translationKey: monitor-vps-htop-df-free
 category: Tutorials
 tags:
@@ -42,7 +42,7 @@ faq:
   - question: "Why is the available memory column in the free command more important than free memory?"
     answer: "Linux uses unused memory as a buffer/cache to speed up operations. The <code>free</code> column only shows completely untouched memory, while <code>available</code> estimates how much memory can be immediately reclaimed from caches to start new applications."
   - question: "What is Swap space and when is it used?"
-    answer: "Swap space is a designated area on your hard drive (disk) that Linux uses as overflow memory when physical RAM is fully saturated. While it prevents out-of-memory crashes, using Swap heavily slows down server performance significantly."
+    answer: "Swap space is a designated area on your hard drive (disk) that Linux uses as overflow memory when physical RAM is fully saturated. While it prevents out-of-memory crashes, using Swap heavily slows down server performance significantly. On VoxiHost VPS instances, 1 GB of swap is included inside the allocated disk and is not billed separately."
   - question: "How do I kill a resource-heavy process directly inside htop?"
     answer: "Navigate to the process using the arrow keys, press <code>F9</code> (or <code>k</code>), select the signal you want to send (usually <code>15</code> for SIGTERM or <code>9</code> for SIGKILL), and press <code>Enter</code>."
   - question: "How do I check disk partition health and inodes usage?"
@@ -107,7 +107,7 @@ Output example:
 ```text
                total        used        free      shared  buff/cache   available
 Mem:           2.0G        412M        1.2G         15M        400M        1.4G
-Swap:            0B          0B          0B
+Swap:           1.0G          0B        1.0G
 ```
 
 ### The most common beginner panic:
